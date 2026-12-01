@@ -405,18 +405,57 @@ function radarSVG(a, size){
 
 /* NRR / GRR trailing-12-month lines with 100% reference and end labels */
 function retentionSVG(W, H){
-  const t = DATA.ttm, L = 40, Rr = 122, T = 14, B = 26, lo = .8, hi = 1.12;
-  const x = i => L + (W - L - Rr) * i / (t.length - 1), y = v => T + (H - T - B) * (hi - v) / (hi - lo);
-  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
-  [.8, .9, 1, 1.1].forEach(v => s += `<line x1="${L}" x2="${W - Rr + 6}" y1="${y(v)}" y2="${y(v)}" stroke="${v === 1 ? '#34506D' : '#ECEEF0'}" ${v === 1 ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="1 3"'}/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11.5" fill="#87919B">${Math.round(v * 100)}%</text>`);
-  MONTHS.forEach((m, i) => { if (i % 2 === 0) s += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle" font-size="11.5" fill="#87919B">${m}</text>`; });
-  const line = (key, col, w) => `<path d="${smooth(t.map((r, i) => [x(i), y(r[key])]))}" fill="none" stroke="${col}" stroke-width="${w}" data-k="${key}"/>` + t.map((r, i) => `<circle cx="${x(i)}" cy="${y(r[key])}" r="${i === t.length - 1 ? 4.5 : 2.5}" fill="${col}" data-k="${key}"><title>${MONTHS[i]} 2026 · ${key.toUpperCase()} ${pct1(r[key])}</title></circle>`).join('');
-  s += line('nrr', '#3E5C76', 2.5) + line('grr', '#1F2B36', 2.5);
-  const e = t[t.length - 1];
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.nrr) + 4}" font-size="11.5" font-weight="600" fill="#56728F" data-k="nrr">NRR ${pct1(e.nrr)}</text>`;
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 4}" font-size="11.5" font-weight="600" fill="#1F2B36" data-k="grr">GRR ${pct1(e.grr)}</text>`;
-  const g0 = t[6].grr;
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 20}" font-size="11.5" fill="#C4553F">${((e.grr - g0) * 100).toFixed(1)} pts since Jul</text>`;
+  const br = DATA.bridge, n = br.length, win = br.slice(n - 12), t = DATA.ttm;
+  const sum = k => win.reduce((s, r) => s + r[k], 0);
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const lbl = r => `${MON[r.mo]} '${String(r.y).slice(2)}`;
+  const start = win[0].start, end = win[11].end;
+  const steps = [
+    {l: lbl(win[0]), sub: 'start', v: start, kind: 'total'},
+    {l: 'New', sub: 'logos', v: sum('newArr'), kind: 'up'},
+    {l: 'Expand', full: 'Expansion', sub: '', v: sum('exp'), kind: 'up'},
+    {l: 'Contract', full: 'Contraction', sub: '', v: -sum('con'), kind: 'down'},
+    {l: 'Churn', sub: '', v: -sum('chu'), kind: 'down'},
+    {l: lbl(win[11]), sub: 'end', v: end, kind: 'total'}
+  ];
+  // waterfall geometry (left 360 px)
+  const WW = 324, T = 21, B = 34, L = 0, top = Math.ceil(Math.max(start + sum('newArr') + sum('exp'), end) / 1e7) * 1e7;
+  const y = v => T + (H - T - B) * (1 - v / top), bw = (WW - L) / steps.length;
+  let run = 0, s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  [0, top / 2, top].forEach(v => s += `<line x1="${L}" x2="${WW}" y1="${y(v)}" y2="${y(v)}" stroke="#ECEEF0" ${v ? 'stroke-dasharray="1 3"' : ''}/>`);
+  steps.forEach((st, i) => {
+    const x = L + i * bw + bw * .18, w = bw * .64;
+    let y0, y1;
+    if (st.kind === 'total') { y0 = 0; y1 = st.v; run = st.v; }
+    else { y0 = run; y1 = run + st.v; run = y1; }
+    const lo = Math.min(y0, y1), hi = Math.max(y0, y1);
+    const col = st.kind === 'total' ? '#34506D' : st.kind === 'up' ? '#7C95AE' : '#C4553F';
+    const val = st.kind === 'total' ? money(st.v) : (st.v > 0 ? '+' : '−') + money(Math.abs(st.v));
+    s += `<g data-k="wf${i}" data-tip="${st.full || st.l}${st.sub && st.kind !== 'total' ? ' ' + st.sub : ''}: ${st.kind === 'total' ? money(st.v) + ' ARR' : val + ' over 12 months'}">`;
+    s += `<rect x="${x}" y="${y(hi)}" width="${w}" height="${Math.max(1.5, y(lo) - y(hi))}" rx="2" fill="${col}"${st.kind === 'down' ? ' fill-opacity=".85"' : ''}/>`;
+    s += `<text x="${x + w / 2}" y="${y(hi) - 5}" text-anchor="middle" font-size="11.5" font-weight="600" fill="${st.kind === 'down' ? '#C4553F' : '#1F2B36'}">${val}</text>`;
+    s += `<text x="${x + w / 2}" y="${H - 18}" text-anchor="middle" font-size="11.5" fill="#4A5763">${st.l}</text>`;
+    if (st.sub) s += `<text x="${x + w / 2}" y="${H - 5}" text-anchor="middle" font-size="11.5" fill="#87919B">${st.sub}</text>`;
+    s += '</g>';
+    if (i < steps.length - 1) s += `<line x1="${x + w}" x2="${x + bw}" y1="${y(run)}" y2="${y(run)}" stroke="#A9B6C2" stroke-dasharray="2 2"/>`;
+  });
+  // retention tiles (right)
+  const X0 = 344, TW2 = W - X0, tile = (key, label, y0, col, since, sinceIdx) => {
+    const vals = t.map(r => r[key]), last = vals[vals.length - 1], d = (last - vals[sinceIdx]) * 100;
+    const lo = Math.min(...vals, 1) - .01, hi = Math.max(...vals, 1) + .01, sw = TW2 - 13, sh = 26, sy = y0 + 47;
+    const px = i => X0 + 13 + (sw - 13) * i / (vals.length - 1), py = v => sy + sh * (hi - v) / (hi - lo);
+    let g = `<g data-k="${key}"><rect x="${X0}" y="${y0}" width="${TW2}" height="83" rx="6" fill="#F6F7F9"/>`;
+    g += `<text x="${X0 + 13}" y="${y0 + 18}" font-size="11.5" font-weight="600" letter-spacing=".06em" fill="#87919B">${label}</text>`;
+    g += `<text x="${X0 + 13}" y="${y0 + 41}" font-size="21" font-weight="600" fill="${col}">${pct1(last)}</text>`;
+    g += `<text x="${X0 + TW2 - 13}" y="${y0 + 18}" text-anchor="end" font-size="11.5" font-weight="600" fill="${d < 0 ? '#C4553F' : '#56728F'}">${d >= 0 ? '▲' : '▼'} ${Math.abs(d).toFixed(1)} pts ${since}</text>`;
+    g += `<line x1="${X0 + 13}" x2="${X0 + sw}" y1="${py(1)}" y2="${py(1)}" stroke="#A9B6C2" stroke-dasharray="2 2"/>`;
+    g += `<path d="${vals.map((v, i) => (i ? 'L' : 'M') + px(i) + ' ' + py(v)).join(' ')}" fill="none" stroke="${col}" stroke-width="1.8"/>`;
+    g += vals.map((v, i) => `<circle cx="${px(i)}" cy="${py(v)}" r="${i === vals.length - 1 ? 3.5 : 6}" fill="${i === vals.length - 1 ? col : 'transparent'}" data-tip="${MONTHS[i]} 2026 · ${label} ${pct1(v)}"/>`).join('');
+    return g + '</g>';
+  };
+  s += tile('nrr', 'NRR · TTM', 0, '#34506D', 'vs Jan', 0);
+  s += tile('grr', 'GRR · TTM', H - 83 - 13, '#C4553F', 'vs Jul', 6);
+  s += `<text x="${X0}" y="${H - 1}" font-size="11.5" fill="#87919B">dashed line = 100%</text>`;
   return s + '</svg>';
 }
 
@@ -456,7 +495,7 @@ function overview(st){
     'Schedule position', `<span>${KEY('#C4553F')}delayed</span><span>${KEY('#3E5C76')}on track</span>`);
   // status panel
   h += `<div class="crd" style="left:647px;top:172px;width:579px;height:250px">
-    <div class="ptitle">Revenue retention <em>| trailing 12 months, 2026</em><span class="lg"><span data-k="nrr">${KEY('#3E5C76')}NRR</span><span data-k="grr">${KEY('#1F2B36')}GRR</span></span></div>
+    <div class="ptitle">ARR bridge and retention <em>| trailing 12 months to Nov 2026</em><span class="lg"><span>${KEY('#7C95AE')}added</span><span>${KEY('#C4553F')}lost</span></span></div>
     <div style="position:absolute;left:16px;top:42px">${retentionSVG(547, 196)}</div></div>`;
   // stage panel
   h += `<div class="crd" style="left:647px;top:435px;width:579px;height:250px">
