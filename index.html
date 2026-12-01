@@ -20,12 +20,12 @@
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:13px;line-height:1.45}
 #stage{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto}
 #spacer{width:1px;pointer-events:none}
-#app-host{position:absolute;left:0;top:0;width:1260px;height:980px;transform-origin:0 0}
+#app-host{position:absolute;left:0;top:0;width:1260px;transform-origin:0 0}
 .msg{position:absolute;left:34px;right:34px;top:34px;z-index:20;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);padding:13px 21px;font-size:13px}
 .msg pre{white-space:pre-wrap;font-family:var(--font);margin:5px 0 0;color:var(--ink2)}
 .msg.load{border-left-color:var(--acc);color:var(--ink2)}
 
-.app{width:1260px;height:980px;position:relative;background:var(--bg);color:var(--ink);overflow:hidden}
+.app{width:1260px;height:980px;position:relative;transition:height .2s;background:var(--bg);color:var(--ink);overflow:hidden}
 .app *{font-family:inherit}
 .app svg text{font-family:var(--font)}
 button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -192,6 +192,22 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .blkbox{border-left:3px solid var(--red);background:#FBF3F1;padding:8px 13px;font-size:13px;border-radius:0 3px 3px 0}
 .app .blkbox b{color:var(--red)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* collapsible filters section */
+.app.fopen{height:1046px}
+.app .crd{transition:transform .2s}
+.app.fopen .crd{transform:translateY(66px)}
+.app .ftog{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 13px;margin-right:13px;border:1px solid var(--line);border-radius:13px;background:#fff;font-size:11.5px;font-weight:600;color:var(--ink2)}
+.app .ftog b{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:9px;background:var(--acc);color:#fff;font-size:11.5px}
+.app .ftog .car{font-size:11.5px;color:var(--mute)}
+.app .ftog:hover,.app .ftog[aria-expanded="true"]{border-color:var(--acc);color:var(--ink)}
+.app .fpanel{position:absolute;left:34px;right:34px;top:157px;height:68px;display:flex;align-items:flex-end;gap:13px;padding:0 21px 13px;background:#fff;border:1px solid var(--line);border-radius:8px;animation:fpin .2s ease-out}
+@keyframes fpin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.app .fpanel label{display:flex;flex-direction:column;gap:3px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.app .fpanel select{height:30px;min-width:150px}
+.app .fpanel .lnk{all:unset;cursor:pointer;height:30px;display:flex;align-items:center;font-size:13px;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.app .fpanel .lnk[disabled]{color:var(--mute);text-decoration:none;cursor:default}
+.app .fpanel .fsum{margin-left:auto;height:30px;display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mute)}
+.app .fpanel .fsum b{font-size:16.5px;color:var(--ink)}
 /* dashboard filter chips + selected marks */
 .app .chips{display:inline-flex;align-items:center;gap:8px;margin-right:13px}
 .app .fchip{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;height:21px;padding:0 8px;border-radius:11px;background:var(--acc-soft);color:var(--acc-dk);font-size:11.5px}
@@ -215,7 +231,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 </style>
 <!-- Extensions API first (vendored, no CDN), then the app. -->
 <script src="tableau.extensions.1.latest.min.js"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </head>
 <body>
 <div id="stage"><div id="app-host"></div><div id="spacer"></div></div>

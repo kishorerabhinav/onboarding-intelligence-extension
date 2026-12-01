@@ -220,7 +220,7 @@ const DEFS = [
   ['Month-end trend values', 'Active and delayed are counted on the last day of each month using the same rules. November’s month-end equals the as-of date, so the last bar matches the KPI.']
 ];
 
-const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false, gf: {}, page: 0, per: 10 };
+const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false, gf: {}, page: 0, per: 10, fopen: false };
 
 const ICON = {
   ov: '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="9" width="3" height="6"/><rect x="6" y="5" width="3" height="10"/><rect x="11" y="2" width="3" height="13"/></svg>',
@@ -228,6 +228,22 @@ const ICON = {
   inv: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6.5" cy="6.5" r="4.5"/><path d="M10 10l4.5 4.5"/></svg>'
 };
 
+/* top filters section: same state as click-to-filter */
+const STATUSES = ['Active', 'Completed', 'Paused', 'Cancelled'];
+function filterPanel(st){
+  const f = st.gf;
+  const sel = (k, label, opts) => `<label>${label}<select data-gf="${k}" aria-label="${label}"><option value="">All</option>${opts.map(([v, t]) => `<option value="${esc(v)}"${f[k] != null && String(f[k]) === String(v) ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`;
+  const n = DATA.accts.length;
+  return `<div class="fpanel" role="region" aria-label="Dashboard filters">
+    ${sel('seg', 'Segment', SEGMENTS.map(v => [v, v]))}
+    ${sel('region', 'Region', REGIONS.map(v => [v, v]))}
+    ${sel('owner', 'Owner', OWNERS.map(v => [v, v]))}
+    ${sel('status', 'Status', STATUSES.map(v => [v, v]))}
+    ${sel('stage', 'Current stage', STAGES.map((v, i) => [i, (i + 1) + '. ' + v]))}
+    <button class="lnk" data-clearf ${Object.keys(f).length ? '' : 'disabled'}>Clear all</button>
+    <div class="fsum"><b>${n}</b> of ${BASE.accts.length} accounts</div>
+  </div>`;
+}
 function header(st){
   const k = DATA.k;
   const kp = [['ARR', money(k.arr)], ['NRR · TTM', pct1(k.nrr)], ['GRR · TTM', pct1(k.grr), 1], ['Logo churn · TTM', pct1(k.logoChurn)],
@@ -238,8 +254,9 @@ function header(st){
     <button data-nav="delayed" aria-pressed="${st.view==='delayed'}">${ICON.tb} Delayed accounts</button>
     <button data-nav="account" aria-pressed="${st.view==='account'}">${ICON.inv} Account investigation</button>
   </div>
-  <div class="meta">${Object.keys(st.gf).length ? `<span class="chips">${Object.entries(st.gf).map(([k, v]) => `<button class="fchip" data-filter="${k}:${v}" data-tip="Remove this filter">${GF_LABEL[k]}: <b>${esc(gfValue(k, v))}</b> <span aria-hidden="true">✕</span></button>`).join('')}<button class="lnk" data-clearf>Clear</button></span>` : '<span class="cue">Click a segment, stage, owner or status to filter</span>'}As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-defs aria-label="Show metric definitions">i</button></div>
+  <div class="meta"><button class="ftog" data-ftog aria-expanded="${st.fopen}"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 3h13l-5 6v4.5l-3 1.5V9z"/></svg>Filters${Object.keys(st.gf).length ? ` <b>${Object.keys(st.gf).length}</b>` : ''}<span class="car" aria-hidden="true">${st.fopen ? '▴' : '▾'}</span></button>${!st.fopen && Object.keys(st.gf).length ? `<span class="chips">${Object.entries(st.gf).map(([k, v]) => `<button class="fchip" data-filter="${k}:${v}" data-tip="Remove this filter">${GF_LABEL[k]}: <b>${esc(gfValue(k, v))}</b> <span aria-hidden="true">✕</span></button>`).join('')}<button class="lnk" data-clearf>Clear</button></span>` : '<span class="cue">Click a segment, stage, owner or status to filter</span>'}As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-defs aria-label="Show metric definitions">i</button></div>
   <div class="strip">${kp.map(([l, v, red, nav]) => `<div${nav ? ` class="go" data-nav="${nav}" tabindex="0" role="button" data-tip="Open the delayed accounts table"` : ''}><span>${l}</span><b${red ? ' class="red"' : ''}>${v}</b></div>`).join('')}</div>
+  ${st.fopen ? filterPanel(st) : ''}
   ${st.defs ? `<div class="defs"><button class="x" data-defs>Close</button><h5>Metric definitions</h5><dl style="margin:0">${DEFS.map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl></div>` : ''}`;
 }
 
@@ -259,7 +276,7 @@ function trendSVG(opts){
     else s += `<rect x="${x + bw * .3}" y="${y(v)}" width="${bw * .4}" height="${Math.max(0, y(0) - y(v))}" fill="${opts.color || '#3E5C76'}"><title>${m}: ${opts.tip(i)}</title></rect>`;
     s += `<text x="${x + bw / 2}" y="${H - 11}" text-anchor="middle" font-size="11.5" fill="#87919B">${m}</text>`;
   });
-  if (opts.target != null) s += `<line x1="${L}" x2="${W - Rr}" y1="${y(opts.target)}" y2="${y(opts.target)}" stroke="#56728F" stroke-width="1" stroke-dasharray="4 3"/><text x="${W - Rr}" y="${y(opts.target) - 5}" text-anchor="end" font-size="11.5" fill="#56728F">target ${opts.tf(opts.target)}</text>`;
+  if (opts.target != null) s += `<line x1="${L}" x2="${W - Rr}" y1="${y(opts.target)}" y2="${y(opts.target)}" stroke="#56728F" stroke-width="1" stroke-dasharray="4 3"/><text x="${W - Rr}" y="${y(opts.target) - 5}" text-anchor="end" font-size="11.5" fill="#56728F" paint-order="stroke" stroke="#fff" stroke-width="4">target ${opts.tf(opts.target)}</text>`;
   return s + '</svg>';
 }
 
@@ -661,18 +678,18 @@ function accountView(st){
 }
 
 function renderApp(el, st, interactive){
-  el.innerHTML = `<div class="app">${st.view === 'overview' ? overview(st) : st.view === 'delayed' ? delayedView(st) : accountView(st)}</div>`;
+  el.innerHTML = `<div class="app${st.fopen ? ' fopen' : ''}">${st.view === 'overview' ? overview(st) : st.view === 'delayed' ? delayedView(st) : accountView(st)}</div>`;
   // native SVG <title> tooltips become styled tooltips
   el.querySelectorAll('svg title').forEach(t => { t.parentNode.setAttribute('data-tip', t.textContent); t.remove(); });
   if (!interactive) { el.querySelectorAll('button,select,input,[tabindex]').forEach(n => { n.tabIndex = -1; n.setAttribute('aria-hidden', 'true'); }); el.querySelector('.app').style.pointerEvents = 'none'; }
 }
 
 function bindApp(el, st){
-  const rerender = () => { hideTip(); renderApp(el, st, true); };
+  const rerender = () => { hideTip(); renderApp(el, st, true); fit(); };
   el.addEventListener('click', e => {
-    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall],[data-pg]');
+    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall],[data-pg],[data-ftog]');
     if (!t) { if (st.colMenu && !e.target.closest('.colmenu')) { st.colMenu = false; rerender(); } return; }
-    if (!t.dataset.pg && !t.hasAttribute('data-colmenu') && !t.hasAttribute('data-colall') && !t.dataset.nav) st.page = 0;
+    if (!t.dataset.pg && !t.hasAttribute('data-ftog') && !t.hasAttribute('data-colmenu') && !t.hasAttribute('data-colall') && !t.dataset.nav) st.page = 0;
     if (t.dataset.filter) { const i = t.dataset.filter.indexOf(':'), k = t.dataset.filter.slice(0, i), v = t.dataset.filter.slice(i + 1); if (isOn(k, v)) delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
     else if (t.hasAttribute('data-clearf')) { st.gf = {}; applyFilter(); }
     else if (t.dataset.nav) { st.view = t.dataset.nav; st.defs = false; st.colMenu = false; }
@@ -682,6 +699,7 @@ function bindApp(el, st){
     else if (t.dataset.sort) { const k = t.dataset.sort; st.sort = st.sort.k === k ? {k, dir: -st.sort.dir} : {k, dir: k === 'daysDelayed' || k === 'risk' || k === 'arr' ? -1 : 1}; }
     else if (t.dataset.acc) { st.acc = t.dataset.acc; st.view = 'account'; st.colMenu = false; }
     else if (t.hasAttribute('data-reset')) { st.filt = {range:'All', stage:'All', seg:'All', owner:'All', region:'All'}; st.q = ''; }
+    else if (t.hasAttribute('data-ftog')) st.fopen = !st.fopen;
     else if (t.dataset.pg) { if (t.disabled) return; st.page = t.dataset.pg === 'prev' ? st.page - 1 : t.dataset.pg === 'next' ? st.page + 1 : +t.dataset.pg; }
     else if (t.hasAttribute('data-colmenu')) st.colMenu = !st.colMenu;
     else if (t.hasAttribute('data-colall')) st.hide = [];
@@ -693,6 +711,7 @@ function bindApp(el, st){
   });
   el.addEventListener('change', e => {
     if (e.target.dataset.f) { st.filt[e.target.dataset.f] = e.target.value; st.page = 0; rerender(); }
+    if (e.target.dataset.gf) { const k = e.target.dataset.gf; if (e.target.value === '') delete st.gf[k]; else st.gf[k] = e.target.value; applyFilter(); st.page = 0; if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } rerender(); }
     if (e.target.hasAttribute('data-per')) { st.per = +e.target.value; st.page = 0; rerender(); }
     if (e.target.hasAttribute('data-acc-sel')) { st.acc = e.target.value; rerender(); }
     if (e.target.dataset.col) { const c = e.target.dataset.col; st.hide = e.target.checked ? st.hide.filter(x => x !== c) : [...st.hide, c]; rerender(); }
@@ -715,13 +734,13 @@ document.addEventListener('click', e => { const c = e.target.closest('#app-host 
 /* =========================================================
    BOOT: load data, render, fit the 1260 × 980 canvas to the zone
    ========================================================= */
-const CANVAS = {w: 1260, h: 980};
+const CANVAS = {w: 1260, h: 980}, FPANEL = 66;   // the open filters section (top 157, 68 tall) pushes cards from 172 to 238
 function fit(){
   // Fill the zone's width (text stays readable); scroll vertically when the zone is shorter than the canvas.
   const box = document.getElementById('stage'), host = document.getElementById('app-host');
-  const w = box.clientWidth, s = Math.max(0.85, w / CANVAS.w);
+  const w = box.clientWidth, s = Math.max(0.85, w / CANVAS.w), ch = CANVAS.h + (appState.fopen ? FPANEL : 0);
   host.style.transform = `translate(${Math.max(0, (w - CANVAS.w * s) / 2)}px, 0) scale(${s})`;
-  document.getElementById('spacer').style.height = Math.ceil(CANVAS.h * s) + 'px';
+  document.getElementById('spacer').style.height = Math.ceil(ch * s) + 'px';
   box.style.overflowX = CANVAS.w * s > w + 1 ? 'auto' : 'hidden';
 }
 function showError(msg){
