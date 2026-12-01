@@ -135,7 +135,9 @@ function metrics(accts, bridge, ttm){
     const comp = accts.filter(a => a.goLive && monthOf(a.goLive) === i && a.goLive >= Date.UTC(2026, 0, 1) / DAY);
     const ont = comp.filter(a => a.goLive <= a.expected).length;
     return {m, started: accts.filter(a => monthOf(a.start) === i).length, completed: comp.length, onTime: ont, rate: comp.length ? ont / comp.length : null,
-      active: accts.filter(a => activeAt(a, ME[i])).length, delayed: accts.filter(a => activeAt(a, ME[i]) && a.expected < ME[i]).length};
+      active: accts.filter(a => activeAt(a, ME[i])).length, delayed: accts.filter(a => activeAt(a, ME[i]) && a.expected < ME[i]).length,
+      arrOnb: accts.filter(a => activeAt(a, ME[i])).reduce((t, a) => t + a.arr, 0), arrRisk: accts.filter(a => activeAt(a, ME[i]) && a.expected < ME[i]).reduce((t, a) => t + a.arr, 0),
+      avgDur: comp.length ? comp.reduce((t, a) => t + (a.goLive - a.start), 0) / comp.length : null};
   });
   const completed = accts.filter(a => a.status === 'Completed');
   const k = {total: accts.length, active: accts.filter(a => a.status === 'Active').length, completed: completed.length,
@@ -243,21 +245,6 @@ function filterPanel(st){
     <button class="lnk" data-clearf ${Object.keys(f).length ? '' : 'disabled'}>Clear all</button>
     <div class="fsum"><b>${n}</b> of ${BASE.accts.length} accounts</div>
   </div>`;
-}
-function header(st){
-  const k = DATA.k;
-  const kp = [['ARR', money(k.arr)], ['NRR · TTM', pct1(k.nrr)], ['GRR · TTM', pct1(k.grr), 1], ['Logo churn · TTM', pct1(k.logoChurn)],
-    ['ARR in onboarding', money(k.arrOnb)], ['ARR at risk', money(k.arrRisk), 1, 'delayed'], ['Avg time to live', k.avgDur == null ? '–' : Math.round(k.avgDur) + ' days']];
-  return `<div class="hd"><div class="eyebrow">ABC LLC · Customer onboarding</div><h1>Onboarding intelligence</h1></div>
-  <div class="anav" role="group" aria-label="Views">
-    <button data-nav="overview" aria-pressed="${st.view==='overview'}">${ICON.ov} Overview</button>
-    <button data-nav="delayed" aria-pressed="${st.view==='delayed'}">${ICON.tb} Delayed accounts</button>
-    <button data-nav="account" aria-pressed="${st.view==='account'}">${ICON.inv} Account investigation</button>
-  </div>
-  <div class="meta"><button class="ftog" data-ftog aria-expanded="${st.fopen}"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 3h13l-5 6v4.5l-3 1.5V9z"/></svg>Filters${Object.keys(st.gf).length ? ` <b>${Object.keys(st.gf).length}</b>` : ''}<span class="car" aria-hidden="true">${st.fopen ? '▴' : '▾'}</span></button>${!st.fopen && Object.keys(st.gf).length ? `<span class="chips">${Object.entries(st.gf).map(([k, v]) => `<button class="fchip" data-filter="${k}:${v}" data-tip="Remove this filter">${GF_LABEL[k]}: <b>${esc(gfValue(k, v))}</b> <span aria-hidden="true">✕</span></button>`).join('')}<button class="lnk" data-clearf>Clear</button></span>` : '<span class="cue">Click a segment, stage, owner or status to filter</span>'}As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-defs aria-label="Show metric definitions">i</button></div>
-  <div class="strip">${kp.map(([l, v, red, nav]) => `<div${nav ? ` class="go" data-nav="${nav}" tabindex="0" role="button" data-tip="Open the delayed accounts table"` : ''}><span>${l}</span><b${red ? ' class="red"' : ''}>${v}</b></div>`).join('')}</div>
-  ${st.fopen ? filterPanel(st) : ''}
-  ${st.defs ? `<div class="defs"><button class="x" data-defs>Close</button><h5>Metric definitions</h5><dl style="margin:0">${DEFS.map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl></div>` : ''}`;
 }
 
 /* bar trend in the reference style: outline comparison bar behind, solid current bar in front */
@@ -475,6 +462,309 @@ function rowsPanel(x, y, w, h, title, desc, rows, extra){
   </div>`;
 }
 
+/* =========================================================
+   MULTI-PAGE SHELL: navigation rail, page header, segmented filters, KPI tiles
+   ========================================================= */
+const PAGES = [
+  {id: 'overview', g: 'Monitor', t: 'Overview', q: 'Are onboardings landing on time?', ic: 'ov'},
+  {id: 'revenue', g: 'Monitor', t: 'Revenue & retention', q: 'How much ARR is waiting to go live, and are we keeping it?', ic: 'rev'},
+  {id: 'delayed', g: 'Investigate', t: 'Delayed accounts', q: 'Which accounts are late, and why?', ic: 'tb'},
+  {id: 'stages', g: 'Investigate', t: 'Stage bottlenecks', q: 'Where does onboarding stall?', ic: 'stg'},
+  {id: 'account', g: 'Investigate', t: 'Account investigation', q: 'What is holding this account back?', ic: 'inv'},
+  {id: 'team', g: 'Optimise', t: 'Team & owners', q: 'Who needs help to land their accounts?', ic: 'team'},
+  {id: 'about', g: 'About', t: 'Definitions & how to use', q: 'What does each number mean?', ic: 'info'}
+];
+Object.assign(ICON, {
+  rev: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12l4-4 3 3 5-6"/><path d="M10 5h4v4"/></svg>',
+  stg: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h12l-4.5 5.5V13l-3 1.5V8.5z"/></svg>',
+  team: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="5.5" r="2.5"/><path d="M1.5 14c.6-2.6 2.3-4 4.5-4s3.9 1.4 4.5 4"/><circle cx="11.5" cy="6" r="2"/><path d="M11 10c1.8.1 3 1.3 3.5 3.5"/></svg>',
+  info: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6.5"/><path d="M8 7v4.5M8 4.6v.1"/></svg>'
+});
+const REG_SHORT = {'North America': 'N. America'};
+
+function rail(st){
+  const groups = [...new Set(PAGES.map(p => p.g))];
+  return `<nav class="rail" aria-label="Pages">
+    <div class="brand"><div class="logo">ABC</div><div class="bt"><b>Onboarding intelligence</b><span>ABC LLC · Customer success</span></div></div>
+    ${groups.map(g => `<div class="grp"><span class="gl">${g}</span>${PAGES.filter(p => p.g === g).map(p => `<button data-nav="${p.id}" aria-current="${st.view === p.id ? 'page' : 'false'}" data-tipr="${p.t}">${ICON[p.ic]}<span class="nl">${p.t}</span></button>`).join('')}</div>`).join('')}
+    <div class="rf"><span class="live"></span><span class="nl">Data as of 30 Nov 2026<br>${SOURCE} · fake data</span></div>
+  </nav>`;
+}
+
+function segCtl(k, label, vals){
+  const cur = appState.gf[k];
+  return `<div class="segc"><span class="sl">${label}</span><div class="sg" role="group" aria-label="${label}">
+    <button data-setf="${k}:" aria-pressed="${cur == null}">All</button>
+    ${vals.map(v => `<button data-setf="${k}:${esc(v)}" aria-pressed="${cur === v}">${esc(REG_SHORT[v] || v)}</button>`).join('')}</div></div>`;
+}
+
+function header(st){
+  const P = PAGES.find(p => p.id === st.view) || PAGES[0];
+  const extra = Object.entries(st.gf).filter(([k]) => k !== 'seg' && k !== 'region');
+  const nExtra = extra.length;
+  return `<div class="crumb">${P.g} / ${P.t}</div>
+  <div class="ttl"><h1>${P.t}</h1><span class="q">${P.q}</span></div>
+  <div class="meta">As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-nav="about" aria-label="Definitions and how to use">i</button></div>
+  <div class="fbar">
+    ${segCtl('seg', 'Segment', SEGMENTS)}
+    ${segCtl('region', 'Region', REGIONS)}
+    <button class="ftog" data-ftog aria-expanded="${st.fopen}"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1.5 3h13l-5 6v4.5l-3 1.5V9z"/></svg>More filters${nExtra ? ` <b>${nExtra}</b>` : ''}<span class="car" aria-hidden="true">${st.fopen ? '▴' : '▾'}</span></button>
+    ${!st.fopen && nExtra ? `<span class="chips">${extra.map(([k, v]) => `<button class="fchip" data-filter="${k}:${v}" data-tip="Remove this filter">${GF_LABEL[k]}: <b>${esc(gfValue(k, v))}</b> <span aria-hidden="true">✕</span></button>`).join('')}</span>` : ''}
+    ${Object.keys(st.gf).length ? '<button class="lnk clr" data-clearf>Clear all</button>' : '<span class="cue">Tip: click any chart to filter every page</span>'}
+  </div>
+  ${st.fopen ? filterPanel(st) : ''}
+  <div class="tiles">${tilesFor(st).map(tile).join('')}</div>`;
+}
+
+/* KPI tile: label, value, comparison line, mini bar sparkline (current period dark) */
+function sparkBars(vals, red){
+  const v = vals.map(x => x == null ? null : +x), ok = v.filter(x => x != null);
+  if (ok.length < 2) return '';
+  const W = 160, H = 21, mx = Math.max(...ok), mn = Math.min(...ok), lo = mn - (mx - mn || mx * .1) * .6, bw = W / v.length;
+  return `<svg class="spk" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${v.map((x, i) => x == null ? '' : `<rect x="${i * bw + 1}" y="${H - Math.max(1.5, H * (x - lo) / (mx - lo || 1))}" width="${Math.max(1, bw - 2)}" height="${Math.max(1.5, H * (x - lo) / (mx - lo || 1))}" rx="1" fill="${i === v.length - 1 ? (red ? '#C4553F' : '#1F2B36') : '#DCE3EA'}"/>`).join('')}</svg>`;
+}
+function tile(o){
+  return `<div class="tile${o.nav ? ' go' : ''}"${o.nav ? ` data-nav="${o.nav}" role="button" tabindex="0"` : ''}${o.tip ? ` data-tip="${esc(o.tip)}"` : ''}>
+    <span class="tl">${o.l}</span><b class="${o.red ? 'red' : ''}">${o.v}</b><span class="ts ${o.cls || ''}">${o.sub || '&nbsp;'}</span>${o.spark ? sparkBars(o.spark, o.red) : ''}</div>`;
+}
+const signPts = d => `${d >= 0 ? '▲' : '▼'} ${Math.abs(d * 100).toFixed(1)} pts`;
+function tilesFor(st){
+  const {k, series, ttm, bridge, accts} = DATA, n = bridge.length, win = bridge.slice(n - 12);
+  const del = accts.filter(a => a.delayed), act = accts.filter(a => a.status === 'Active');
+  const sum = f => win.reduce((s, r) => s + r[f], 0);
+  if (st.view === 'revenue') return [
+    {l: 'New ARR · TTM', v: money(sum('newArr')), sub: `${win.reduce((s, r) => s + r.newLogos, 0)} new logos`, spark: win.map(r => r.newArr)},
+    {l: 'Expansion · TTM', v: money(sum('exp')), sub: `${pct1(sum('exp') / win[0].start)} of starting ARR`, spark: win.map(r => r.exp)},
+    {l: 'Contraction · TTM', v: '−' + money(sum('con')), red: 1, sub: `${pct1(sum('con') / win[0].start)} of starting ARR`, spark: win.map(r => r.con)},
+    {l: 'Churned ARR · TTM', v: '−' + money(sum('chu')), red: 1, sub: `${pct1(sum('chu') / win[0].start)} of starting ARR`, spark: win.map(r => r.chu)},
+    {l: 'Customers', v: bridge[n - 1].endLogos.toLocaleString('en-US'), sub: `▲ ${bridge[n - 1].endLogos - win[0].startLogos} in 12 months`, cls: 'good', spark: win.map(r => r.endLogos)},
+    {l: 'Logo churn · TTM', v: pct1(k.logoChurn), red: 1, sub: `${win.reduce((s, r) => s + r.churnLogos, 0)} customers lost`, spark: ttm.map(r => r.logoChurn)}
+  ];
+  if (st.view === 'delayed') {
+    const avgLate = del.length ? Math.round(del.reduce((s, a) => s + a.daysDelayed, 0) / del.length) : 0;
+    const quiet = act.filter(a => ASOF - a.lastAct > 14).length, high = del.filter(a => a.risk === 'High').length;
+    const oldest = act.filter(a => a.blockerRaised).reduce((m, a) => Math.max(m, ASOF - a.blockerRaised), 0);
+    return [
+      {l: 'Delayed accounts', v: k.delayed, red: 1, sub: `${pct(k.delayed / Math.max(1, k.active))} of active`, spark: series.map(s => s.delayed)},
+      {l: 'ARR at risk', v: money(k.arrRisk), red: 1, sub: `${pct(k.arrRisk / Math.max(1, k.arrOnb))} of ARR in onboarding`, spark: series.map(s => s.arrRisk)},
+      {l: 'Avg days late', v: avgLate + ' d', sub: `longest ${del.reduce((m, a) => Math.max(m, a.daysDelayed), 0)} days`},
+      {l: 'High risk', v: high, red: high > 0, sub: '>30 days late or quiet >14 d'},
+      {l: 'Quiet accounts', v: quiet, sub: 'no activity for 14+ days'},
+      {l: 'Oldest open blocker', v: oldest + ' d', sub: 'days since it was raised'}
+    ];
+  }
+  if (st.view === 'stages') {
+    const blocked = act.filter(a => a.blocker !== 'None');
+    const byB = Object.entries(blocked.reduce((m, a) => (m[a.blocker] = (m[a.blocker] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1]);
+    const med = STAGES.map((nm, s) => { const v = accts.map(a => stageRatio(a, s)).filter(x => x != null).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : 0; });
+    const lateBy = STAGES.map((nm, s) => del.filter(a => a.curStage === s).length), lateStage = lateBy.indexOf(Math.max(...lateBy));
+    const lateDays = del.map(a => a.daysDelayed).sort((a, b) => a - b);
+    return [
+      {l: 'Open blockers', v: blocked.length, red: blocked.length > 0, sub: `${pct(blocked.length / Math.max(1, act.length))} of active accounts`},
+      {l: 'ARR blocked', v: money(blocked.reduce((s, a) => s + a.arr, 0)), red: 1, sub: 'ARR of accounts with a blocker'},
+      {l: 'Most delays sit in', v: STAGE_AB[lateStage], sub: `${lateBy[lateStage]} of ${del.length} delayed accounts`},
+      {l: 'Top blocker', v: byB[0] ? byB[0][1] : 0, sub: byB[0] ? byB[0][0] : 'none open', tip: byB[0] ? byB[0][0] : ''},
+      {l: 'Stuck in UAT', v: act.filter(a => a.curStage === 4).length, sub: `${act.filter(a => a.curStage === 4 && a.delayed).length} of them late`},
+      {l: 'Median days late', v: (lateDays.length ? lateDays[Math.floor(lateDays.length / 2)] : 0) + ' d', sub: 'across delayed accounts'}
+    ];
+  }
+  if (st.view === 'team') {
+    const per = OWNERS.map(o => { const a = act.filter(x => x.owner === o); return {o, n: a.length, d: a.filter(x => x.delayed).length}; }).filter(r => r.n);
+    const busiest = per.slice().sort((a, b) => b.n - a.n)[0] || {o: '–', n: 0};
+    const worst = per.slice().sort((a, b) => b.d / b.n - a.d / a.n)[0] || {o: '–', n: 1, d: 0};
+    const ot = OWNERS.map(o => { const c = accts.filter(x => x.owner === o && x.status === 'Completed'); return {o, r: c.length ? c.filter(x => x.goLive <= x.expected).length / c.length : null, c: c.length}; }).filter(r => r.r != null && r.c >= 5).sort((a, b) => b.r - a.r);
+    return [
+      {l: 'Owners', v: per.length, sub: 'with active onboardings'},
+      {l: 'Active per owner', v: (act.length / Math.max(1, per.length)).toFixed(1), sub: 'average workload'},
+      {l: 'Busiest owner', v: busiest.n, sub: busiest.o + ' · active accounts'},
+      {l: 'Highest delay rate', v: pct(worst.d / Math.max(1, worst.n)), red: 1, sub: worst.o},
+      {l: 'Best on-time rate', v: ot[0] ? pct(ot[0].r) : '–', cls: 'good', sub: ot[0] ? ot[0].o + ' · completed' : ''},
+      {l: 'ARR at risk', v: money(k.arrRisk), red: 1, sub: `${k.delayed} delayed accounts`, nav: 'delayed'}
+    ];
+  }
+  if (st.view === 'account') {
+    const a = DATA.accts.find(x => x.id === st.acc) || BASE.accts.find(x => x.id === st.acc);
+    const done = a.acts.filter(x => x.done).length;
+    return [
+      {l: 'ARR', v: money(a.arr), sub: `${a.seg} · ${a.region}`},
+      {l: 'Days late', v: a.daysDelayed || 0, red: a.daysDelayed > 0, sub: `expected ${fmtS(a.expected)}`},
+      {l: 'Progress', v: pct(a.progress), sub: a.status === 'Completed' ? 'live' : 'in ' + STAGES[a.curStage]},
+      {l: 'Days elapsed', v: (a.goLive || ASOF) - a.start, sub: `since ${fmtS(a.start)}`},
+      {l: 'Activities done', v: `${done}/${a.acts.length}`, sub: `${a.acts.filter(x => x.blocked).length} blocked`},
+      {l: 'Open blocker', v: a.blockerRaised ? (ASOF - a.blockerRaised) + ' d' : '–', red: !!a.blockerRaised, sub: a.blocker === 'None' ? 'no open blocker' : a.blocker, tip: a.blocker}
+    ];
+  }
+  // overview + about: company context
+  return [
+    {l: 'ARR', v: money(k.arr), sub: `▲ ${money(k.arr - win[0].start)} in 12 months`, cls: 'good', spark: win.map(r => r.end)},
+    {l: 'NRR · TTM', v: pct1(k.nrr), sub: `${signPts(k.nrr - ttm[0].nrr)} vs Jan`, cls: k.nrr < ttm[0].nrr ? 'bad' : 'good', spark: ttm.map(r => r.nrr)},
+    {l: 'GRR · TTM', v: pct1(k.grr), red: 1, sub: `${signPts(k.grr - ttm[6].grr)} vs Jul`, cls: 'bad', spark: ttm.map(r => r.grr)},
+    {l: 'ARR in onboarding', v: money(k.arrOnb), sub: `${k.active} active accounts`, spark: series.map(s => s.arrOnb)},
+    {l: 'ARR at risk', v: money(k.arrRisk), red: 1, sub: `${k.delayed} delayed · click to open`, spark: series.map(s => s.arrRisk), nav: 'delayed'},
+    {l: 'Avg time to live', v: k.avgDur == null ? '–' : Math.round(k.avgDur) + ' d', sub: `${k.completed} completed`, spark: series.map(s => s.avgDur)}
+  ];
+}
+
+/* ---------- shared helpers for the new pages ---------- */
+function stageRatio(a, s){ const st = a.stages.find(x => x.s === s); if (!st || !a.planned[s]) return null; const e = st.end || (a.cancelDate || a.pauseDate || ASOF); return (e - st.start) / a.planned[s]; }
+const card = (x, y, w, h, title, body, extra) => `<div class="crd" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"${extra || ''}><div class="ptitle">${title}</div>${body}</div>`;
+
+/* overview: severity cards for the accounts that need attention */
+function needsAttention(){
+  const rank = {High: 0, Medium: 1, Low: 2};
+  const list = DATA.accts.filter(a => a.delayed).sort((a, b) => rank[a.risk] - rank[b.risk] || b.arr - a.arr).slice(0, 3);
+  const body = `<div class="nlist">${list.map(a => `<button class="ncard ${a.risk}" data-acc="${a.id}">
+      <span class="nh"><b>${esc(a.name)}</b><span class="pill ${a.risk}">${a.risk}</span></span>
+      <span class="nd">${a.daysDelayed} days late · ${STAGES[a.curStage]} · ${esc(a.blocker === 'None' ? 'no blocker logged' : a.blocker)}</span>
+      <span class="na">${money(a.arr)} ARR<span aria-hidden="true">›</span></span></button>`).join('') || '<div class="empty">No delayed accounts in this selection.</div>'}
+    <button class="lnk more" data-nav="delayed">View all ${DATA.k.delayed} delayed accounts →</button></div>`;
+  return card(647, 698, 579, 248, 'Needs attention now <em>| highest risk first, then ARR · click to investigate</em>', body);
+}
+
+/* ---------- Revenue & retention ---------- */
+function monthlyBridgeSVG(W, H){
+  const br = DATA.bridge, win = br.slice(br.length - 12), MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const up = Math.max(...win.map(r => r.newArr + r.exp)), dn = Math.max(...win.map(r => r.con + r.chu));
+  const L = 76, R = 13, T = 21, B = 47, ih = H - T - B, top = Math.ceil(up / 5e5) * 5e5, bot = Math.ceil(dn / 5e5) * 5e5;
+  const y = v => T + ih * (top - v) / (top + bot), bw = (W - L - R) / win.length;
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  [top, top / 2, 0, -bot].forEach(v => s += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="${v ? '#ECEEF0' : '#A9B6C2'}" ${v ? 'stroke-dasharray="1 3"' : ''}/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11.5" fill="#87919B">${v ? (v > 0 ? '+' : '−') + money(Math.abs(v)) : '0'}</text>`);
+  win.forEach((r, i) => {
+    const x = L + i * bw + bw * .22, w = bw * .56, net = r.newArr + r.exp - r.con - r.chu, lab = `${MON[r.mo]} '${String(r.y).slice(2)}`;
+    s += `<g data-k="m${i}" data-tip="${lab}: +${money(r.newArr)} new · +${money(r.exp)} expansion · −${money(r.con)} contraction · −${money(r.chu)} churn · ending ARR ${money(r.end)}">`;
+    s += `<rect x="${x}" y="${y(r.newArr)}" width="${w}" height="${y(0) - y(r.newArr)}" fill="#34506D"/>`;
+    s += `<rect x="${x}" y="${y(r.newArr + r.exp)}" width="${w}" height="${y(r.newArr) - y(r.newArr + r.exp)}" fill="#A3B6C8"/>`;
+    s += `<rect x="${x}" y="${y(0)}" width="${w}" height="${y(-r.con) - y(0)}" fill="#EBB8AC"/>`;
+    s += `<rect x="${x}" y="${y(-r.con)}" width="${w}" height="${y(-r.con - r.chu) - y(-r.con)}" fill="#C4553F"/>`;
+    s += `<text x="${x + w / 2}" y="${y(r.newArr + r.exp) - 5}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1F2B36">${net >= 0 ? '+' : '−'}${money(Math.abs(net))}</text>`;
+    s += `<text x="${x + w / 2}" y="${H - 26}" text-anchor="middle" font-size="11.5" fill="#4A5763">${lab}</text>`;
+    s += `<text x="${x + w / 2}" y="${H - 8}" text-anchor="middle" font-size="11.5" fill="#87919B">${money(r.end)}</text></g>`;
+  });
+  s += `<text x="${L - 8}" y="${H - 8}" text-anchor="end" font-size="11.5" fill="#87919B">ending ARR</text>`;
+  return s + '</svg>';
+}
+function arrWaitingSVG(W, H){
+  const act = DATA.accts.filter(a => a.status === 'Active'), MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const bk = [{l: 'Overdue', f: a => a.expected < ASOF, red: 1}];
+  for (let m = 0; m < 5; m++) { const y0 = Date.UTC(2026, 11 + m, 1) / DAY, y1 = Date.UTC(2026, 12 + m, 1) / DAY, d = new Date(y0 * DAY); bk.push({l: `${MON[d.getUTCMonth()]} '${String(d.getUTCFullYear()).slice(2)}`, f: a => a.expected >= Math.max(y0, ASOF) && a.expected < y1}); }
+  bk.push({l: 'Later', f: a => a.expected >= Date.UTC(2027, 4, 1) / DAY});
+  bk.forEach(b => { b.a = act.filter(b.f); b.v = b.a.reduce((s, a) => s + a.arr, 0); });
+  const mx = Math.max(1, ...bk.map(b => b.v)), L = 8, T = 34, B = 47, bw = (W - L * 2) / bk.length, y = v => T + (H - T - B) * (1 - v / mx);
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  bk.forEach((b, i) => {
+    const x = L + i * bw + bw * .2, w = bw * .6;
+    s += `<g${b.red ? ' data-nav="delayed" style="cursor:pointer"' : ''} data-tip="${b.l}: ${money(b.v)} ARR across ${b.a.length} accounts${b.red ? ' · click to open the delayed table' : ''}">`;
+    s += `<rect x="${x}" y="${y(b.v)}" width="${w}" height="${Math.max(1.5, y(0) - y(b.v))}" rx="2" fill="${b.red ? '#C4553F' : '#7C95AE'}"/>`;
+    s += `<text x="${x + w / 2}" y="${y(b.v) - 5}" text-anchor="middle" font-size="11.5" font-weight="600" fill="${b.red ? '#C4553F' : '#1F2B36'}">${money(b.v)}</text>`;
+    s += `<text x="${x + w / 2}" y="${H - 26}" text-anchor="middle" font-size="11.5" fill="#4A5763">${b.l}</text>`;
+    s += `<text x="${x + w / 2}" y="${H - 8}" text-anchor="middle" font-size="11.5" fill="#87919B">${b.a.length} acc.</text></g>`;
+  });
+  return s + `<line x1="${L}" x2="${W - L}" y1="${y(0)}" y2="${y(0)}" stroke="#A9B6C2"/></svg>`;
+}
+function revenueView(st){
+  let h = header(st);
+  h += card(34, 172, 1192, 380, `Monthly ARR movement <em>| what each month added and lost · Dec 2025 – Nov 2026</em><span class="lg"><span>${KEY('#34506D')}new</span><span>${KEY('#A3B6C8')}expansion</span><span>${KEY('#EBB8AC', '#C4553F')}contraction</span><span>${KEY('#C4553F')}churn</span></span>`,
+    `<div style="position:absolute;left:16px;top:47px">${monthlyBridgeSVG(1158, 318)}</div>`);
+  h += card(34, 565, 600, 381, `ARR bridge and retention <em>| trailing 12 months</em><span class="lg"><span>${KEY('#7C95AE')}added</span><span>${KEY('#C4553F')}lost</span></span>`,
+    `<div style="position:absolute;left:16px;top:47px">${retentionSVG(566, 318)}</div>`);
+  h += card(647, 565, 579, 381, `ARR waiting to go live <em>| active accounts by expected go-live month · red is already overdue</em>`,
+    `<div style="position:absolute;left:16px;top:47px">${arrWaitingSVG(547, 318)}</div>`);
+  return h;
+}
+
+/* ---------- Stage bottlenecks ---------- */
+const PACE = [[1.1, '#DCE3EA', 'on plan (≤1.1×)'], [1.6, '#A3B6C8', 'slower (≤1.6×)'], [2.5, '#EBB8AC', 'much slower (≤2.5×)'], [Infinity, '#C4553F', 'severely slow (>2.5×)']];
+const paceCol = r => PACE.find(p => r <= p[0])[1];
+function stagesView(st){
+  let h = header(st);
+  const act = DATA.accts.filter(a => a.status === 'Active').sort((a, b) => b.daysDelayed - a.daysDelayed || a.expected - b.expected);
+  const cols = `grid-template-columns:200px 58px repeat(6,1fr)`;
+  const heat = `<div class="hm-head" style="${cols}"><span>Account</span><span>Late</span>${STAGE_AB.map(s => `<span>${s}</span>`).join('')}</div>
+    <div class="hm" role="table">${act.map(a => `<div class="hm-row" style="${cols}" data-acc="${a.id}" role="row" tabindex="0">
+      <span class="hm-n"><b>${esc(a.name)}</b><small>${a.owner} · ${a.seg}</small></span>
+      <span class="hm-l ${a.delayed ? 'red' : ''}">${a.delayed ? a.daysDelayed + ' d' : 'on track'}</span>
+      ${STAGES.map((nm, s) => { const r = stageRatio(a, s), cur = a.curStage === s; return `<span class="hm-c${cur ? ' cur' + (a.delayed ? ' late' : '') : ''}" style="background:${r == null ? '#F3F5F7' : paceCol(r)}" data-tip="${esc(a.name)} · ${nm}: ${r == null ? 'not started' : r.toFixed(1) + '× planned days (' + Math.round(r * a.planned[s]) + ' of ' + a.planned[s] + ')' + (cur ? ' · current stage' : '')}"></span>`; }).join('')}
+    </div>`).join('')}</div>`;
+  h += card(34, 172, 760, 774, `Stage pace by account <em>| actual ÷ planned days · current stage outlined · click a row to investigate</em>`,
+    `<div class="hm-lg">${PACE.map(p => `<span>${KEY(p[1], p[1] === '#DCE3EA' ? '#A9B6C2' : p[1])}${p[2]}</span>`).join('')}<span>${KEY('#F3F5F7', '#A9B6C2')}not started</span></div>${heat}`);
+  // blockers by type
+  const blocked = DATA.accts.filter(a => a.status === 'Active' && a.blocker !== 'None');
+  const byB = Object.values(blocked.reduce((m, a) => { (m[a.blocker] ||= {b: a.blocker, n: 0, arr: 0}); m[a.blocker].n++; m[a.blocker].arr += a.arr; return m; }, {})).sort((a, b) => b.n - a.n || b.arr - a.arr);
+  const mx = Math.max(1, ...byB.map(b => b.n));
+  h += card(807, 172, 419, 380, `Open blockers by type <em>| active accounts · click to list them</em>`,
+    `<div class="blist">${byB.map(b => `<button class="brow" data-goq="${esc(b.b)}" data-tip="Open the delayed table searched for this blocker"><span class="bl"><span>${esc(b.b)}</span><b>${b.n} · ${money(b.arr)}</b></span><i style="width:${b.n / mx * 100}%"></i></button>`).join('') || '<div class="empty">No open blockers in this selection.</div>'}</div>`);
+  // days in stage vs plan
+  h += card(807, 565, 419, 381, `Days in stage vs plan <em>| median of finished stages</em><span class="lg"><span>${KEY('#A9B6C2')}plan</span><span>${KEY('#34506D')}actual</span></span>`,
+    `<div style="position:absolute;left:16px;top:47px">${dwellSVG(387, 318)}</div>`);
+  return h;
+}
+function dwellSVG(W, H){
+  const rows = STAGES.map((nm, s) => {
+    const fin = DATA.accts.map(a => { const st = a.stages.find(x => x.s === s && x.done); return st ? {act: st.end - st.start, plan: a.planned[s]} : null; }).filter(Boolean);
+    const med = arr => { const v = arr.slice().sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : 0; };
+    return {nm, n: fin.length, act: med(fin.map(f => f.act)), plan: med(fin.map(f => f.plan))};
+  });
+  const L = 112, R = 72, mx = Math.max(1, ...rows.map(r => Math.max(r.act, r.plan))) * 1.05, x = v => L + (W - L - R) * v / mx, rh = (H - 21) / rows.length;
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  rows.forEach((r, i) => {
+    const cy = 8 + i * rh + rh / 2, over = r.plan && r.act > r.plan * 1.2;
+    s += `<g data-k="dw${i}" data-tip="${r.nm}: median ${Math.round(r.act)} days vs ${Math.round(r.plan)} planned · ${r.n} finished">`;
+    s += `<text x="0" y="${cy + 4}" font-size="11.5" fill="#4A5763">${r.nm}</text>`;
+    s += `<line x1="${x(Math.min(r.act, r.plan))}" x2="${x(Math.max(r.act, r.plan))}" y1="${cy}" y2="${cy}" stroke="${over ? '#EBB8AC' : '#C7D3DE'}" stroke-width="5" stroke-linecap="round"/>`;
+    s += `<circle cx="${x(r.plan)}" cy="${cy}" r="5" fill="#fff" stroke="#A9B6C2" stroke-width="2"/><circle cx="${x(r.act)}" cy="${cy}" r="5.5" fill="${over ? '#C4553F' : '#34506D'}"/>`;
+    s += `<text x="${W}" y="${cy + 4}" text-anchor="end" font-size="11.5" font-weight="600" fill="${over ? '#C4553F' : '#1F2B36'}">${Math.round(r.act)} d <tspan font-weight="400" fill="#87919B">/ ${Math.round(r.plan)}</tspan></text></g>`;
+  });
+  return s + `<text x="${L}" y="${H - 2}" font-size="11.5" fill="#87919B">days · actual / planned</text></svg>`;
+}
+
+/* ---------- Team & owners ---------- */
+function teamView(st){
+  let h = header(st);
+  const rows = OWNERS.map(o => {
+    const all = DATA.accts.filter(a => a.owner === o), act = all.filter(a => a.status === 'Active'), del = act.filter(a => a.delayed), comp = all.filter(a => a.status === 'Completed');
+    return {o, regions: [...new Set(all.map(a => REG_SHORT[a.region] || a.region))].join(', '), n: act.length, d: del.length, r: act.length ? del.length / act.length : 0,
+      late: del.length ? Math.round(del.reduce((s, a) => s + a.daysDelayed, 0) / del.length) : 0, ot: comp.length ? comp.filter(a => a.goLive <= a.expected).length / comp.length : null,
+      onb: act.reduce((s, a) => s + a.arr, 0), risk: del.reduce((s, a) => s + a.arr, 0)};
+  }).filter(r => r.n || r.ot != null).sort((a, b) => b.r - a.r || b.d - a.d);
+  const mxN = Math.max(1, ...rows.map(r => r.n));
+  const tbl = `<div class="otbl"><table><colgroup><col style="width:34px"><col style="width:150px"><col style="width:180px"><col><col style="width:200px"><col style="width:110px"><col style="width:120px"><col style="width:130px"><col style="width:120px"></colgroup>
+    <thead><tr><th>#</th><th>Owner</th><th>Regions</th><th>Active workload</th><th>% delayed</th><th>Avg days late</th><th>On-time (done)</th><th>ARR in onboarding</th><th>ARR at risk</th></tr></thead>
+    <tbody>${rows.map((r, i) => `<tr data-filter="owner:${r.o}" class="${isOn('owner', r.o) ? 'on' : ''}" tabindex="0" data-tip="Click to filter the dashboard to ${r.o}">
+      <td class="ix">${i + 1}</td><td><b>${r.o}</b></td><td>${r.regions}</td>
+      <td><div class="ub2"><span>${r.n}</span><i style="width:${r.n / mxN * 100}%"></i></div></td>
+      <td><div class="vb2"><span class="${r.r > .3 ? 'red' : ''}">${pct(r.r)}</span><i style="width:${r.r * 100}%"></i></div></td>
+      <td>${r.d ? r.late + ' d' : '–'}</td><td>${r.ot == null ? '–' : pct(r.ot)}</td><td>${money(r.onb)}</td><td class="${r.risk ? 'red' : ''}">${r.risk ? money(r.risk) : '–'}</td></tr>`).join('')}</tbody></table></div>`;
+  h += card(34, 172, 1192, 380, `Owner scorecard <em>| sorted by share of active accounts delayed · click a row to filter</em>`, tbl);
+  h += card(34, 565, 600, 381, `Owner rank by % delayed <em>| Jun – Nov month-ends · click a line to filter</em>`, `<div style="position:absolute;left:16px;top:47px">${bumpSVG(566, 318)}</div>`);
+  const vb = ['Status', 'Segment', 'Region'].includes(st.viewBy) ? st.viewBy : 'Segment', act = DATA.accts.filter(a => a.status === 'Active'), k = DATA.k;
+  const vbSel = `<span style="position:absolute;left:0;top:0">View by:<span class="seg">${['Status', 'Segment', 'Region'].map(o => `<button data-vb="${o}" aria-pressed="${o === vb}">${o}</button>`).join('')}</span> <em style="margin-left:5px">| ${vb === 'Status' ? 'share | count, all accounts' : '% delayed | active'}</em></span>`;
+  if (vb === 'Status') {
+    const stat = STATUSES.map(s => ({l: s, n: DATA.accts.filter(a => a.status === s).length}));
+    h += rowsPanel(647, 565, 579, 381, '', '', stat.map(s => ({l: s.l, f: s.n / Math.max(1, k.total), v: `${pct(s.n / Math.max(1, k.total))} | ${s.n}`, h: 47, click: 'status:' + s.l})), vbSel);
+  } else {
+    const key = vb === 'Segment' ? 'seg' : 'region', list = vb === 'Segment' ? SEGMENTS : REGIONS;
+    h += rowsPanel(647, 565, 579, 381, '', '', list.map(v => { const a = act.filter(x => x[key] === v), d = a.filter(x => x.delayed); return {l: v, f: a.length ? d.length / a.length : 0, v: `${a.length ? pct(d.length / a.length) : '–'} | ${a.length}`, h: 47, click: key + ':' + v}; }), vbSel);
+  }
+  return h.replace('<div class="ptitle"> <em>| </em>', '<div class="ptitle">');
+}
+
+/* ---------- About ---------- */
+function aboutView(st){
+  let h = header(st);
+  const steps = [
+    ['Pick a page from the rail on the left', 'Hover the rail to see page names. Monitor pages answer "how are we doing", Investigate pages answer "why", Optimise answers "who needs help".'],
+    ['Filter once, everywhere', 'Use the Segment and Region switches, More filters, or click any segment, stage, owner or status in a chart. Every page, tile and table follows the same filter. Clear all resets it.'],
+    ['Drill from a number to an account', 'ARR at risk and the red Overdue bar open the delayed-accounts table. Rows, dots and severity cards open the account investigation page.'],
+    ['Read the tiles', 'Each tile shows the value, how it changed, and a mini bar history where the dark bar is the latest month.'],
+    ['Trust the source line', 'The rail footer and header say where the numbers came from: Live from Tableau inside the workbook, Preview (CSV) in a browser.']
+  ];
+  h += card(34, 172, 590, 774, 'How to use this dashboard', `<ol class="steps">${steps.map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join('')}</ol>
+    <div class="srcbox"><b>Data</b><span>Four tables: onboarding accounts, onboarding stages, onboarding activities and the monthly ARR bridge. ABC LLC is a fictional company and all data is fake, as of 30 Nov 2026.</span></div>`);
+  h += card(637, 172, 589, 774, 'Metric definitions', `<dl class="defl">${DEFS.map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl>`);
+  return h;
+}
+
+
 function overview(st){
   const {accts, series, k} = DATA;
   const act = accts.filter(a => a.status === 'Active');
@@ -501,21 +791,7 @@ function overview(st){
   h += `<div class="crd" style="left:647px;top:435px;width:579px;height:250px">
     <div class="ptitle">Stage flow <em>| segment → current stage → schedule · click to filter</em></div>
     <div style="position:absolute;left:16px;top:44px">${sankeySVG(547, 196)}</div></div>`;
-  // view-by panel: bars per dimension, or a curved rank bump for owners
-  const vb = st.viewBy;
-  const vbSel = `<span style="position:absolute;left:0;top:0">View by:<span class="seg">${['Status','Segment','Region','Owner','Owner rank'].map(o => `<button data-vb="${o}" aria-pressed="${o === vb}">${o}</button>`).join('')}</span> <em style="margin-left:5px">| ${vb === 'Owner rank' ? 'rank by % delayed' : vb === 'Status' ? 'share | count, all accounts' : '% delayed | active'}</em></span>`;
-  if (vb === 'Owner rank') {
-    h += `<div class="crd" style="left:647px;top:698px;width:579px;height:248px"><div class="ptitle">${vbSel}</div><div style="position:absolute;left:16px;top:42px">${bumpSVG(547, 192)}</div></div>`;
-  } else if (vb === 'Status') {
-    const stat = ['Active','Completed','Paused','Cancelled'].map(s => ({l:s, n:accts.filter(a => a.status === s).length}));
-    h += rowsPanel(647, 698, 579, 248, '', '', stat.map(s => ({l:s.l, f:s.n / Math.max(1, k.total), v:`${pct(s.n / Math.max(1, k.total))} | ${s.n}`, h:34, click:'status:' + s.l})), vbSel);
-  } else {
-    const key = {Segment:'seg', Region:'region', Owner:'owner'}[vb], list = {Segment:SEGMENTS, Region:REGIONS, Owner:OWNERS}[vb];
-    let vrows = list.map(v => { const a = act.filter(x => x[key] === v); const d = a.filter(x => x.delayed); return {l:v, n:a.length, d:d.length}; });
-    if (vb === 'Owner') vrows.sort((a, b) => b.d / (b.n || 1) - a.d / (a.n || 1));
-    const rh = vb === 'Owner' ? 19 : vb === 'Region' ? 34 : 40;
-    h += rowsPanel(647, 698, 579, 248, '', '', vrows.map(r => ({l:r.l, f:r.n ? r.d / r.n : 0, v:`${r.n ? pct(r.d / r.n) : '–'} | ${r.n}`, h:rh, click:key + ':' + r.l})), vbSel);
-  }
+  h += needsAttention();
   return h.replace('<div class="ptitle"> <em>| </em>', '<div class="ptitle">');
 }
 
@@ -598,9 +874,9 @@ function delayedView(st){
     <div class="filters">
       ${sel('f-range','Delay range',['All','1–14 days','15–30 days','31–60 days','Over 60 days'],f.range)}
       ${sel('f-stage','Stage',['All',...STAGES],f.stage)}
-      ${sel('f-seg','Segment',['All',...SEGMENTS],f.seg)}
+      
       ${sel('f-owner','Owner',['All',...OWNERS],f.owner)}
-      ${sel('f-region','Region',['All',...REGIONS],f.region)}
+      
       <button class="reset" data-reset ${active ? '' : 'disabled'}>Reset${active ? ` (${active})` : ''}</button>
       <div class="cnt"><b>${rows.length}</b>delayed · ${money(rows.reduce((s, a) => s + a.arr, 0))} ARR at risk</div>
     </div>
@@ -717,7 +993,8 @@ function accountView(st){
 }
 
 function renderApp(el, st, interactive){
-  el.innerHTML = `<div class="app${st.fopen ? ' fopen' : ''}">${st.view === 'overview' ? overview(st) : st.view === 'delayed' ? delayedView(st) : accountView(st)}</div>`;
+  const V = {overview, revenue: revenueView, delayed: delayedView, stages: stagesView, account: accountView, team: teamView, about: aboutView}[st.view] || overview;
+  el.innerHTML = `<div class="app${st.fopen ? ' fopen' : ''}">${rail(st)}<div class="page">${V(st)}</div></div>`;
   // native SVG <title> tooltips become styled tooltips
   el.querySelectorAll('svg title').forEach(t => { t.parentNode.setAttribute('data-tip', t.textContent); t.remove(); });
   if (!interactive) { el.querySelectorAll('button,select,input,[tabindex]').forEach(n => { n.tabIndex = -1; n.setAttribute('aria-hidden', 'true'); }); el.querySelector('.app').style.pointerEvents = 'none'; }
@@ -726,10 +1003,12 @@ function renderApp(el, st, interactive){
 function bindApp(el, st){
   const rerender = () => { hideTip(); renderApp(el, st, true); fit(); };
   el.addEventListener('click', e => {
-    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall],[data-pg],[data-ftog]');
+    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall],[data-pg],[data-ftog],[data-setf],[data-goq]');
     if (!t) { if (st.colMenu && !e.target.closest('.colmenu')) { st.colMenu = false; rerender(); } return; }
     if (!t.dataset.pg && !t.hasAttribute('data-ftog') && !t.hasAttribute('data-colmenu') && !t.hasAttribute('data-colall') && !t.dataset.nav) st.page = 0;
-    if (t.dataset.filter) { const i = t.dataset.filter.indexOf(':'), k = t.dataset.filter.slice(0, i), v = t.dataset.filter.slice(i + 1); if (isOn(k, v)) delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
+    if (t.dataset.setf != null) { const i = t.dataset.setf.indexOf(':'), k = t.dataset.setf.slice(0, i), v = t.dataset.setf.slice(i + 1); if (v === '') delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
+    else if (t.dataset.goq) { st.filt = {range:'All', stage:'All', seg:'All', owner:'All', region:'All'}; st.q = t.dataset.goq; st.view = 'delayed'; }
+    else if (t.dataset.filter) { const i = t.dataset.filter.indexOf(':'), k = t.dataset.filter.slice(0, i), v = t.dataset.filter.slice(i + 1); if (isOn(k, v)) delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
     else if (t.hasAttribute('data-clearf')) { st.gf = {}; applyFilter(); }
     else if (t.dataset.nav) { st.view = t.dataset.nav; st.defs = false; st.colMenu = false; }
     else if (t.dataset.vb) st.viewBy = t.dataset.vb;
@@ -745,7 +1024,7 @@ function bindApp(el, st){
     rerender();
   });
   el.addEventListener('keydown', e => {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr[data-acc],[data-go],[data-nav],[data-filter]')) { e.preventDefault(); e.target.click(); }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-acc],[data-go],[data-nav],[data-filter]')) { e.preventDefault(); e.target.click(); }
     if (e.key === 'Escape' && (st.colMenu || st.defs)) { st.colMenu = false; st.defs = false; rerender(); }
   });
   el.addEventListener('change', e => {
@@ -773,7 +1052,7 @@ document.addEventListener('click', e => { const c = e.target.closest('#app-host 
 /* =========================================================
    BOOT: load data, render, fit the 1260 × 980 canvas to the zone
    ========================================================= */
-const CANVAS = {w: 1260, h: 980}, FPANEL = 66;   // the open filters section (top 157, 68 tall) pushes cards from 172 to 238
+const CANVAS = {w: 1324, h: 1067}, FPANEL = 81;   // the open filters section (top 157, 68 tall) pushes cards from 172 to 238
 function fit(){
   // Fill the zone's width (text stays readable); scroll vertically when the zone is shorter than the canvas.
   const box = document.getElementById('stage'), host = document.getElementById('app-host');
