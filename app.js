@@ -685,9 +685,12 @@ document.addEventListener('click', e => { const c = e.target.closest('#app-host 
    ========================================================= */
 const CANVAS = {w: 1260, h: 980};
 function fit(){
+  // Fill the zone's width (text stays readable); scroll vertically when the zone is shorter than the canvas.
   const box = document.getElementById('stage'), host = document.getElementById('app-host');
-  const s = Math.min(box.clientWidth / CANVAS.w, box.clientHeight / CANVAS.h);
-  host.style.transform = `translate(${Math.max(0, (box.clientWidth - CANVAS.w * s) / 2)}px, ${Math.max(0, (box.clientHeight - CANVAS.h * s) / 2)}px) scale(${s})`;
+  const w = box.clientWidth, s = Math.max(0.85, w / CANVAS.w);
+  host.style.transform = `translate(${Math.max(0, (w - CANVAS.w * s) / 2)}px, 0) scale(${s})`;
+  document.getElementById('spacer').style.height = Math.ceil(CANVAS.h * s) + 'px';
+  box.style.overflowX = CANVAS.w * s > w + 1 ? 'auto' : 'hidden';
 }
 function showError(msg){
   const el = document.getElementById('msg');
