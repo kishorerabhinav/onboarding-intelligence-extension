@@ -313,7 +313,7 @@ function streamSVG(){
     s += `<path d="${smooth(lo)} ${smoothCont(hi.slice().reverse())} Z" fill="${STAGE_COL[st]}" stroke="#fff" stroke-width=".6" data-k="st${st}" data-filter="stage:${st}" class="${isOn('stage', st) ? 'sel' : ''}" style="cursor:pointer"><title>${STAGES[st]} · Nov month-end ${counts[n - 1][st]} active · click to filter the dashboard</title></path>`;
   }
   MONTHS.forEach((m, i) => { if (i % 2 === 0 || i === n - 1) s += `<text x="${x(i)}" y="${H - 11}" text-anchor="middle" font-size="11.5" fill="#87919B">${m}</text>`; });
-  s += `<text x="${x(n - 1) + 6}" y="${mid + 4}" font-size="11.5" font-weight="700" fill="#1F2B36">${tot[n - 1]}</text>`;
+  s += `<text x="${x(n - 1) + 6}" y="${mid + 4}" font-size="11.5" font-weight="600" fill="#1F2B36">${tot[n - 1]}</text>`;
   s += `<g transform="translate(21,52)">${STAGE_AB.map((t, i) => `<g data-k="st${i}">${keySVG(i * 66 + 6, -4, STAGE_COL[i], i < 2 ? '#7C95AE' : STAGE_COL[i])}<text x="${i * 66 + 16}" y="0" font-size="11.5" fill="#87919B">${t}</text></g>`).join('')}</g>`;
   return s + '</svg>';
 }
@@ -330,7 +330,7 @@ function swarmSVG(){
   s += `<rect x="${x(0)}" y="${T - 6}" width="${x(hi) - x(0)}" height="${H - T - B + 12}" fill="#FBF3F1"/>`;
   s += `<line x1="${x(0)}" x2="${x(0)}" y1="${T - 6}" y2="${H - B + 6}" stroke="#56728F" stroke-dasharray="3 3"/>`;
   for (let t = lo; t <= hi; t += 60) s += `<text x="${x(t)}" y="${H - 12}" text-anchor="${t === lo ? 'start' : t + 60 > hi ? 'end' : 'middle'}" font-size="11.5" fill="#87919B">${t > 0 ? '+' + t : t}</text>`;
-  s += `<text x="${L}" y="${T - 16}" font-size="11.5" font-style="italic" fill="#87919B">1 dot = 1 active account · days vs expected go-live</text>`;
+  s += `<text x="${L}" y="${T - 16}" font-size="11.5" fill="#87919B">1 dot = 1 active account · days vs expected go-live</text>`;
   s += `<text x="${x(0) - 5}" y="${T + 4}" text-anchor="end" font-size="11.5" fill="#87919B">← days of buffer left</text><text x="${x(0) + 5}" y="${T + 4}" font-size="11.5" fill="#C4553F">days late →</text>`;
   placed.forEach(p => { const late = p.d.v > 0; s += `<circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${late ? '#C4553F' : '#3E5C76'}" fill-opacity="${late ? .9 : .75}" stroke="#fff" stroke-width=".8" class="dotm" data-acc="${p.d.a.id}"><title>${esc(p.d.a.name)} · ${p.d.a.owner} · ${late ? p.d.v + ' days late' : -p.d.v + ' days to expected go-live'} · click to investigate</title></circle>`; });
   return s + '</svg>';
@@ -380,7 +380,7 @@ function bumpSVG(W, H){
     const pts = mi.map((m, j) => [x(j), y(ranks[j][k])]);
     s += `<path d="${smooth(pts)}" fill="none" stroke="${col}" stroke-width="${hot ? 3 : 1.6}" data-k="o${k}" data-filter="owner:${OWNERS[k]}" style="cursor:pointer"><title>${OWNERS[k]} · click to filter the dashboard</title></path>`;
     pts.forEach((p, j) => s += `<circle cx="${p[0]}" cy="${p[1]}" r="${hot ? 4 : 3}" fill="${col}" data-k="o${k}"><title>${OWNERS[k]} · ${MONTHS[mi[j]]}: ${Math.round(share[k][j] * 100)}% delayed</title></circle>`);
-    s += `<text x="${x(mi.length - 1) + 9}" y="${y(last[k]) + 4}" font-size="11.5" font-weight="${hot ? 700 : 400}" fill="${hot ? col : '#777'}" data-k="o${k}" data-filter="owner:${OWNERS[k]}" style="cursor:pointer">${OWNERS[k]} · ${Math.round(share[k][mi.length - 1] * 100)}%</text>`;
+    s += `<text x="${x(mi.length - 1) + 9}" y="${y(last[k]) + 4}" font-size="11.5" font-weight="${hot ? 600 : 400}" fill="${hot ? col : '#777'}" data-k="o${k}" data-filter="owner:${OWNERS[k]}" style="cursor:pointer">${OWNERS[k]} · ${Math.round(share[k][mi.length - 1] * 100)}%</text>`;
   });
   return s + '</svg>';
 }
@@ -413,8 +413,8 @@ function retentionSVG(W, H){
   const line = (key, col, w) => `<path d="${smooth(t.map((r, i) => [x(i), y(r[key])]))}" fill="none" stroke="${col}" stroke-width="${w}" data-k="${key}"/>` + t.map((r, i) => `<circle cx="${x(i)}" cy="${y(r[key])}" r="${i === t.length - 1 ? 4.5 : 2.5}" fill="${col}" data-k="${key}"><title>${MONTHS[i]} 2026 · ${key.toUpperCase()} ${pct1(r[key])}</title></circle>`).join('');
   s += line('nrr', '#3E5C76', 2.5) + line('grr', '#1F2B36', 2.5);
   const e = t[t.length - 1];
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.nrr) + 4}" font-size="11.5" font-weight="700" fill="#56728F" data-k="nrr">NRR ${pct1(e.nrr)}</text>`;
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 4}" font-size="11.5" font-weight="700" fill="#1F2B36" data-k="grr">GRR ${pct1(e.grr)}</text>`;
+  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.nrr) + 4}" font-size="11.5" font-weight="600" fill="#56728F" data-k="nrr">NRR ${pct1(e.nrr)}</text>`;
+  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 4}" font-size="11.5" font-weight="600" fill="#1F2B36" data-k="grr">GRR ${pct1(e.grr)}</text>`;
   const g0 = t[6].grr;
   s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 20}" font-size="11.5" fill="#C4553F">${((e.grr - g0) * 100).toFixed(1)} pts since Jul</text>`;
   return s + '</svg>';
@@ -593,7 +593,7 @@ function gantt(a){
   STAGES.forEach((nm, i) => {
     const y = T + i * rowH;
     const cur = a.curStage === i && a.status !== 'Completed';
-    s += `<text x="0" y="${y + rowH / 2 + 4}" font-size="11.5" fill="${cur ? '#1F2B36' : '#4A5763'}" font-weight="${cur ? 700 : 400}">${nm}</text>`;
+    s += `<text x="0" y="${y + rowH / 2 + 4}" font-size="11.5" fill="${cur ? '#1F2B36' : '#4A5763'}" font-weight="${cur ? 600 : 400}">${nm}</text>`;
     s += `<rect x="${x(a.pStart[i])}" y="${y + 7}" width="${Math.max(2, x(a.pStart[i] + a.planned[i]) - x(a.pStart[i]))}" height="20" fill="#EDF1F4"/>`;
     const st = a.stages[i];
     if (st) { const e = st.end || (a.cancelDate || a.pauseDate || ASOF); s += `<rect x="${x(st.start)}" y="${y + 13}" width="${Math.max(2, x(e) - x(st.start))}" height="8" fill="${st.done ? '#3E5C76' : '#C4553F'}"/>`; if (!st.done) s += `<circle cx="${x(e)}" cy="${y + 17}" r="4" fill="#C4553F"/>`; }
@@ -612,7 +612,7 @@ function accountView(st){
   const quiet = ASOF - a.lastAct;
   const stageLbl = a.status === 'Completed' ? 'Live' : STAGES[a.curStage];
   h += `<div class="crd prof" style="left:34px;top:172px;width:600px;height:330px;padding:21px">
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:13px"><div><div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)">Account profile · ${a.id}</div><h6 style="margin-top:5px">${esc(a.name)}</h6>
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:13px"><div><div style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)">Account profile · ${a.id}</div><h6 style="margin-top:5px">${esc(a.name)}</h6>
       <div style="font-size:13px;color:#666;margin-top:5px">${a.seg} · ${a.region} · <b style="color:#333">${money(a.arr)} ARR</b></div></div>
       <div style="display:flex;gap:5px;flex-shrink:0"><span class="pill st">${a.status}</span>${a.risk ? `<span class="pill ${a.risk}">${a.risk} risk</span>` : ''}</div></div>
     <div class="fields">
@@ -670,8 +670,8 @@ function accountView(st){
   h += `<div class="crd" style="left:647px;top:515px;width:579px;height:431px;padding:55px 21px 13px;overflow:auto">
     <div class="sec">Blockers and suggested actions</div>
     ${a.blocker !== 'None' ? `<div class="blkbox"><b>${esc(a.blocker)}</b><br><span style="color:#666">raised ${fmtS(a.blockerRaised)} · open ${ASOF - a.blockerRaised} day${ASOF - a.blockerRaised === 1 ? "" : "s"} · stage: ${STAGES[a.curStage]}</span></div>` : `<div class="blkbox" style="border-left-color:#34506D;background:#F2F5F8">No open blocker.</div>`}
-    ${rem.length ? `<div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:13px 0 5px">Suggested remediation <span style="text-transform:none;letter-spacing:0">(rule-based playbook)</span></div><ol class="rem">${rem.map(r => `<li>${esc(r)}</li>`).join('')}</ol>` : ''}
-    <div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:13px 0 5px">Activity history</div>
+    ${rem.length ? `<div style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:13px 0 5px">Suggested remediation <span style="text-transform:none;letter-spacing:0">(rule-based playbook)</span></div><ol class="rem">${rem.map(r => `<li>${esc(r)}</li>`).join('')}</ol>` : ''}
+    <div style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:13px 0 5px">Activity history</div>
     <ul class="lst">${hist.map(e => `<li${e.red ? ' class="blk"' : ''}><span style="color:#A9B6C2">•</span><span>${esc(e.t)}</span><span class="d">${fmtS(e.d)}</span></li>`).join('')}</ul>
   </div>`;
   return h;

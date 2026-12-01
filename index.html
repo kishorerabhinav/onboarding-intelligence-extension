@@ -6,7 +6,7 @@
 <title>Onboarding intelligence · ABC LLC</title>
 <link rel="icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>
 /* Minimal theme: one grey ground, white hairline cards, one slate accent, red reserved for delay. Muli throughout. */
 :root{
@@ -14,10 +14,10 @@
   --ink:#1F2B36; --ink2:#4A5763; --mute:#87919B;
   --acc:#3E5C76; --acc-dk:#34506D; --acc-soft:#E9EEF3; --fill:#DCE4EB; --track:#F3F5F7;
   --red:#C4553F; --red-soft:#F8E6E1;
-  --font:'Muli','Mulish','Segoe UI',system-ui,sans-serif;
+  --font:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:13px;line-height:1.45}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased;font-feature-settings:'tnum' 1}
 #stage{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto}
 #spacer{width:1px;pointer-events:none}
 #app-host{position:absolute;left:0;top:0;width:1260px;transform-origin:0 0}
@@ -32,21 +32,21 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 
 /* header */
 .app .hd{position:absolute;left:34px;top:26px}
-.app .eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.app h1{margin:5px 0 0;font-size:21px;font-weight:700;letter-spacing:-.005em;color:var(--ink);line-height:1.15}
+.app .eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.app h1{margin:5px 0 0;font-size:21px;font-weight:600;letter-spacing:0;color:var(--ink);line-height:1.15}
 .app .anav{position:absolute;right:34px;top:26px;display:flex;gap:21px}
-.app .anav button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);padding:5px 0;border-bottom:2px solid transparent}
+.app .anav button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:400;color:var(--ink2);padding:5px 0;border-bottom:2px solid transparent}
 .app .anav button svg{width:14px;height:14px;opacity:.7}
-.app .anav button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--acc)}
+.app .anav button[aria-pressed="true"]{color:var(--ink);font-weight:600;border-bottom-color:var(--acc)}
 .app .anav button:hover{color:var(--ink)}
 .app .meta{position:absolute;right:34px;top:62px;display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--mute)}
-.app .ibtn{all:unset;cursor:pointer;width:18px;height:18px;border-radius:50%;border:1px dotted var(--ink2);display:grid;place-items:center;font-size:11.5px;font-weight:700;color:var(--ink2);font-style:italic}
+.app .ibtn{all:unset;cursor:pointer;width:18px;height:18px;border-radius:50%;border:1px dotted var(--ink2);display:grid;place-items:center;font-size:11.5px;font-weight:600;color:var(--ink2)}
 .app .ibtn:hover{border-color:var(--acc);color:var(--acc)}
 .app .strip{position:absolute;left:34px;right:34px;top:89px;height:55px;display:grid;grid-template-columns:repeat(7,1fr)}
 .app .strip div{padding:5px 13px;border-left:1px solid var(--line2);margin:5px 0}
 .app .strip div:first-child{border-left:0;padding-left:0}
-.app .strip span{display:block;white-space:nowrap;font-size:11.5px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-.app .strip b{display:block;font-size:21px;font-weight:700;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
+.app .strip span{display:block;white-space:nowrap;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.app .strip b{display:block;font-size:21px;font-weight:600;letter-spacing:-.005em;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
 .app .strip b.red{color:var(--red)}
 .app .strip .go{cursor:pointer}
 .app .strip .go:hover span{color:var(--ink)}
@@ -55,14 +55,14 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 /* cards */
 .app .crd{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .app .kpi{position:absolute;left:0;top:0;width:140px;height:100%;padding:16px 13px;text-align:center;border-right:1px solid var(--line2)}
-.app .kpi .t{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);line-height:1.35}
+.app .kpi .t{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);line-height:1.35}
 .app .kpi .bar{height:4px;background:var(--track);margin:13px 8px 0;position:relative;border-radius:2px;overflow:hidden}
 .app .kpi .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc)}
 .app .kpi .bar.red i{background:var(--red)}
-.app .kpi .big{font-size:34px;font-weight:700;margin-top:13px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.app .kpi .big{font-size:34px;font-weight:600;letter-spacing:-.01em;margin-top:13px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
 .app .kpi .big.red{color:var(--red)}
 .app .kpi .cur{font-size:11.5px;color:var(--mute);line-height:1.35;margin-top:5px}
-.app .kpi .chip{display:inline-block;margin-top:10px;padding:2px 8px;border-radius:10px;font-size:11.5px;font-weight:700;color:var(--acc-dk);background:var(--acc-soft)}
+.app .kpi .chip{display:inline-block;margin-top:10px;padding:2px 8px;border-radius:10px;font-size:11.5px;font-weight:600;color:var(--acc-dk);background:var(--acc-soft)}
 .app .kpi .chip.bad{color:var(--red);background:var(--red-soft)}
 .app .kpi .vs{font-size:11.5px;color:var(--mute);margin-top:5px;line-height:1.3}
 .app .trend{position:absolute;left:140px;top:0;right:0;bottom:0}
@@ -81,10 +81,10 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .row.cl:hover{box-shadow:inset 0 0 0 1px var(--acc)}
 .app .seg{display:inline-flex;gap:3px;margin-left:5px}
 .app .seg button{all:unset;cursor:pointer;font-size:11.5px;font-weight:400;color:var(--mute);padding:1px 5px;border-bottom:1.5px solid transparent}
-.app .seg button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--acc)}
+.app .seg button[aria-pressed="true"]{color:var(--ink);font-weight:600;border-bottom-color:var(--acc)}
 .app .defs{position:absolute;right:34px;top:96px;width:540px;max-height:850px;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:4px;box-shadow:0 13px 34px rgba(31,43,54,.14);padding:21px 26px;z-index:5;font-size:13px;line-height:1.45}
-.app .defs h5{margin:0 0 8px;font-size:16.5px;font-weight:700}
-.app .defs dt{font-weight:700;margin-top:10px}
+.app .defs h5{margin:0 0 8px;font-size:13px;font-weight:600}
+.app .defs dt{font-weight:600;margin-top:10px}
 .app .defs dd{margin:2px 0 0;color:var(--ink2)}
 .app .defs .x{all:unset;cursor:pointer;position:absolute;right:21px;top:16px;font-size:11.5px;color:var(--mute);text-decoration:underline}
 
@@ -93,7 +93,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .filters label{display:flex;flex-direction:column;gap:5px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .app select{font-family:var(--font);font-size:13px;color:var(--ink);height:34px;padding:0 26px 0 8px;border:1px solid var(--line);border-radius:3px;background:#fff;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 8px) 50%;background-size:5px 5px;background-repeat:no-repeat;min-width:118px}
 .app .filters .cnt{margin-left:auto;text-align:right;font-size:11.5px;color:var(--mute)}
-.app .filters .cnt b{display:block;font-size:27px;font-weight:700;color:var(--red);line-height:1}
+.app .filters .cnt b{display:block;font-size:21px;font-weight:600;color:var(--red);line-height:1}
 .app .filters .reset{all:unset;cursor:pointer;height:34px;display:flex;align-items:center;font-size:13px;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 .app .filters .reset[disabled]{color:var(--mute);text-decoration:none;cursor:default}
 .app .tools{position:absolute;left:21px;right:21px;top:81px;height:34px;display:flex;gap:13px;align-items:center}
@@ -106,7 +106,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .tbtn em{font-style:normal;color:var(--mute);font-size:11.5px}
 .app .tbtn:hover,.app .tbtn[aria-expanded="true"]{border-color:var(--acc)}
 .app .colmenu{position:absolute;left:0;top:39px;z-index:6;width:233px;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:0 13px 34px rgba(31,43,54,.14);padding:8px 0}
-.app .colmenu .cmh{display:flex;justify-content:space-between;align-items:center;padding:5px 13px 8px;border-bottom:1px solid var(--line2);margin-bottom:5px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.app .colmenu .cmh{display:flex;justify-content:space-between;align-items:center;padding:5px 13px 8px;border-bottom:1px solid var(--line2);margin-bottom:5px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .app .colmenu .lnk{all:unset;cursor:pointer;font-size:11.5px;color:var(--acc);text-decoration:underline;text-transform:none;letter-spacing:0;font-weight:400}
 .app .colmenu label{position:relative;display:flex;align-items:center;gap:8px;height:30px;padding:0 13px;font-size:13px;color:var(--ink);cursor:pointer}
 .app .colmenu label:hover{background:var(--track)}
@@ -134,7 +134,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app td.wrap{white-space:normal;line-height:1.35}
 .app .two{display:flex;flex-direction:column;gap:2px;line-height:1.3;overflow:hidden}
 .app .two small{font-size:11.5px;color:var(--mute)}
-.app .two b{font-weight:700;color:var(--ink);overflow:hidden;text-overflow:ellipsis}
+.app .two b{font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis}
 .app .two b.red{color:var(--red)}
 .app .spill{display:inline-block;padding:3px 13px;border-radius:13px;font-size:11.5px;color:var(--acc-dk);white-space:nowrap}
 .app .vb{display:flex;flex-direction:column;gap:5px}
@@ -146,11 +146,11 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .ub i{width:16px;height:13px;background:#EEF1F4;border-radius:1px}
 .app .ub i.done{background:#A9B6C2}
 .app .ub i.cur{background:var(--red)}
-.app .risk{display:inline-flex;align-items:center;font-size:13px;font-weight:700}
+.app .risk{display:inline-flex;align-items:center;font-size:13px;font-weight:600}
 .app .risk.High{color:var(--red)}
 .app .risk.Medium{color:#9A6A3B}
 .app .risk.Low{color:var(--ink2)}
-.app .pill{display:inline-block;padding:1px 8px;border-radius:13px;font-size:11.5px;font-weight:700}
+.app .pill{display:inline-block;padding:1px 8px;border-radius:13px;font-size:11.5px;font-weight:600}
 .app .pill.High{background:var(--red-soft);color:var(--red)}
 .app .pill.Medium{background:#F6EEE4;color:#8F5E33}
 .app .pill.Low{background:var(--track);color:var(--ink2)}
@@ -163,7 +163,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .pager .pgs{margin-left:auto;display:flex;align-items:center;gap:5px}
 .app .pager button{all:unset;cursor:pointer;min-width:30px;height:30px;box-sizing:border-box;display:grid;place-items:center;border:1px solid var(--line);border-radius:5px;font-size:13px;color:var(--ink2);background:#fff;font-variant-numeric:tabular-nums}
 .app .pager button:hover:not([disabled]){border-color:var(--acc);color:var(--ink)}
-.app .pager button[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.app .pager button[aria-current="page"]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
 .app .pager button[disabled]{opacity:.4;cursor:default}
 .app .pager button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .app .pager .gap{padding:0 3px}
@@ -173,10 +173,10 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .sec em{font-style:normal;font-weight:400;color:var(--mute);font-size:11.5px}
 .app .acc-pick{position:absolute;right:21px;top:10px}
 .app .acc-pick select{max-width:240px}
-.app .prof h6{margin:0;font-size:21px;font-weight:700;color:var(--ink)}
+.app .prof h6{margin:0;font-size:21px;font-weight:600;color:var(--ink)}
 .app .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:16px}
 .app .fields span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-.app .fields b{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
+.app .fields b{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-top:2px;font-variant-numeric:tabular-nums}
 .app .fields b.red{color:var(--red)}
 .app .prog{margin-top:16px}
 .app .prog .tr{height:5px;background:var(--track);position:relative;margin-top:5px;border-radius:3px;overflow:hidden}
@@ -186,7 +186,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .lst li .d{color:var(--mute);font-size:11.5px;font-variant-numeric:tabular-nums}
 .app .lst li.blk{color:var(--red)}
 .app .lst .gs:first-child{padding-top:0}
-.app .lst .gs{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding-top:13px;border-bottom:0;display:block}
+.app .lst .gs{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding-top:13px;border-bottom:0;display:block}
 .app .rem{margin:0;padding:0 0 0 18px;font-size:13px;color:var(--ink2)}
 .app .rem li{margin:5px 0}
 .app .blkbox{border-left:3px solid var(--red);background:#FBF3F1;padding:8px 13px;font-size:13px;border-radius:0 3px 3px 0}
@@ -207,14 +207,14 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 .app .fpanel .lnk{all:unset;cursor:pointer;height:30px;display:flex;align-items:center;font-size:13px;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 .app .fpanel .lnk[disabled]{color:var(--mute);text-decoration:none;cursor:default}
 .app .fpanel .fsum{margin-left:auto;height:30px;display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mute)}
-.app .fpanel .fsum b{font-size:16.5px;color:var(--ink)}
+.app .fpanel .fsum b{font-size:13px;color:var(--ink)}
 /* dashboard filter chips + selected marks */
 .app .chips{display:inline-flex;align-items:center;gap:8px;margin-right:13px}
 .app .fchip{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;height:21px;padding:0 8px;border-radius:11px;background:var(--acc-soft);color:var(--acc-dk);font-size:11.5px}
-.app .fchip b{font-weight:700}
+.app .fchip b{font-weight:600}
 .app .fchip:hover{background:#DCE4EB}
 .app .meta .lnk{all:unset;cursor:pointer;font-size:11.5px;color:var(--acc);text-decoration:underline;text-underline-offset:2px}
-.app .meta .cue{margin-right:13px;color:var(--mute);font-style:italic}
+.app .meta .cue{margin-right:13px;color:var(--mute)}
 .app path.sel{stroke:#1F2B36;stroke-width:1.5}
 /* legend keys, tooltips, highlight */
 .app .key{display:inline-block;vertical-align:-2px;margin-right:5px;flex:none}
@@ -231,7 +231,7 @@ button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px s
 </style>
 <!-- Extensions API first (vendored, no CDN), then the app. -->
 <script src="tableau.extensions.1.latest.min.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </head>
 <body>
 <div id="stage"><div id="app-host"></div><div id="spacer"></div></div>
