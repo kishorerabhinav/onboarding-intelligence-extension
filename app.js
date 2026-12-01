@@ -220,7 +220,7 @@ const DEFS = [
   ['Month-end trend values', 'Active and delayed are counted on the last day of each month using the same rules. November’s month-end equals the as-of date, so the last bar matches the KPI.']
 ];
 
-const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false, gf: {} };
+const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false, gf: {}, page: 0, per: 10 };
 
 const ICON = {
   ov: '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="9" width="3" height="6"/><rect x="6" y="5" width="3" height="10"/><rect x="11" y="2" width="3" height="13"/></svg>',
@@ -482,7 +482,7 @@ const TCOLS = [
   ['expected', 'Expected go-live', 112, a => `<td>${fmt(a.expected)}</td>`],
   ['daysDelayed', 'Days late', 96, (a, max) => `<td><div class="vb"><span>${a.daysDelayed}</span><i class="late" style="width:${Math.max(2, a.daysDelayed / max * 64)}px"></i></div></td>`],
   ['arr', 'ARR', 88, a => `<td><div class="vb"><span>${money(a.arr)}</span><i style="width:${Math.max(2, a.arr / maxArr() * 60)}px"></i></div></td>`],
-  ['progress', 'Progress', 172, a => `<td><div class="ub"><span>${pct(a.progress)}</span>${STAGES.map((n, s) => `<i class="${s < a.curStage ? 'done' : s === a.curStage ? 'cur' : ''}" data-tip="${n}: ${s < a.curStage ? 'done' : s === a.curStage ? 'in progress, late' : 'not started'}"></i>`).join('')}</div></td>`, `${KEY('#A9B6C2')}done ${KEY('#C4553F')}stuck`],
+  ['progress', 'Progress', 172, a => `<td><div class="ub"><span>${pct(a.progress)}</span>${STAGES.map((n, s) => `<i class="${s < a.curStage ? 'done' : s === a.curStage ? 'cur' : ''}" data-tip="${n}: ${s < a.curStage ? 'done' : s === a.curStage ? 'in progress, late' : 'not started'}"></i>`).join('')}</div></td>`, `${KEY('#A9B6C2')}done ${KEY('#C4553F')}late`],
   ['blocker', 'Primary blocker', 0, a => `<td class="wrap" title="${esc(a.blocker)}">${esc(a.blocker)}</td>`],
   ['lastAct', 'Last activity', 96, a => { const q = ASOF - a.lastAct; return `<td><div class="two"><b class="${q > 14 ? 'red' : ''}" style="font-weight:400">${fmtS(a.lastAct)}</b><small>${q} days ago</small></div></td>`; }],
   ['risk', 'Risk', 100, a => `<td><span class="risk ${a.risk}">${KEY(a.risk === 'High' ? '#C4553F' : a.risk === 'Medium' ? '#B07A45' : '#87919B')}${a.risk}</span></td>`]
@@ -526,6 +526,16 @@ function delayedView(st){
   const rows = filtered(st), f = st.filt;
   const max = Math.max(1, ...DATA.accts.filter(a => a.delayed).map(a => a.daysDelayed));
   const cols = TCOLS.filter(c => !st.hide.includes(c[0]));
+  const per = st.per, pages = Math.max(1, Math.ceil(rows.length / per));
+  st.page = Math.min(Math.max(0, st.page), pages - 1);
+  const off = st.page * per, view = rows.slice(off, off + per);
+  const pgBtns = Array.from({length: pages}, (_, i) => i).filter(i => pages <= 7 || i === 0 || i === pages - 1 || Math.abs(i - st.page) <= 1)
+    .reduce((acc, i, j, arr) => { if (j && i - arr[j - 1] > 1) acc.push('<span class="gap">…</span>'); acc.push(`<button data-pg="${i}" aria-current="${i === st.page ? 'page' : 'false'}" aria-label="Page ${i + 1}">${i + 1}</button>`); return acc; }, []).join('');
+  const pager = `<div class="pager">
+      <label>Rows per page <select data-per aria-label="Rows per page">${[10, 25, 50].map(n => `<option${n === per ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      <span class="rng">${rows.length ? `${off + 1}–${Math.min(off + per, rows.length)} of ${rows.length}` : '0 of 0'}</span>
+      <span class="pgs"><button data-pg="prev" aria-label="Previous page" ${st.page === 0 ? 'disabled' : ''}>‹</button>${pgBtns}<button data-pg="next" aria-label="Next page" ${st.page >= pages - 1 ? 'disabled' : ''}>›</button></span>
+    </div>`;
   const sel = (id, lab, opts, v) => `<label for="${id}">${lab}<select id="${id}" data-f="${id.split('-')[1]}">${opts.map(o => `<option${o === v ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></label>`;
   const active = Object.values(f).filter(v => v !== 'All').length + (st.q ? 1 : 0);
   h += `<div class="crd" style="left:34px;top:172px;width:1192px;height:774px">
@@ -549,7 +559,8 @@ function delayedView(st){
     </div>
     <div class="tbl"><table style="min-width:${cols.reduce((w, c) => w + (c[2] || 140), 0)}px"><colgroup>${cols.map(c => `<col${c[2] ? ` style="width:${c[2]}px"` : ''}>`).join('')}</colgroup>
       <thead><tr>${cols.map(c => `<th ${c[0] === 'idx' ? '' : `data-sort="${c[0]}"`} ${st.sort.k === c[0] ? `aria-sort="${st.sort.dir < 0 ? 'descending' : 'ascending'}"` : ''}>${c[1]}${c[4] ? ` <span class="thl">| ${c[4]}</span>` : ""}</th>`).join('')}</tr></thead>
-      <tbody>${rows.map((a, ri) => `<tr data-acc="${a.id}" tabindex="0" title="Open investigation for ${esc(a.name)}">${cols.map(c => c[3](a, max, ri)).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" style="padding:34px;text-align:center;color:var(--mute)">No delayed accounts match these filters. Reset to see all ${DATA.k.delayed}.</td></tr>`}</tbody></table></div>
+      <tbody>${view.map((a, ri) => `<tr data-acc="${a.id}" tabindex="0" title="Open investigation for ${esc(a.name)}">${cols.map(c => c[3](a, max, off + ri)).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" style="padding:34px;text-align:center;color:var(--mute)">No delayed accounts match these filters. Reset to see all ${DATA.k.delayed}.</td></tr>`}</tbody></table></div>
+    ${pager}
   </div>`;
   return h;
 }
@@ -659,8 +670,9 @@ function renderApp(el, st, interactive){
 function bindApp(el, st){
   const rerender = () => { hideTip(); renderApp(el, st, true); };
   el.addEventListener('click', e => {
-    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall]');
+    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall],[data-pg]');
     if (!t) { if (st.colMenu && !e.target.closest('.colmenu')) { st.colMenu = false; rerender(); } return; }
+    if (!t.dataset.pg && !t.hasAttribute('data-colmenu') && !t.hasAttribute('data-colall') && !t.dataset.nav) st.page = 0;
     if (t.dataset.filter) { const i = t.dataset.filter.indexOf(':'), k = t.dataset.filter.slice(0, i), v = t.dataset.filter.slice(i + 1); if (isOn(k, v)) delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
     else if (t.hasAttribute('data-clearf')) { st.gf = {}; applyFilter(); }
     else if (t.dataset.nav) { st.view = t.dataset.nav; st.defs = false; st.colMenu = false; }
@@ -670,6 +682,7 @@ function bindApp(el, st){
     else if (t.dataset.sort) { const k = t.dataset.sort; st.sort = st.sort.k === k ? {k, dir: -st.sort.dir} : {k, dir: k === 'daysDelayed' || k === 'risk' || k === 'arr' ? -1 : 1}; }
     else if (t.dataset.acc) { st.acc = t.dataset.acc; st.view = 'account'; st.colMenu = false; }
     else if (t.hasAttribute('data-reset')) { st.filt = {range:'All', stage:'All', seg:'All', owner:'All', region:'All'}; st.q = ''; }
+    else if (t.dataset.pg) { if (t.disabled) return; st.page = t.dataset.pg === 'prev' ? st.page - 1 : t.dataset.pg === 'next' ? st.page + 1 : +t.dataset.pg; }
     else if (t.hasAttribute('data-colmenu')) st.colMenu = !st.colMenu;
     else if (t.hasAttribute('data-colall')) st.hide = [];
     rerender();
@@ -679,13 +692,14 @@ function bindApp(el, st){
     if (e.key === 'Escape' && (st.colMenu || st.defs)) { st.colMenu = false; st.defs = false; rerender(); }
   });
   el.addEventListener('change', e => {
-    if (e.target.dataset.f) { st.filt[e.target.dataset.f] = e.target.value; rerender(); }
+    if (e.target.dataset.f) { st.filt[e.target.dataset.f] = e.target.value; st.page = 0; rerender(); }
+    if (e.target.hasAttribute('data-per')) { st.per = +e.target.value; st.page = 0; rerender(); }
     if (e.target.hasAttribute('data-acc-sel')) { st.acc = e.target.value; rerender(); }
     if (e.target.dataset.col) { const c = e.target.dataset.col; st.hide = e.target.checked ? st.hide.filter(x => x !== c) : [...st.hide, c]; rerender(); }
   });
   el.addEventListener('input', e => {
     if (!e.target.hasAttribute('data-q')) return;
-    const pos = e.target.selectionStart; st.q = e.target.value; rerender();
+    const pos = e.target.selectionStart; st.q = e.target.value; st.page = 0; rerender();
     const q = el.querySelector('[data-q]'); if (q) { q.focus(); q.setSelectionRange(pos, pos); }
   });
   el.addEventListener('mouseover', e => {
