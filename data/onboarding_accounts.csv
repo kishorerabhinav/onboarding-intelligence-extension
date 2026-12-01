@@ -1,0 +1,241 @@
+Account ID,Account Name,Segment,Region,Owner,ARR,Status,Contract Date,Start Date,Expected Go-Live,Actual Go-Live,Pause Date,Cancel Date,Current Stage,Current Stage Index,Primary Blocker,Blocker Raised,Past Blocker,Past Blocker Stage,Last Activity,Progress
+ACC-1001,Clearwater Education,Mid-market,EMEA,K. Novak,56000,Completed,2026-03-20,2026-03-29,2026-06-27,2026-06-05,,,Live,6,None,,,,2026-06-05,1.0000
+ACC-1002,Vantage Motors,Enterprise,EMEA,A. Okafor,153500,Active,2026-08-29,2026-09-14,2027-01-24,,,,User acceptance,4,None,,,,2026-11-27,0.8059
+ACC-1003,Juniper Bank,SMB,APAC,P. Raman,22500,Completed,2026-07-12,2026-07-16,2026-09-14,2026-09-06,,,Live,6,None,,,,2026-09-06,1.0000
+ACC-1004,Solace Retail,SMB,LATAM,J. Alvarez,14000,Completed,2026-01-02,2026-01-17,2026-03-21,2026-06-15,,,Live,6,None,,Awaiting customer UAT sign-off,4,2026-06-15,1.0000
+ACC-1005,Clearwater Insurance,Mid-market,North America,M. Lindqvist,64000,Completed,2026-04-16,2026-04-26,2026-07-26,2026-07-09,,,Live,6,None,,,,2026-07-09,1.0000
+ACC-1006,Thornbury Capital,SMB,APAC,P. Raman,11000,Completed,2026-02-28,2026-03-17,2026-05-16,2026-08-06,,,Live,6,None,,Critical defects open in UAT,4,2026-08-06,1.0000
+ACC-1007,Silverline Foods,Enterprise,EMEA,K. Novak,150500,Paused,2026-10-29,2026-11-04,2027-03-13,,2026-11-20,,Data integration,1,None,,,,2026-11-20,0.1735
+ACC-1008,Harbor Systems,Mid-market,North America,L. Moreau,46500,Completed,2026-04-10,2026-04-16,2026-07-11,2026-06-26,,,Live,6,None,,,,2026-06-26,1.0000
+ACC-1009,Evergreen Logistics,Mid-market,North America,M. Lindqvist,43500,Active,2026-08-03,2026-08-10,2026-11-14,,,,User acceptance,4,Critical defects open in UAT,2026-10-05,,,2026-11-16,0.7779
+ACC-1010,Tidewater Retail,SMB,APAC,S. Chen,15500,Completed,2026-08-18,2026-09-06,2026-11-05,2026-10-24,,,Live,6,None,,,,2026-10-24,1.0000
+ACC-1011,Silverline Media,Mid-market,North America,K. Novak,68500,Completed,2026-03-19,2026-03-30,2026-06-24,2026-06-06,,,Live,6,None,,,,2026-06-06,1.0000
+ACC-1012,Alder Bank,Mid-market,North America,M. Lindqvist,70500,Active,2026-10-26,2026-10-29,2027-02-03,,,,Configuration,2,None,,,,2026-11-28,0.4276
+ACC-1013,Meridian Capital,Mid-market,North America,L. Moreau,60000,Paused,2026-10-31,2026-11-20,2027-02-28,,2026-11-28,,Data integration,1,None,,,,2026-11-28,0.0929
+ACC-1014,Ironbridge Motors,Enterprise,North America,D. Haddad,318500,Active,2026-10-22,2026-11-02,2027-03-20,,,,Data integration,1,None,,,,2026-11-24,0.1880
+ACC-1015,Northwind Capital,SMB,LATAM,J. Alvarez,11500,Active,2026-09-26,2026-10-06,2026-11-29,,,,Configuration,2,Scope change request open,2026-10-30,,,2026-11-29,0.4004
+ACC-1016,Ironbridge Education,Enterprise,North America,D. Haddad,254000,Completed,2026-04-30,2026-05-20,2026-10-16,2026-11-08,,,Live,6,None,,,,2026-11-08,1.0000
+ACC-1017,Kestrel Telecom,Enterprise,APAC,P. Raman,282000,Completed,2026-05-03,2026-05-09,2026-10-03,2026-09-10,,,Live,6,None,,,,2026-09-10,1.0000
+ACC-1018,Northwind Utilities,SMB,APAC,S. Chen,9500,Completed,2026-01-23,2026-02-03,2026-04-06,2026-03-25,,,Live,6,None,,,,2026-03-25,1.0000
+ACC-1019,Clearwater Energy,Mid-market,APAC,S. Chen,62500,Active,2026-10-05,2026-10-08,2027-01-07,,,,User acceptance,4,None,,,,2026-11-27,0.7000
+ACC-1020,Evergreen Health,SMB,LATAM,J. Alvarez,8500,Completed,2026-03-18,2026-04-02,2026-05-27,2026-06-03,,,Live,6,None,,,,2026-06-03,1.0000
+ACC-1021,Granite Education,Mid-market,North America,D. Haddad,35500,Active,2026-09-25,2026-10-11,2027-01-03,,,,Configuration,2,Implementation resource shortfall,2026-11-20,,,2026-11-24,0.5281
+ACC-1022,Driftwood Energy,Enterprise,EMEA,A. Okafor,144500,Completed,2026-01-06,2026-01-24,2026-06-26,2026-05-09,,,Live,6,None,,,,2026-05-09,1.0000
+ACC-1023,Foxglove Energy,SMB,North America,L. Moreau,9000,Completed,2025-12-27,2026-01-13,2026-03-17,2026-03-09,,,Live,6,None,,,,2026-03-09,1.0000
+ACC-1024,Copperfield Motors,SMB,North America,M. Lindqvist,10000,Completed,2026-10-02,2026-10-08,2026-12-07,2026-11-28,,,Live,6,None,,,,2026-11-28,1.0000
+ACC-1025,Juniper Energy,Enterprise,North America,M. Lindqvist,131000,Active,2026-08-22,2026-08-30,2027-01-04,,,,User acceptance,4,None,,,,2026-11-24,0.8800
+ACC-1026,Beacon Logistics,SMB,EMEA,M. Lindqvist,9500,Active,2026-11-08,2026-11-17,2027-01-09,,,,Data integration,1,None,,,,2026-11-26,0.2825
+ACC-1027,Foxglove Telecom,Enterprise,LATAM,J. Alvarez,186000,Active,2026-08-07,2026-08-22,2026-12-30,,,,Training,3,None,,,,2026-11-27,0.6711
+ACC-1028,Silverline Telecom,SMB,APAC,P. Raman,13000,Completed,2026-06-13,2026-06-18,2026-08-20,2026-08-11,,,Live,6,None,,,,2026-08-11,1.0000
+ACC-1029,Vantage Health,Mid-market,LATAM,J. Alvarez,57000,Active,2026-11-16,2026-11-20,2027-02-24,,,,Data integration,1,None,,,,2026-11-24,0.0896
+ACC-1030,Bluepeak Retail,Mid-market,North America,D. Haddad,52000,Active,2026-09-07,2026-09-25,2026-12-20,,,,Data integration,1,Customer data extract not received,2026-10-08,,,2026-11-25,0.1919
+ACC-1031,Thornbury Hotels,Mid-market,APAC,S. Chen,83500,Completed,2026-01-22,2026-02-07,2026-05-17,2026-05-01,,,Live,6,None,,,,2026-05-01,1.0000
+ACC-1032,Yarrow Utilities,Mid-market,North America,M. Lindqvist,44500,Completed,2026-09-09,2026-09-16,2026-12-11,2026-11-29,,,Live,6,None,,,,2026-11-29,1.0000
+ACC-1033,Lumen Systems,Mid-market,APAC,P. Raman,33500,Active,2026-08-20,2026-09-05,2026-12-14,,,,Go-live,5,None,,,,2026-11-25,0.9300
+ACC-1034,Harbor Bank,Mid-market,EMEA,K. Novak,78000,Completed,2026-07-22,2026-08-08,2026-11-16,2026-10-25,,,Live,6,None,,,,2026-10-25,1.0000
+ACC-1035,Redstone Labs,Mid-market,APAC,S. Chen,32000,Active,2026-09-10,2026-09-13,2026-12-18,,,,Go-live,5,None,,,,2026-11-29,0.9889
+ACC-1036,Orchid Capital,SMB,APAC,S. Chen,17000,Completed,2026-01-10,2026-01-27,2026-03-31,2026-04-30,,,Live,6,None,,Cutover window not confirmed,5,2026-04-30,1.0000
+ACC-1037,Solace Freight,SMB,North America,M. Lindqvist,17500,Active,2026-10-22,2026-11-11,2027-01-12,,,,Configuration,2,None,,,,2026-11-24,0.3940
+ACC-1038,Arbor Systems,Enterprise,North America,L. Moreau,159500,Completed,2026-04-20,2026-05-04,2026-09-21,2026-08-28,,,Live,6,None,,,,2026-08-28,1.0000
+ACC-1039,Highmoor Capital,Enterprise,EMEA,A. Okafor,279000,Active,2026-10-27,2026-11-09,2027-04-09,,,,Data integration,1,None,,,,2026-11-26,0.1813
+ACC-1040,Vantage Insurance,SMB,EMEA,M. Lindqvist,8000,Completed,2026-03-08,2026-03-17,2026-05-16,2026-05-07,,,Live,6,None,,,,2026-05-07,1.0000
+ACC-1041,Brightwell Retail,Enterprise,EMEA,M. Lindqvist,318500,Completed,2026-05-22,2026-05-27,2026-10-23,2026-11-24,,,Live,6,None,,Customer trainer availability,3,2026-11-24,1.0000
+ACC-1042,Lakeshore Hotels,Enterprise,North America,L. Moreau,128000,Completed,2026-04-03,2026-04-21,2026-09-14,2026-08-19,,,Live,6,None,,,,2026-08-19,1.0000
+ACC-1043,Highmoor Logistics,Enterprise,North America,K. Novak,193500,Completed,2026-04-02,2026-04-20,2026-08-28,2026-07-29,,,Live,6,None,,,,2026-07-29,1.0000
+ACC-1044,Saltmarsh Telecom,Enterprise,North America,D. Haddad,218000,Completed,2026-06-01,2026-06-08,2026-10-31,2026-11-12,,,Live,6,None,,,,2026-11-12,1.0000
+ACC-1045,Lumen Utilities,Mid-market,LATAM,J. Alvarez,72000,Active,2026-09-08,2026-09-11,2026-12-10,,,,User acceptance,4,Awaiting customer UAT sign-off,2026-11-18,,,2026-11-25,0.7214
+ACC-1046,Solace Insurance,SMB,EMEA,A. Okafor,13500,Completed,2026-07-27,2026-08-01,2026-09-25,2026-09-09,,,Live,6,None,,,,2026-09-09,1.0000
+ACC-1047,Ironbridge Labs,Mid-market,APAC,S. Chen,67500,Completed,2026-08-16,2026-08-21,2026-11-15,2026-10-27,,,Live,6,None,,,,2026-10-27,1.0000
+ACC-1048,Northwind Retail,Mid-market,North America,M. Lindqvist,60000,Completed,2026-03-23,2026-04-04,2026-06-29,2026-06-10,,,Live,6,None,,,,2026-06-10,1.0000
+ACC-1049,Bluepeak Pharma,SMB,North America,D. Haddad,23000,Active,2026-05-02,2026-05-07,2026-07-01,,,,Go-live,5,Implementation resource shortfall,2026-11-29,Customer data extract not received,1,2026-11-23,0.9714
+ACC-1050,Silverline Labs,Mid-market,EMEA,A. Okafor,37500,Completed,2026-06-06,2026-06-26,2026-09-18,2026-08-27,,,Live,6,None,,,,2026-08-27,1.0000
+ACC-1051,Bluepeak Labs,Mid-market,EMEA,A. Okafor,84000,Completed,2026-05-25,2026-06-13,2026-09-17,2026-08-20,,,Live,6,None,,,,2026-08-20,1.0000
+ACC-1052,Pinecrest Systems,Enterprise,North America,D. Haddad,318000,Active,2026-09-08,2026-09-19,2027-01-26,,,,Configuration,2,Implementation resource shortfall,2026-11-12,,,2026-11-27,0.5081
+ACC-1053,Redstone Energy,SMB,EMEA,K. Novak,8500,Completed,2025-12-28,2026-01-17,2026-03-18,2026-03-03,,,Live,6,None,,,,2026-03-03,1.0000
+ACC-1054,Foxglove Insurance,SMB,EMEA,A. Okafor,12000,Completed,2026-07-11,2026-07-31,2026-09-23,2026-09-09,,,Live,6,None,,,,2026-09-09,1.0000
+ACC-1055,Harbor Pharma,Mid-market,North America,M. Lindqvist,71500,Completed,2026-05-20,2026-06-07,2026-09-06,2026-08-16,,,Live,6,None,,,,2026-08-16,1.0000
+ACC-1056,Thornbury Bank,SMB,EMEA,M. Lindqvist,9500,Active,2026-07-20,2026-07-31,2026-09-23,,,,Data integration,1,SSO / API integration failure,2026-08-10,,,2026-11-03,0.3095
+ACC-1057,Tidewater Telecom,Enterprise,LATAM,J. Alvarez,301500,Active,2026-07-17,2026-07-20,2026-12-04,,,,Training,3,Customer trainer availability,2026-10-21,,,2026-11-24,0.6093
+ACC-1058,Brightwell Hotels,Mid-market,LATAM,J. Alvarez,65000,Completed,2026-06-17,2026-06-25,2026-09-29,2026-10-07,,,Live,6,None,,,,2026-10-07,1.0000
+ACC-1059,Arbor Telecom,Mid-market,North America,K. Novak,62000,Active,2026-09-21,2026-09-25,2026-12-20,,,,Go-live,5,None,,,,2026-11-25,0.9714
+ACC-1060,Silverline Freight,Enterprise,APAC,S. Chen,141500,Completed,2026-03-30,2026-04-03,2026-08-26,2026-08-07,,,Live,6,None,,,,2026-08-07,1.0000
+ACC-1061,Redstone Health,SMB,APAC,S. Chen,20000,Active,2026-11-07,2026-11-16,2027-01-08,,,,Data integration,1,None,,,,2026-11-29,0.3230
+ACC-1062,Copperfield Retail,Mid-market,EMEA,A. Okafor,79000,Completed,2026-03-03,2026-03-17,2026-06-24,2026-05-29,,,Live,6,None,,,,2026-05-29,1.0000
+ACC-1063,Northwind Health,SMB,North America,D. Haddad,19000,Completed,2026-06-16,2026-06-19,2026-08-15,2026-11-15,,,Live,6,None,,Critical defects open in UAT,4,2026-11-15,1.0000
+ACC-1064,Granite Utilities,SMB,APAC,S. Chen,18000,Completed,2026-05-30,2026-06-14,2026-08-08,2026-09-08,,,Live,6,None,,Customer trainer availability,3,2026-09-08,1.0000
+ACC-1065,Bluepeak Systems,SMB,North America,M. Lindqvist,8500,Completed,2026-04-24,2026-05-04,2026-06-30,2026-09-10,,,Live,6,None,,Scope change request open,2,2026-09-10,1.0000
+ACC-1066,Bluepeak Insurance,SMB,North America,K. Novak,19000,Completed,2026-06-19,2026-06-30,2026-08-23,2026-11-25,,,Live,6,None,,Scope change request open,2,2026-11-25,1.0000
+ACC-1067,Saltmarsh Media,Mid-market,EMEA,K. Novak,77000,Completed,2026-02-10,2026-02-28,2026-05-25,2026-08-06,,,Live,6,None,,SSO / API integration failure,1,2026-08-06,1.0000
+ACC-1068,Tidewater Utilities,Mid-market,North America,L. Moreau,48000,Completed,2026-05-02,2026-05-19,2026-08-27,2026-08-12,,,Live,6,None,,,,2026-08-12,1.0000
+ACC-1069,Harbor Utilities,Enterprise,EMEA,K. Novak,282500,Completed,2026-06-20,2026-07-06,2026-12-02,2026-11-03,,,Live,6,None,,,,2026-11-03,1.0000
+ACC-1070,Orchid Systems,Mid-market,EMEA,A. Okafor,89000,Completed,2026-04-18,2026-04-29,2026-07-24,2026-07-01,,,Live,6,None,,,,2026-07-01,1.0000
+ACC-1071,Lakeshore Education,Mid-market,APAC,S. Chen,35000,Active,2026-08-23,2026-08-28,2026-12-02,,,,Configuration,2,Scope change request open,2026-09-30,,,2026-11-26,0.4529
+ACC-1072,Pinecrest Media,Mid-market,EMEA,M. Lindqvist,73000,Completed,2026-03-07,2026-03-19,2026-06-26,2026-06-09,,,Live,6,None,,,,2026-06-09,1.0000
+ACC-1073,Granite Freight,SMB,North America,M. Lindqvist,23000,Completed,2026-06-12,2026-06-27,2026-08-26,2026-08-16,,,Live,6,None,,,,2026-08-16,1.0000
+ACC-1074,Cedar Media,Mid-market,EMEA,A. Okafor,65500,Completed,2026-04-26,2026-05-13,2026-08-12,2026-07-15,,,Live,6,None,,,,2026-07-15,1.0000
+ACC-1075,Marlow Media,Enterprise,North America,L. Moreau,255500,Active,2026-04-05,2026-04-15,2026-09-08,,,,User acceptance,4,Critical defects open in UAT,2026-07-19,,,2026-11-23,0.8263
+ACC-1076,Driftwood Media,SMB,LATAM,J. Alvarez,16000,Completed,2026-02-02,2026-02-15,2026-04-09,2026-07-19,,,Live,6,None,,Cutover window not confirmed,5,2026-07-19,1.0000
+ACC-1077,Tidewater Labs,Enterprise,LATAM,J. Alvarez,178500,Active,2026-11-13,2026-11-18,2027-03-27,,,,Data integration,1,Implementation resource shortfall,2026-11-29,,,2026-11-29,0.0877
+ACC-1078,Foxglove Foods,SMB,EMEA,K. Novak,20000,Active,2026-11-17,2026-11-20,2027-01-16,,,,Data integration,1,None,,,,2026-11-26,0.2150
+ACC-1079,Pinecrest Motors,SMB,EMEA,K. Novak,8000,Completed,2025-12-30,2026-01-05,2026-03-06,2026-02-20,,,Live,6,None,,,,2026-02-20,1.0000
+ACC-1080,Kestrel Logistics,Mid-market,LATAM,J. Alvarez,43000,Completed,2026-03-24,2026-03-29,2026-06-23,2026-06-30,,,Live,6,None,,,,2026-06-30,1.0000
+ACC-1081,Oakridge Labs,Enterprise,EMEA,A. Okafor,236000,Active,2026-10-28,2026-11-17,2027-04-12,,,,Data integration,1,None,,,,2026-11-25,0.1160
+ACC-1082,Ironbridge Health,Mid-market,North America,K. Novak,70000,Completed,2026-02-17,2026-02-26,2026-06-02,2026-05-16,,,Live,6,None,,,,2026-05-16,1.0000
+ACC-1083,Marlow Insurance,Mid-market,EMEA,K. Novak,35000,Completed,2026-03-25,2026-04-06,2026-07-11,2026-09-29,,,Live,6,None,,Awaiting customer UAT sign-off,4,2026-09-29,1.0000
+ACC-1084,Meridian Pharma,SMB,EMEA,M. Lindqvist,13000,Completed,2026-08-01,2026-08-11,2026-10-10,2026-09-29,,,Live,6,None,,,,2026-09-29,1.0000
+ACC-1085,Highmoor Systems,Enterprise,LATAM,J. Alvarez,232000,Paused,2026-09-24,2026-09-28,2027-02-20,,2026-11-29,,Configuration,2,Implementation resource shortfall,2026-11-29,,,2026-11-29,0.3559
+ACC-1086,Copperfield Foods,SMB,EMEA,A. Okafor,12500,Completed,2026-09-18,2026-10-01,2026-11-23,2026-11-10,,,Live,6,None,,,,2026-11-10,1.0000
+ACC-1087,Alder Media,Mid-market,EMEA,K. Novak,35000,Completed,2026-04-21,2026-04-26,2026-07-18,2026-09-27,,,Live,6,None,,Scope change request open,2,2026-09-27,1.0000
+ACC-1088,Solace Logistics,SMB,APAC,P. Raman,17500,Active,2026-10-29,2026-11-07,2027-01-01,,,,Configuration,2,None,,,,2026-11-26,0.5040
+ACC-1089,Meridian Motors,Mid-market,LATAM,J. Alvarez,57500,Completed,2026-06-24,2026-06-28,2026-09-22,2026-09-30,,,Live,6,None,,,,2026-09-30,1.0000
+ACC-1090,Fairhaven Telecom,Mid-market,EMEA,A. Okafor,31000,Completed,2026-05-12,2026-05-16,2026-08-07,2026-07-16,,,Live,6,None,,,,2026-07-16,1.0000
+ACC-1091,Tidewater Insurance,Mid-market,EMEA,K. Novak,61500,Active,2026-10-18,2026-10-22,2027-01-26,,,,Configuration,2,None,,,,2026-11-28,0.5288
+ACC-1092,Tidewater Media,Enterprise,North America,L. Moreau,319500,Active,2026-09-04,2026-09-20,2027-02-03,,,,Training,3,None,,,,2026-11-25,0.5886
+ACC-1093,Meridian Education,Enterprise,North America,M. Lindqvist,152500,Completed,2026-05-05,2026-05-17,2026-09-26,2026-09-01,,,Live,6,None,,,,2026-09-01,1.0000
+ACC-1094,Northgate Hotels,Mid-market,North America,L. Moreau,56000,Completed,2026-02-11,2026-02-14,2026-05-24,2026-05-08,,,Live,6,None,,,,2026-05-08,1.0000
+ACC-1095,Saltmarsh Energy,SMB,LATAM,J. Alvarez,21500,Completed,2026-06-03,2026-06-13,2026-08-14,2026-08-22,,,Live,6,None,,,,2026-08-22,1.0000
+ACC-1096,Meridian Hotels,Mid-market,EMEA,A. Okafor,62000,Completed,2026-08-29,2026-09-02,2026-12-11,2026-11-13,,,Live,6,None,,,,2026-11-13,1.0000
+ACC-1097,Pinecrest Freight,Mid-market,LATAM,J. Alvarez,30000,Completed,2026-07-06,2026-07-20,2026-10-20,2026-10-27,,,Live,6,None,,,,2026-10-27,1.0000
+ACC-1098,Arbor Health,SMB,EMEA,M. Lindqvist,16500,Completed,2026-02-02,2026-02-15,2026-04-16,2026-04-04,,,Live,6,None,,,,2026-04-04,1.0000
+ACC-1099,Clearwater Bank,SMB,APAC,S. Chen,11000,Completed,2026-05-07,2026-05-20,2026-07-19,2026-07-09,,,Live,6,None,,,,2026-07-09,1.0000
+ACC-1100,Beacon Capital,SMB,EMEA,A. Okafor,18500,Completed,2026-08-26,2026-08-30,2026-10-23,2026-10-07,,,Live,6,None,,,,2026-10-07,1.0000
+ACC-1101,Oakridge Logistics,Enterprise,EMEA,A. Okafor,120500,Completed,2026-07-24,2026-08-08,2026-12-16,2026-11-13,,,Live,6,None,,,,2026-11-13,1.0000
+ACC-1102,Kestrel Freight,SMB,EMEA,K. Novak,18000,Completed,2026-01-25,2026-02-14,2026-04-08,2026-03-29,,,Live,6,None,,,,2026-03-29,1.0000
+ACC-1103,Bluepeak Bank,SMB,EMEA,K. Novak,20500,Completed,2026-05-16,2026-05-22,2026-07-21,2026-09-30,,,Live,6,None,,Scope change request open,2,2026-09-30,1.0000
+ACC-1104,Clearwater Motors,Mid-market,North America,L. Moreau,79000,Completed,2026-04-05,2026-04-10,2026-07-18,2026-07-04,,,Live,6,None,,,,2026-07-04,1.0000
+ACC-1105,Ironbridge Pharma,SMB,LATAM,J. Alvarez,17500,Completed,2026-07-07,2026-07-16,2026-09-17,2026-11-25,,,Live,6,None,,Scope change request open,2,2026-11-25,1.0000
+ACC-1106,Brightwell Energy,SMB,North America,L. Moreau,14500,Completed,2026-04-11,2026-04-19,2026-06-18,2026-06-11,,,Live,6,None,,,,2026-06-11,1.0000
+ACC-1107,Kestrel Education,Mid-market,North America,K. Novak,30500,Completed,2026-04-06,2026-04-14,2026-07-09,2026-06-21,,,Live,6,None,,,,2026-06-21,1.0000
+ACC-1108,Bluepeak Foods,SMB,APAC,S. Chen,21000,Completed,2026-03-23,2026-04-02,2026-06-03,2026-08-13,,,Live,6,None,,Scope change request open,2,2026-08-13,1.0000
+ACC-1109,Marlow Retail,Mid-market,APAC,S. Chen,48500,Active,2026-09-11,2026-09-23,2026-12-23,,,,Go-live,5,None,,,,2026-11-25,0.9667
+ACC-1110,Northgate Energy,Enterprise,North America,M. Lindqvist,256500,Active,2026-10-06,2026-10-15,2027-02-21,,,,Configuration,2,None,,,,2026-11-28,0.4417
+ACC-1111,Lakeshore Utilities,Mid-market,North America,D. Haddad,76500,Completed,2026-01-29,2026-02-11,2026-05-19,2026-06-04,,,Live,6,None,,,,2026-06-04,1.0000
+ACC-1112,Beacon Hotels,Mid-market,North America,K. Novak,79000,Completed,2026-07-01,2026-07-10,2026-10-08,2026-09-22,,,Live,6,None,,,,2026-09-22,1.0000
+ACC-1113,Yarrow Hotels,Mid-market,North America,L. Moreau,86500,Completed,2026-02-02,2026-02-15,2026-05-17,2026-06-25,,,Live,6,None,,SSO / API integration failure,1,2026-06-25,1.0000
+ACC-1114,Northwind Hotels,Mid-market,North America,K. Novak,38000,Completed,2026-07-17,2026-07-24,2026-10-22,2026-10-05,,,Live,6,None,,,,2026-10-05,1.0000
+ACC-1115,Foxglove Education,Enterprise,APAC,P. Raman,121500,Completed,2026-04-13,2026-04-23,2026-08-28,2026-08-18,,,Live,6,None,,,,2026-08-18,1.0000
+ACC-1116,Beacon Telecom,Mid-market,North America,L. Moreau,52000,Completed,2026-06-05,2026-06-22,2026-09-13,2026-08-27,,,Live,6,None,,,,2026-08-27,1.0000
+ACC-1117,Vantage Foods,Mid-market,EMEA,K. Novak,51500,Active,2026-11-05,2026-11-11,2027-02-09,,,,Data integration,1,None,,,,2026-11-26,0.2647
+ACC-1118,Northwind Education,Mid-market,EMEA,K. Novak,79500,Completed,2026-02-25,2026-03-03,2026-06-01,2026-09-29,,,Live,6,None,,Cutover window not confirmed,5,2026-09-29,1.0000
+ACC-1119,Highmoor Motors,SMB,EMEA,K. Novak,18500,Completed,2026-02-10,2026-02-22,2026-04-18,2026-04-06,,,Live,6,None,,,,2026-04-06,1.0000
+ACC-1120,Tidewater Logistics,SMB,North America,K. Novak,13000,Active,2026-10-24,2026-10-27,2026-12-26,,,,Training,3,None,,,,2026-11-24,0.6814
+ACC-1121,Redstone Capital,SMB,North America,L. Moreau,11500,Completed,2026-01-23,2026-02-12,2026-04-04,2026-03-30,,,Live,6,None,,,,2026-03-30,1.0000
+ACC-1122,Copperfield Hotels,Mid-market,North America,M. Lindqvist,35000,Active,2026-10-27,2026-11-14,2027-02-18,,,,Data integration,1,None,,,,2026-11-28,0.2027
+ACC-1123,Clearwater Retail,SMB,North America,D. Haddad,19000,Active,2026-07-18,2026-08-01,2026-09-30,,,,Data integration,1,SSO / API integration failure,2026-08-13,,,2026-11-07,0.2717
+ACC-1124,Lumen Energy,Mid-market,North America,D. Haddad,87000,Active,2026-09-11,2026-09-29,2027-01-07,,,,Configuration,2,None,,,,2026-11-25,0.5480
+ACC-1125,Brightwell Freight,Mid-market,EMEA,K. Novak,32000,Completed,2026-07-07,2026-07-14,2026-10-12,2026-09-25,,,Live,6,None,,,,2026-09-25,1.0000
+ACC-1126,Oakridge Education,SMB,North America,M. Lindqvist,12000,Completed,2026-09-03,2026-09-08,2026-11-02,2026-10-24,,,Live,6,None,,,,2026-10-24,1.0000
+ACC-1127,Cedar Motors,Mid-market,North America,D. Haddad,55500,Completed,2026-02-28,2026-03-19,2026-06-21,2026-06-28,,,Live,6,None,,,,2026-06-28,1.0000
+ACC-1128,Marlow Telecom,SMB,APAC,S. Chen,14000,Completed,2026-01-07,2026-01-18,2026-03-19,2026-03-04,,,Live,6,None,,,,2026-03-04,1.0000
+ACC-1129,Foxglove Health,SMB,North America,D. Haddad,16500,Completed,2026-01-21,2026-01-31,2026-04-01,2026-04-12,,,Live,6,None,,,,2026-04-12,1.0000
+ACC-1130,Harbor Education,Enterprise,APAC,S. Chen,129000,Active,2026-10-31,2026-11-06,2027-03-19,,,,Data integration,1,None,,,,2026-11-26,0.2300
+ACC-1131,Redstone Foods,Mid-market,North America,D. Haddad,35500,Completed,2026-03-23,2026-03-28,2026-07-05,2026-11-09,,,Live,6,None,,Customer trainer availability,3,2026-11-09,1.0000
+ACC-1132,Evergreen Hotels,SMB,LATAM,J. Alvarez,9000,Completed,2026-03-22,2026-04-07,2026-06-09,2026-06-15,,,Live,6,None,,,,2026-06-15,1.0000
+ACC-1133,Fairhaven Hotels,Mid-market,North America,M. Lindqvist,80500,Completed,2026-07-31,2026-08-03,2026-11-10,2026-10-21,,,Live,6,None,,,,2026-10-21,1.0000
+ACC-1134,Bluepeak Energy,Mid-market,EMEA,K. Novak,33000,Active,2026-10-30,2026-11-07,2027-02-07,,,,Data integration,1,None,,,,2026-11-24,0.2986
+ACC-1135,Granite Pharma,Enterprise,EMEA,K. Novak,141000,Completed,2026-06-30,2026-07-14,2026-12-01,2026-10-30,,,Live,6,None,,,,2026-10-30,1.0000
+ACC-1136,Solace Media,SMB,LATAM,J. Alvarez,8500,Active,2026-08-08,2026-08-25,2026-10-24,,,,Data integration,1,Customer data extract not received,2026-09-07,,,2026-11-03,0.2254
+ACC-1137,Bluepeak Hotels,SMB,LATAM,J. Alvarez,14500,Active,2026-09-13,2026-09-24,2026-11-20,,,,Training,3,Customer trainer availability,2026-11-05,,,2026-11-19,0.6002
+ACC-1138,Arbor Utilities,Enterprise,EMEA,A. Okafor,124000,Active,2026-09-06,2026-09-13,2027-01-27,,,,User acceptance,4,None,,,,2026-11-25,0.8000
+ACC-1139,Harbor Media,Mid-market,EMEA,M. Lindqvist,31500,Completed,2026-03-08,2026-03-22,2026-06-24,2026-06-03,,,Live,6,None,,,,2026-06-03,1.0000
+ACC-1140,Juniper Systems,SMB,EMEA,K. Novak,19000,Active,2026-10-01,2026-10-20,2026-12-19,,,,User acceptance,4,Awaiting customer UAT sign-off,2026-11-27,,,2026-11-27,0.7095
+ACC-1141,Arbor Education,Enterprise,APAC,P. Raman,123000,Active,2026-09-23,2026-09-27,2027-02-23,,,,Configuration,2,None,,,,2026-11-25,0.5071
+ACC-1142,Harbor Insurance,Mid-market,APAC,S. Chen,82000,Completed,2026-04-26,2026-05-01,2026-08-05,2026-07-16,,,Live,6,None,,,,2026-07-16,1.0000
+ACC-1143,Brightwell Health,SMB,APAC,P. Raman,12000,Completed,2026-07-11,2026-07-17,2026-09-18,2026-09-10,,,Live,6,None,,,,2026-09-10,1.0000
+ACC-1144,Westbrook Retail,SMB,LATAM,J. Alvarez,9000,Completed,2026-09-04,2026-09-22,2026-11-16,2026-11-20,,,Live,6,None,,,,2026-11-20,1.0000
+ACC-1145,Clearwater Capital,SMB,EMEA,K. Novak,13000,Completed,2026-05-07,2026-05-23,2026-07-17,2026-07-03,,,Live,6,None,,,,2026-07-03,1.0000
+ACC-1146,Evergreen Labs,SMB,North America,M. Lindqvist,10000,Completed,2026-08-23,2026-09-02,2026-10-25,2026-10-15,,,Live,6,None,,,,2026-10-15,1.0000
+ACC-1147,Westbrook Utilities,Enterprise,EMEA,A. Okafor,149000,Active,2026-06-01,2026-06-20,2026-11-13,,,,Training,3,Customer trainer availability,2026-08-20,,,2026-11-15,0.6406
+ACC-1148,Meridian Utilities,Enterprise,North America,L. Moreau,141000,Active,2026-08-30,2026-09-09,2027-01-27,,,,User acceptance,4,None,,,,2026-11-25,0.7667
+ACC-1149,Thornbury Pharma,Mid-market,APAC,S. Chen,48000,Completed,2025-12-28,2026-01-10,2026-04-11,2026-07-21,,,Live,6,None,,SSO / API integration failure,1,2026-07-21,1.0000
+ACC-1150,Westbrook Telecom,SMB,North America,D. Haddad,16000,Completed,2026-08-25,2026-09-05,2026-11-06,2026-11-14,,,Live,6,None,,,,2026-11-14,1.0000
+ACC-1151,Highmoor Energy,Enterprise,North America,D. Haddad,143000,Active,2026-11-05,2026-11-14,2027-04-09,,,,Data integration,1,Implementation resource shortfall,2026-11-29,,,2026-11-25,0.0923
+ACC-1152,Oakridge Systems,SMB,EMEA,M. Lindqvist,9000,Completed,2026-08-31,2026-09-20,2026-11-21,2026-11-12,,,Live,6,None,,,,2026-11-12,1.0000
+ACC-1153,Bluepeak Logistics,SMB,APAC,S. Chen,8500,Active,2026-11-16,2026-11-20,2027-01-14,,,,Data integration,1,None,,,,2026-11-24,0.2150
+ACC-1154,Marlow Freight,SMB,North America,D. Haddad,20000,Active,2026-09-30,2026-10-07,2026-12-09,,,,User acceptance,4,None,,,,2026-11-29,0.7800
+ACC-1155,Highmoor Freight,Enterprise,North America,L. Moreau,191500,Completed,2026-01-16,2026-02-04,2026-07-01,2026-06-12,,,Live,6,None,,,,2026-06-12,1.0000
+ACC-1156,Northwind Energy,Mid-market,APAC,P. Raman,49500,Active,2026-10-08,2026-10-16,2027-01-10,,,,Training,3,None,,,,2026-11-25,0.6133
+ACC-1157,Highmoor Utilities,SMB,EMEA,A. Okafor,15000,Completed,2026-05-21,2026-05-28,2026-07-27,2026-07-12,,,Live,6,None,,,,2026-07-12,1.0000
+ACC-1158,Highmoor Hotels,SMB,EMEA,K. Novak,17500,Completed,2026-03-24,2026-04-06,2026-05-27,2026-05-14,,,Live,6,None,,,,2026-05-14,1.0000
+ACC-1159,Evergreen Motors,SMB,LATAM,J. Alvarez,12000,Active,2026-10-01,2026-10-11,2026-12-10,,,,Training,3,Customer trainer availability,2026-11-17,,,2026-11-25,0.5912
+ACC-1160,Alder Utilities,Mid-market,North America,K. Novak,32500,Active,2026-09-14,2026-09-20,2026-12-17,,,,Data integration,1,SSO / API integration failure,2026-09-29,,,2026-11-26,0.3050
+ACC-1161,Ironbridge Media,Mid-market,APAC,S. Chen,52000,Active,2026-07-14,2026-07-21,2026-10-25,,,,Configuration,2,Scope change request open,2026-08-22,,,2026-11-09,0.5096
+ACC-1162,Arbor Media,Enterprise,APAC,S. Chen,152000,Active,2026-07-13,2026-07-19,2026-12-06,,,,Go-live,5,Cutover window not confirmed,2026-11-01,,,2026-11-25,0.9500
+ACC-1163,Meridian Logistics,Enterprise,North America,D. Haddad,205000,Active,2026-10-29,2026-11-07,2027-03-20,,,,Data integration,1,SSO / API integration failure,2026-11-25,,,2026-11-24,0.0953
+ACC-1164,Granite Insurance,Mid-market,North America,L. Moreau,31000,Completed,2026-08-26,2026-09-06,2026-12-05,2026-11-18,,,Live,6,None,,,,2026-11-18,1.0000
+ACC-1165,Cedar Foods,Mid-market,APAC,S. Chen,87000,Active,2026-10-28,2026-11-14,2027-02-21,,,,Data integration,1,None,,,,2026-11-27,0.2150
+ACC-1166,Lumen Labs,Mid-market,APAC,S. Chen,68000,Completed,2026-03-28,2026-04-01,2026-06-26,2026-06-12,,,Live,6,None,,,,2026-06-12,1.0000
+ACC-1167,Thornbury Health,Mid-market,North America,L. Moreau,33000,Completed,2026-03-21,2026-03-25,2026-06-24,2026-10-28,,,Live,6,None,,Critical defects open in UAT,4,2026-10-28,1.0000
+ACC-1168,Pinecrest Insurance,SMB,LATAM,J. Alvarez,17500,Completed,2026-08-31,2026-09-05,2026-10-30,2026-10-31,,,Live,6,None,,,,2026-10-31,1.0000
+ACC-1169,Evergreen Energy,Mid-market,North America,K. Novak,66500,Active,2026-11-13,2026-11-19,2027-02-23,,,,Data integration,1,None,,,,2026-11-26,0.1291
+ACC-1170,Foxglove Freight,SMB,LATAM,J. Alvarez,10000,Completed,2026-04-20,2026-05-01,2026-07-03,2026-07-08,,,Live,6,None,,,,2026-07-08,1.0000
+ACC-1171,Lakeshore Foods,SMB,APAC,S. Chen,17500,Completed,2026-03-23,2026-03-31,2026-05-30,2026-05-20,,,Live,6,None,,,,2026-05-20,1.0000
+ACC-1172,Beacon Health,SMB,APAC,S. Chen,10500,Completed,2026-06-28,2026-07-08,2026-09-01,2026-08-20,,,Live,6,None,,,,2026-08-20,1.0000
+ACC-1173,Meridian Telecom,Mid-market,North America,D. Haddad,35500,Active,2026-06-28,2026-07-05,2026-10-04,,,,Configuration,2,Scope change request open,2026-08-15,,,2026-11-04,0.5035
+ACC-1174,Copperfield Utilities,SMB,North America,M. Lindqvist,15000,Completed,2026-08-16,2026-09-03,2026-11-02,2026-10-22,,,Live,6,None,,,,2026-10-22,1.0000
+ACC-1175,Saltmarsh Systems,SMB,North America,K. Novak,9500,Completed,2026-07-05,2026-07-11,2026-09-02,2026-08-21,,,Live,6,None,,,,2026-08-21,1.0000
+ACC-1176,Granite Bank,Enterprise,EMEA,K. Novak,233500,Completed,2026-04-04,2026-04-18,2026-08-25,2026-07-26,,,Live,6,None,,,,2026-07-26,1.0000
+ACC-1177,Lakeshore Bank,Enterprise,North America,D. Haddad,315000,Completed,2026-01-24,2026-02-10,2026-07-05,2026-07-25,,,Live,6,None,,,,2026-07-25,1.0000
+ACC-1178,Marlow Energy,Mid-market,EMEA,A. Okafor,30000,Active,2026-10-18,2026-11-03,2027-02-02,,,,Configuration,2,None,,,,2026-11-26,0.4129
+ACC-1179,Brightwell Labs,Mid-market,North America,M. Lindqvist,68000,Completed,2026-07-19,2026-07-28,2026-10-22,2026-10-07,,,Live,6,None,,,,2026-10-07,1.0000
+ACC-1180,Northwind Media,Enterprise,APAC,S. Chen,139500,Active,2026-06-14,2026-06-28,2026-11-26,,,,Go-live,5,Cutover window not confirmed,2026-10-18,,,2026-11-27,0.9281
+ACC-1181,Saltmarsh Logistics,Enterprise,EMEA,A. Okafor,122500,Active,2026-08-18,2026-08-30,2027-01-28,,,,User acceptance,4,None,,,,2026-11-26,0.8100
+ACC-1182,Solace Utilities,Mid-market,North America,L. Moreau,45500,Active,2026-08-19,2026-08-26,2026-11-20,,,,Data integration,1,Customer data extract not received,2026-09-03,,,2026-11-23,0.2970
+ACC-1183,Orchid Media,Enterprise,North America,L. Moreau,167500,Completed,2026-02-07,2026-02-21,2026-07-01,2026-06-12,,,Live,6,None,,,,2026-06-12,1.0000
+ACC-1184,Alder Retail,Mid-market,EMEA,M. Lindqvist,74000,Active,2026-09-12,2026-09-20,2026-12-23,,,,Go-live,5,None,,,,2026-11-27,0.9125
+ACC-1185,Harbor Motors,SMB,APAC,P. Raman,8500,Active,2026-07-12,2026-07-29,2026-09-20,,,,Configuration,2,Scope change request open,2026-11-29,SSO / API integration failure,1,2026-11-24,0.3700
+ACC-1186,Yarrow Bank,Enterprise,APAC,S. Chen,296000,Completed,2026-01-13,2026-01-25,2026-06-23,2026-05-23,,,Live,6,None,,,,2026-05-23,1.0000
+ACC-1187,Driftwood Telecom,Mid-market,LATAM,J. Alvarez,32000,Completed,2026-06-06,2026-06-19,2026-09-19,2026-11-27,,,Live,6,None,,Customer trainer availability,3,2026-11-27,1.0000
+ACC-1188,Lakeshore Motors,SMB,North America,K. Novak,9000,Completed,2026-06-08,2026-06-14,2026-08-13,2026-08-02,,,Live,6,None,,,,2026-08-02,1.0000
+ACC-1189,Vantage Freight,Mid-market,LATAM,J. Alvarez,47000,Active,2026-07-10,2026-07-15,2026-10-15,,,,Go-live,5,Cutover window not confirmed,2026-10-16,,,2026-11-21,0.9348
+ACC-1190,Orchid Freight,SMB,EMEA,M. Lindqvist,21000,Completed,2026-09-24,2026-10-07,2026-12-06,2026-11-25,,,Live,6,None,,,,2026-11-25,1.0000
+ACC-1191,Thornbury Utilities,SMB,EMEA,A. Okafor,23000,Completed,2026-01-22,2026-01-26,2026-03-20,2026-03-04,,,Live,6,None,,,,2026-03-04,1.0000
+ACC-1192,Northgate Bank,Mid-market,APAC,S. Chen,45500,Completed,2026-02-21,2026-03-11,2026-06-02,2026-10-06,,,Live,6,None,,Customer trainer availability,3,2026-10-06,1.0000
+ACC-1193,Foxglove Utilities,Enterprise,North America,K. Novak,185500,Completed,2026-05-30,2026-06-10,2026-10-20,2026-09-27,,,Live,6,None,,,,2026-09-27,1.0000
+ACC-1194,Lakeshore Media,Mid-market,APAC,S. Chen,39500,Active,2026-09-18,2026-09-29,2026-12-29,,,,User acceptance,4,None,,,,2026-11-28,0.8375
+ACC-1195,Lumen Foods,SMB,APAC,P. Raman,22500,Completed,2026-03-10,2026-03-16,2026-05-17,2026-09-07,,,Live,6,None,,Scope change request open,2,2026-09-07,1.0000
+ACC-1196,Northwind Pharma,Enterprise,LATAM,J. Alvarez,159000,Active,2026-07-03,2026-07-21,2026-12-19,,,,User acceptance,4,Implementation resource shortfall,2026-11-16,,,2026-11-26,0.8091
+ACC-1197,Orchid Pharma,Enterprise,EMEA,A. Okafor,283000,Active,2026-08-20,2026-09-02,2027-01-29,,,,User acceptance,4,None,,,,2026-11-26,0.8143
+ACC-1198,Thornbury Retail,SMB,EMEA,K. Novak,17500,Completed,2026-01-26,2026-02-10,2026-04-08,2026-03-28,,,Live,6,None,,,,2026-03-28,1.0000
+ACC-1199,Copperfield Media,Mid-market,EMEA,K. Novak,87000,Completed,2026-04-03,2026-04-18,2026-07-23,2026-09-01,,,Live,6,None,,Customer trainer availability,3,2026-09-01,1.0000
+ACC-1200,Evergreen Utilities,Mid-market,APAC,S. Chen,57000,Completed,2026-02-13,2026-02-16,2026-05-13,2026-04-24,,,Live,6,None,,,,2026-04-24,1.0000
+ACC-1201,Pinecrest Foods,Enterprise,North America,L. Moreau,260500,Active,2026-06-18,2026-07-08,2026-11-23,,,,Data integration,1,Customer data extract not received,2026-07-23,,,2026-11-23,0.2427
+ACC-1202,Thornbury Telecom,Mid-market,APAC,P. Raman,42500,Paused,2026-07-24,2026-08-08,2026-11-02,,2026-11-12,,Data integration,1,SSO / API integration failure,2026-08-21,,,2026-11-12,0.2825
+ACC-1203,Brightwell Systems,Enterprise,APAC,S. Chen,213000,Completed,2026-06-05,2026-06-11,2026-11-09,2026-10-10,,,Live,6,None,,,,2026-10-10,1.0000
+ACC-1204,Foxglove Retail,Mid-market,LATAM,J. Alvarez,62500,Completed,2026-08-08,2026-08-13,2026-11-09,2026-11-15,,,Live,6,None,,,,2026-11-15,1.0000
+ACC-1205,Westbrook Energy,Enterprise,EMEA,A. Okafor,221000,Completed,2026-01-19,2026-01-24,2026-05-31,2026-04-23,,,Live,6,None,,,,2026-04-23,1.0000
+ACC-1206,Brightwell Education,Enterprise,North America,D. Haddad,123000,Completed,2026-01-14,2026-01-21,2026-06-21,2026-10-31,,,Live,6,None,,Customer trainer availability,3,2026-10-31,1.0000
+ACC-1207,Granite Foods,Mid-market,APAC,S. Chen,71000,Completed,2026-02-20,2026-03-10,2026-06-08,2026-05-22,,,Live,6,None,,,,2026-05-22,1.0000
+ACC-1208,Granite Health,Enterprise,North America,M. Lindqvist,222000,Active,2026-10-24,2026-10-31,2027-03-13,,,,Data integration,1,None,,,,2026-11-26,0.2690
+ACC-1209,Redstone Systems,Enterprise,North America,L. Moreau,197500,Completed,2026-02-16,2026-03-02,2026-07-09,2026-06-22,,,Live,6,None,,,,2026-06-22,1.0000
+ACC-1210,Lakeshore Freight,SMB,APAC,P. Raman,10000,Completed,2026-05-17,2026-05-23,2026-07-17,2026-07-10,,,Live,6,None,,,,2026-07-10,1.0000
+ACC-1211,Alder Telecom,SMB,EMEA,K. Novak,10000,Completed,2026-07-29,2026-08-16,2026-10-12,2026-10-03,,,Live,6,None,,,,2026-10-03,1.0000
+ACC-1212,Lumen Retail,SMB,APAC,P. Raman,15000,Completed,2026-03-22,2026-03-29,2026-05-28,2026-05-22,,,Live,6,None,,,,2026-05-22,1.0000
+ACC-1213,Orchid Utilities,SMB,LATAM,J. Alvarez,20000,Completed,2026-07-09,2026-07-12,2026-09-10,2026-09-14,,,Live,6,None,,,,2026-09-14,1.0000
+ACC-1214,Meridian Systems,Enterprise,EMEA,M. Lindqvist,256500,Completed,2026-06-18,2026-06-23,2026-11-15,2026-10-23,,,Live,6,None,,,,2026-10-23,1.0000
+ACC-1215,Copperfield Telecom,SMB,EMEA,M. Lindqvist,16500,Completed,2026-02-11,2026-02-19,2026-04-15,2026-04-05,,,Live,6,None,,,,2026-04-05,1.0000
+ACC-1216,Redstone Utilities,Mid-market,North America,L. Moreau,74500,Completed,2026-06-12,2026-06-16,2026-09-10,2026-08-31,,,Live,6,None,,,,2026-08-31,1.0000
+ACC-1217,Driftwood Motors,SMB,EMEA,K. Novak,14000,Completed,2026-02-25,2026-02-28,2026-04-24,2026-04-15,,,Live,6,None,,,,2026-04-15,1.0000
+ACC-1218,Bluepeak Freight,Mid-market,North America,M. Lindqvist,37500,Completed,2026-02-10,2026-02-23,2026-05-30,2026-05-10,,,Live,6,None,,,,2026-05-10,1.0000
+ACC-1219,Foxglove Hotels,Mid-market,EMEA,A. Okafor,73000,Active,2026-10-05,2026-10-17,2027-01-25,,,,Training,3,None,,,,2026-11-28,0.6278
+ACC-1220,Northwind Insurance,Enterprise,North America,M. Lindqvist,237500,Completed,2026-04-22,2026-05-02,2026-09-19,2026-08-25,,,Live,6,None,,,,2026-08-25,1.0000
+ACC-1221,Foxglove Systems,SMB,North America,L. Moreau,11000,Completed,2026-09-09,2026-09-20,2026-11-21,2026-11-14,,,Live,6,None,,,,2026-11-14,1.0000
+ACC-1222,Pinecrest Logistics,Enterprise,North America,D. Haddad,142000,Active,2026-06-24,2026-07-07,2026-11-14,,,,Go-live,5,Cutover window not confirmed,2026-11-25,,,2026-11-14,0.9750
+ACC-1223,Pinecrest Telecom,Enterprise,North America,D. Haddad,213000,Completed,2026-03-20,2026-04-05,2026-08-23,2026-09-04,,,Live,6,None,,,,2026-09-04,1.0000
+ACC-1224,Arbor Bank,SMB,EMEA,A. Okafor,9000,Completed,2026-05-27,2026-06-10,2026-08-04,2026-07-21,,,Live,6,None,,,,2026-07-21,1.0000
+ACC-1225,Alder Labs,SMB,EMEA,A. Okafor,8500,Active,2026-11-01,2026-11-10,2027-01-12,,,,Configuration,2,Scope change request open,2026-11-29,,,2026-11-27,0.3592
+ACC-1226,Brightwell Logistics,Mid-market,North America,D. Haddad,40500,Completed,2026-02-10,2026-02-18,2026-05-19,2026-06-01,,,Live,6,None,,,,2026-06-01,1.0000
+ACC-1227,Ironbridge Bank,Mid-market,APAC,S. Chen,44500,Completed,2026-07-31,2026-08-19,2026-11-18,2026-11-02,,,Live,6,None,,,,2026-11-02,1.0000
+ACC-1228,Fairhaven Health,SMB,EMEA,M. Lindqvist,19500,Completed,2026-02-18,2026-03-09,2026-05-03,2026-04-23,,,Live,6,None,,,,2026-04-23,1.0000
+ACC-1229,Yarrow Freight,SMB,North America,D. Haddad,12500,Cancelled,2026-09-13,2026-09-27,2026-11-20,,,2026-11-25,Go-live,5,Cutover window not confirmed,2026-11-21,,,2026-11-25,0.9130
+ACC-1230,Beacon Foods,Mid-market,LATAM,J. Alvarez,34000,Completed,2026-01-23,2026-02-07,2026-05-08,2026-05-16,,,Live,6,None,,,,2026-05-16,1.0000
+ACC-1231,Evergreen Retail,SMB,EMEA,A. Okafor,10500,Completed,2026-06-15,2026-07-04,2026-08-30,2026-08-15,,,Live,6,None,,,,2026-08-15,1.0000
+ACC-1232,Evergreen Foods,Mid-market,North America,K. Novak,49500,Completed,2026-02-14,2026-02-18,2026-05-17,2026-04-27,,,Live,6,None,,,,2026-04-27,1.0000
+ACC-1233,Yarrow Telecom,SMB,North America,M. Lindqvist,15500,Completed,2026-07-22,2026-08-05,2026-09-27,2026-09-18,,,Live,6,None,,,,2026-09-18,1.0000
+ACC-1234,Solace Capital,SMB,LATAM,J. Alvarez,20000,Completed,2026-08-01,2026-08-11,2026-10-01,2026-10-05,,,Live,6,None,,,,2026-10-05,1.0000
+ACC-1235,Harbor Health,Mid-market,LATAM,J. Alvarez,65500,Active,2026-08-12,2026-08-17,2026-11-25,,,,Go-live,5,Implementation resource shortfall,2026-11-29,,,2026-11-25,0.9400
+ACC-1236,Yarrow Education,Mid-market,APAC,S. Chen,51000,Active,2026-09-29,2026-10-11,2027-01-05,,,,User acceptance,4,None,,,,2026-11-26,0.7615
+ACC-1237,Pinecrest Energy,SMB,EMEA,M. Lindqvist,8000,Completed,2026-02-26,2026-03-08,2026-05-09,2026-04-29,,,Live,6,None,,,,2026-04-29,1.0000
+ACC-1238,Tidewater Motors,SMB,EMEA,A. Okafor,19000,Paused,2026-10-23,2026-11-08,2026-12-31,,2026-11-23,,Configuration,2,None,,,,2026-11-23,0.3720
+ACC-1239,Northgate Utilities,SMB,North America,M. Lindqvist,13000,Completed,2025-12-29,2026-01-13,2026-03-14,2026-07-10,,,Live,6,None,,Awaiting customer UAT sign-off,4,2026-07-10,1.0000
+ACC-1240,Copperfield Bank,Enterprise,APAC,P. Raman,163500,Active,2026-09-15,2026-10-04,2027-02-27,,,,Configuration,2,None,,,,2026-11-24,0.4210

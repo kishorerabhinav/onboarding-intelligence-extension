@@ -1,0 +1,3841 @@
+Account ID,Stage Index,Activity Order,Activity,Done,Blocked,Activity Date
+ACC-1001,0,0,Kickoff meeting held,1,0,2026-03-31
+ACC-1001,0,1,Success plan agreed,1,0,2026-04-01
+ACC-1001,0,2,Project team named,1,0,2026-04-03
+ACC-1001,1,3,Data extract received,1,0,2026-04-09
+ACC-1001,1,4,SSO configured,1,0,2026-04-16
+ACC-1001,1,5,API integration tested,1,0,2026-04-22
+ACC-1001,2,6,Workspace configured,1,0,2026-04-27
+ACC-1001,2,7,Workflows mapped,1,0,2026-05-01
+ACC-1001,2,8,Roles and permissions set,1,0,2026-05-06
+ACC-1001,3,9,Admin training delivered,1,0,2026-05-11
+ACC-1001,3,10,End-user training delivered,1,0,2026-05-15
+ACC-1001,4,11,UAT scripts shared,1,0,2026-05-20
+ACC-1001,4,12,Defects resolved,1,0,2026-05-24
+ACC-1001,4,13,Customer sign-off received,1,0,2026-05-29
+ACC-1001,5,14,Cutover plan approved,1,0,2026-06-02
+ACC-1001,5,15,Production go-live,1,0,2026-06-05
+ACC-1002,0,0,Kickoff meeting held,1,0,2026-09-17
+ACC-1002,0,1,Success plan agreed,1,0,2026-09-19
+ACC-1002,0,2,Project team named,1,0,2026-09-22
+ACC-1002,1,3,Data extract received,1,0,2026-09-30
+ACC-1002,1,4,SSO configured,1,0,2026-10-08
+ACC-1002,1,5,API integration tested,1,0,2026-10-16
+ACC-1002,2,6,Workspace configured,1,0,2026-10-24
+ACC-1002,2,7,Workflows mapped,1,0,2026-10-31
+ACC-1002,2,8,Roles and permissions set,1,0,2026-11-08
+ACC-1002,3,9,Admin training delivered,1,0,2026-11-15
+ACC-1002,3,10,End-user training delivered,1,0,2026-11-21
+ACC-1002,4,11,UAT scripts shared,1,0,2026-11-23
+ACC-1002,4,12,Defects resolved,0,0,2027-01-11
+ACC-1002,4,13,Customer sign-off received,0,0,2027-01-11
+ACC-1002,5,14,Cutover plan approved,0,0,2027-01-24
+ACC-1002,5,15,Production go-live,0,0,2027-01-24
+ACC-1003,0,0,Kickoff meeting held,1,0,2026-07-17
+ACC-1003,0,1,Success plan agreed,1,0,2026-07-19
+ACC-1003,0,2,Project team named,1,0,2026-07-20
+ACC-1003,1,3,Data extract received,1,0,2026-07-24
+ACC-1003,1,4,SSO configured,1,0,2026-07-29
+ACC-1003,1,5,API integration tested,1,0,2026-08-02
+ACC-1003,2,6,Workspace configured,1,0,2026-08-06
+ACC-1003,2,7,Workflows mapped,1,0,2026-08-09
+ACC-1003,2,8,Roles and permissions set,1,0,2026-08-13
+ACC-1003,3,9,Admin training delivered,1,0,2026-08-17
+ACC-1003,3,10,End-user training delivered,1,0,2026-08-21
+ACC-1003,4,11,UAT scripts shared,1,0,2026-08-25
+ACC-1003,4,12,Defects resolved,1,0,2026-08-28
+ACC-1003,4,13,Customer sign-off received,1,0,2026-09-01
+ACC-1003,5,14,Cutover plan approved,1,0,2026-09-04
+ACC-1003,5,15,Production go-live,1,0,2026-09-06
+ACC-1004,0,0,Kickoff meeting held,1,0,2026-01-19
+ACC-1004,0,1,Success plan agreed,1,0,2026-01-20
+ACC-1004,0,2,Project team named,1,0,2026-01-22
+ACC-1004,1,3,Data extract received,1,0,2026-01-28
+ACC-1004,1,4,SSO configured,1,0,2026-02-03
+ACC-1004,1,5,API integration tested,1,0,2026-02-09
+ACC-1004,2,6,Workspace configured,1,0,2026-02-14
+ACC-1004,2,7,Workflows mapped,1,0,2026-02-20
+ACC-1004,2,8,Roles and permissions set,1,0,2026-02-25
+ACC-1004,3,9,Admin training delivered,1,0,2026-03-01
+ACC-1004,3,10,End-user training delivered,1,0,2026-03-05
+ACC-1004,4,11,UAT scripts shared,1,0,2026-04-06
+ACC-1004,4,12,Defects resolved,1,0,2026-05-08
+ACC-1004,4,13,Customer sign-off received,1,0,2026-06-09
+ACC-1004,5,14,Cutover plan approved,1,0,2026-06-12
+ACC-1004,5,15,Production go-live,1,0,2026-06-15
+ACC-1005,0,0,Kickoff meeting held,1,0,2026-04-28
+ACC-1005,0,1,Success plan agreed,1,0,2026-04-30
+ACC-1005,0,2,Project team named,1,0,2026-05-02
+ACC-1005,1,3,Data extract received,1,0,2026-05-09
+ACC-1005,1,4,SSO configured,1,0,2026-05-15
+ACC-1005,1,5,API integration tested,1,0,2026-05-22
+ACC-1005,2,6,Workspace configured,1,0,2026-05-27
+ACC-1005,2,7,Workflows mapped,1,0,2026-06-02
+ACC-1005,2,8,Roles and permissions set,1,0,2026-06-07
+ACC-1005,3,9,Admin training delivered,1,0,2026-06-12
+ACC-1005,3,10,End-user training delivered,1,0,2026-06-17
+ACC-1005,4,11,UAT scripts shared,1,0,2026-06-22
+ACC-1005,4,12,Defects resolved,1,0,2026-06-27
+ACC-1005,4,13,Customer sign-off received,1,0,2026-07-02
+ACC-1005,5,14,Cutover plan approved,1,0,2026-07-06
+ACC-1005,5,15,Production go-live,1,0,2026-07-09
+ACC-1006,0,0,Kickoff meeting held,1,0,2026-03-19
+ACC-1006,0,1,Success plan agreed,1,0,2026-03-20
+ACC-1006,0,2,Project team named,1,0,2026-03-22
+ACC-1006,1,3,Data extract received,1,0,2026-03-27
+ACC-1006,1,4,SSO configured,1,0,2026-04-01
+ACC-1006,1,5,API integration tested,1,0,2026-04-06
+ACC-1006,2,6,Workspace configured,1,0,2026-04-09
+ACC-1006,2,7,Workflows mapped,1,0,2026-04-13
+ACC-1006,2,8,Roles and permissions set,1,0,2026-04-16
+ACC-1006,3,9,Admin training delivered,1,0,2026-04-20
+ACC-1006,3,10,End-user training delivered,1,0,2026-04-23
+ACC-1006,4,11,UAT scripts shared,1,0,2026-05-26
+ACC-1006,4,12,Defects resolved,1,0,2026-06-29
+ACC-1006,4,13,Customer sign-off received,1,0,2026-08-01
+ACC-1006,5,14,Cutover plan approved,1,0,2026-08-04
+ACC-1006,5,15,Production go-live,1,0,2026-08-06
+ACC-1007,0,0,Kickoff meeting held,1,0,2026-11-06
+ACC-1007,0,1,Success plan agreed,1,0,2026-11-09
+ACC-1007,0,2,Project team named,1,0,2026-11-11
+ACC-1007,1,3,Data extract received,1,0,2026-11-13
+ACC-1007,1,4,SSO configured,0,0,2026-12-19
+ACC-1007,1,5,API integration tested,0,0,2026-12-19
+ACC-1007,2,6,Workspace configured,0,0,2027-01-16
+ACC-1007,2,7,Workflows mapped,0,0,2027-01-16
+ACC-1007,2,8,Roles and permissions set,0,0,2027-01-16
+ACC-1007,3,9,Admin training delivered,0,0,2027-02-02
+ACC-1007,3,10,End-user training delivered,0,0,2027-02-02
+ACC-1007,4,11,UAT scripts shared,0,0,2027-02-28
+ACC-1007,4,12,Defects resolved,0,0,2027-02-28
+ACC-1007,4,13,Customer sign-off received,0,0,2027-02-28
+ACC-1007,5,14,Cutover plan approved,0,0,2027-03-13
+ACC-1007,5,15,Production go-live,0,0,2027-03-13
+ACC-1008,0,0,Kickoff meeting held,1,0,2026-04-18
+ACC-1008,0,1,Success plan agreed,1,0,2026-04-19
+ACC-1008,0,2,Project team named,1,0,2026-04-21
+ACC-1008,1,3,Data extract received,1,0,2026-04-27
+ACC-1008,1,4,SSO configured,1,0,2026-05-03
+ACC-1008,1,5,API integration tested,1,0,2026-05-09
+ACC-1008,2,6,Workspace configured,1,0,2026-05-15
+ACC-1008,2,7,Workflows mapped,1,0,2026-05-20
+ACC-1008,2,8,Roles and permissions set,1,0,2026-05-26
+ACC-1008,3,9,Admin training delivered,1,0,2026-05-30
+ACC-1008,3,10,End-user training delivered,1,0,2026-06-03
+ACC-1008,4,11,UAT scripts shared,1,0,2026-06-08
+ACC-1008,4,12,Defects resolved,1,0,2026-06-14
+ACC-1008,4,13,Customer sign-off received,1,0,2026-06-19
+ACC-1008,5,14,Cutover plan approved,1,0,2026-06-23
+ACC-1008,5,15,Production go-live,1,0,2026-06-26
+ACC-1009,0,0,Kickoff meeting held,1,0,2026-08-12
+ACC-1009,0,1,Success plan agreed,1,0,2026-08-14
+ACC-1009,0,2,Project team named,1,0,2026-08-16
+ACC-1009,1,3,Data extract received,1,0,2026-08-23
+ACC-1009,1,4,SSO configured,1,0,2026-08-29
+ACC-1009,1,5,API integration tested,1,0,2026-09-05
+ACC-1009,2,6,Workspace configured,1,0,2026-09-11
+ACC-1009,2,7,Workflows mapped,1,0,2026-09-16
+ACC-1009,2,8,Roles and permissions set,1,0,2026-09-22
+ACC-1009,3,9,Admin training delivered,1,0,2026-09-28
+ACC-1009,3,10,End-user training delivered,1,0,2026-10-03
+ACC-1009,4,11,UAT scripts shared,1,0,2026-10-14
+ACC-1009,4,12,Defects resolved,0,1,2026-11-04
+ACC-1009,4,13,Customer sign-off received,0,0,2026-11-04
+ACC-1009,5,14,Cutover plan approved,0,0,2026-11-14
+ACC-1009,5,15,Production go-live,0,0,2026-11-14
+ACC-1010,0,0,Kickoff meeting held,1,0,2026-09-07
+ACC-1010,0,1,Success plan agreed,1,0,2026-09-09
+ACC-1010,0,2,Project team named,1,0,2026-09-10
+ACC-1010,1,3,Data extract received,1,0,2026-09-14
+ACC-1010,1,4,SSO configured,1,0,2026-09-19
+ACC-1010,1,5,API integration tested,1,0,2026-09-23
+ACC-1010,2,6,Workspace configured,1,0,2026-09-27
+ACC-1010,2,7,Workflows mapped,1,0,2026-09-30
+ACC-1010,2,8,Roles and permissions set,1,0,2026-10-04
+ACC-1010,3,9,Admin training delivered,1,0,2026-10-07
+ACC-1010,3,10,End-user training delivered,1,0,2026-10-10
+ACC-1010,4,11,UAT scripts shared,1,0,2026-10-13
+ACC-1010,4,12,Defects resolved,1,0,2026-10-16
+ACC-1010,4,13,Customer sign-off received,1,0,2026-10-19
+ACC-1010,5,14,Cutover plan approved,1,0,2026-10-22
+ACC-1010,5,15,Production go-live,1,0,2026-10-24
+ACC-1011,0,0,Kickoff meeting held,1,0,2026-04-01
+ACC-1011,0,1,Success plan agreed,1,0,2026-04-03
+ACC-1011,0,2,Project team named,1,0,2026-04-05
+ACC-1011,1,3,Data extract received,1,0,2026-04-11
+ACC-1011,1,4,SSO configured,1,0,2026-04-17
+ACC-1011,1,5,API integration tested,1,0,2026-04-23
+ACC-1011,2,6,Workspace configured,1,0,2026-04-28
+ACC-1011,2,7,Workflows mapped,1,0,2026-05-04
+ACC-1011,2,8,Roles and permissions set,1,0,2026-05-09
+ACC-1011,3,9,Admin training delivered,1,0,2026-05-14
+ACC-1011,3,10,End-user training delivered,1,0,2026-05-18
+ACC-1011,4,11,UAT scripts shared,1,0,2026-05-22
+ACC-1011,4,12,Defects resolved,1,0,2026-05-26
+ACC-1011,4,13,Customer sign-off received,1,0,2026-05-30
+ACC-1011,5,14,Cutover plan approved,1,0,2026-06-03
+ACC-1011,5,15,Production go-live,1,0,2026-06-06
+ACC-1012,0,0,Kickoff meeting held,1,0,2026-10-31
+ACC-1012,0,1,Success plan agreed,1,0,2026-11-02
+ACC-1012,0,2,Project team named,1,0,2026-11-04
+ACC-1012,1,3,Data extract received,1,0,2026-11-11
+ACC-1012,1,4,SSO configured,1,0,2026-11-17
+ACC-1012,1,5,API integration tested,1,0,2026-11-24
+ACC-1012,2,6,Workspace configured,1,0,2026-11-25
+ACC-1012,2,7,Workflows mapped,0,0,2026-12-23
+ACC-1012,2,8,Roles and permissions set,0,0,2026-12-23
+ACC-1012,3,9,Admin training delivered,0,0,2027-01-05
+ACC-1012,3,10,End-user training delivered,0,0,2027-01-05
+ACC-1012,4,11,UAT scripts shared,0,0,2027-01-24
+ACC-1012,4,12,Defects resolved,0,0,2027-01-24
+ACC-1012,4,13,Customer sign-off received,0,0,2027-01-24
+ACC-1012,5,14,Cutover plan approved,0,0,2027-02-03
+ACC-1012,5,15,Production go-live,0,0,2027-02-03
+ACC-1013,0,0,Kickoff meeting held,1,0,2026-11-22
+ACC-1013,0,1,Success plan agreed,1,0,2026-11-25
+ACC-1013,0,2,Project team named,1,0,2026-11-27
+ACC-1013,1,3,Data extract received,0,0,2026-12-25
+ACC-1013,1,4,SSO configured,0,0,2026-12-25
+ACC-1013,1,5,API integration tested,0,0,2026-12-25
+ACC-1013,2,6,Workspace configured,0,0,2027-01-16
+ACC-1013,2,7,Workflows mapped,0,0,2027-01-16
+ACC-1013,2,8,Roles and permissions set,0,0,2027-01-16
+ACC-1013,3,9,Admin training delivered,0,0,2027-01-29
+ACC-1013,3,10,End-user training delivered,0,0,2027-01-29
+ACC-1013,4,11,UAT scripts shared,0,0,2027-02-18
+ACC-1013,4,12,Defects resolved,0,0,2027-02-18
+ACC-1013,4,13,Customer sign-off received,0,0,2027-02-18
+ACC-1013,5,14,Cutover plan approved,0,0,2027-02-28
+ACC-1013,5,15,Production go-live,0,0,2027-02-28
+ACC-1014,0,0,Kickoff meeting held,1,0,2026-11-06
+ACC-1014,0,1,Success plan agreed,1,0,2026-11-10
+ACC-1014,0,2,Project team named,1,0,2026-11-14
+ACC-1014,1,3,Data extract received,1,0,2026-11-17
+ACC-1014,1,4,SSO configured,0,0,2026-12-20
+ACC-1014,1,5,API integration tested,0,0,2026-12-20
+ACC-1014,2,6,Workspace configured,0,0,2027-01-19
+ACC-1014,2,7,Workflows mapped,0,0,2027-01-19
+ACC-1014,2,8,Roles and permissions set,0,0,2027-01-19
+ACC-1014,3,9,Admin training delivered,0,0,2027-02-06
+ACC-1014,3,10,End-user training delivered,0,0,2027-02-06
+ACC-1014,4,11,UAT scripts shared,0,0,2027-03-06
+ACC-1014,4,12,Defects resolved,0,0,2027-03-06
+ACC-1014,4,13,Customer sign-off received,0,0,2027-03-06
+ACC-1014,5,14,Cutover plan approved,0,0,2027-03-20
+ACC-1014,5,15,Production go-live,0,0,2027-03-20
+ACC-1015,0,0,Kickoff meeting held,1,0,2026-10-08
+ACC-1015,0,1,Success plan agreed,1,0,2026-10-09
+ACC-1015,0,2,Project team named,1,0,2026-10-11
+ACC-1015,1,3,Data extract received,1,0,2026-10-17
+ACC-1015,1,4,SSO configured,1,0,2026-10-22
+ACC-1015,1,5,API integration tested,1,0,2026-10-28
+ACC-1015,2,6,Workspace configured,0,0,2026-11-06
+ACC-1015,2,7,Workflows mapped,0,1,2026-11-06
+ACC-1015,2,8,Roles and permissions set,0,0,2026-11-06
+ACC-1015,3,9,Admin training delivered,0,0,2026-11-13
+ACC-1015,3,10,End-user training delivered,0,0,2026-11-13
+ACC-1015,4,11,UAT scripts shared,0,0,2026-11-24
+ACC-1015,4,12,Defects resolved,0,0,2026-11-24
+ACC-1015,4,13,Customer sign-off received,0,0,2026-11-24
+ACC-1015,5,14,Cutover plan approved,0,0,2026-11-29
+ACC-1015,5,15,Production go-live,0,0,2026-11-29
+ACC-1016,0,0,Kickoff meeting held,1,0,2026-05-25
+ACC-1016,0,1,Success plan agreed,1,0,2026-05-29
+ACC-1016,0,2,Project team named,1,0,2026-06-03
+ACC-1016,1,3,Data extract received,1,0,2026-06-17
+ACC-1016,1,4,SSO configured,1,0,2026-07-02
+ACC-1016,1,5,API integration tested,1,0,2026-07-16
+ACC-1016,2,6,Workspace configured,1,0,2026-07-29
+ACC-1016,2,7,Workflows mapped,1,0,2026-08-12
+ACC-1016,2,8,Roles and permissions set,1,0,2026-08-25
+ACC-1016,3,9,Admin training delivered,1,0,2026-09-05
+ACC-1016,3,10,End-user training delivered,1,0,2026-09-16
+ACC-1016,4,11,UAT scripts shared,1,0,2026-09-28
+ACC-1016,4,12,Defects resolved,1,0,2026-10-10
+ACC-1016,4,13,Customer sign-off received,1,0,2026-10-22
+ACC-1016,5,14,Cutover plan approved,1,0,2026-10-31
+ACC-1016,5,15,Production go-live,1,0,2026-11-08
+ACC-1017,0,0,Kickoff meeting held,1,0,2026-05-13
+ACC-1017,0,1,Success plan agreed,1,0,2026-05-16
+ACC-1017,0,2,Project team named,1,0,2026-05-20
+ACC-1017,1,3,Data extract received,1,0,2026-05-31
+ACC-1017,1,4,SSO configured,1,0,2026-06-11
+ACC-1017,1,5,API integration tested,1,0,2026-06-22
+ACC-1017,2,6,Workspace configured,1,0,2026-07-01
+ACC-1017,2,7,Workflows mapped,1,0,2026-07-09
+ACC-1017,2,8,Roles and permissions set,1,0,2026-07-18
+ACC-1017,3,9,Admin training delivered,1,0,2026-07-26
+ACC-1017,3,10,End-user training delivered,1,0,2026-08-02
+ACC-1017,4,11,UAT scripts shared,1,0,2026-08-11
+ACC-1017,4,12,Defects resolved,1,0,2026-08-19
+ACC-1017,4,13,Customer sign-off received,1,0,2026-08-28
+ACC-1017,5,14,Cutover plan approved,1,0,2026-09-04
+ACC-1017,5,15,Production go-live,1,0,2026-09-10
+ACC-1018,0,0,Kickoff meeting held,1,0,2026-02-04
+ACC-1018,0,1,Success plan agreed,1,0,2026-02-06
+ACC-1018,0,2,Project team named,1,0,2026-02-07
+ACC-1018,1,3,Data extract received,1,0,2026-02-12
+ACC-1018,1,4,SSO configured,1,0,2026-02-16
+ACC-1018,1,5,API integration tested,1,0,2026-02-21
+ACC-1018,2,6,Workspace configured,1,0,2026-02-25
+ACC-1018,2,7,Workflows mapped,1,0,2026-02-28
+ACC-1018,2,8,Roles and permissions set,1,0,2026-03-04
+ACC-1018,3,9,Admin training delivered,1,0,2026-03-08
+ACC-1018,3,10,End-user training delivered,1,0,2026-03-11
+ACC-1018,4,11,UAT scripts shared,1,0,2026-03-14
+ACC-1018,4,12,Defects resolved,1,0,2026-03-18
+ACC-1018,4,13,Customer sign-off received,1,0,2026-03-21
+ACC-1018,5,14,Cutover plan approved,1,0,2026-03-23
+ACC-1018,5,15,Production go-live,1,0,2026-03-25
+ACC-1019,0,0,Kickoff meeting held,1,0,2026-10-10
+ACC-1019,0,1,Success plan agreed,1,0,2026-10-12
+ACC-1019,0,2,Project team named,1,0,2026-10-14
+ACC-1019,1,3,Data extract received,1,0,2026-10-21
+ACC-1019,1,4,SSO configured,1,0,2026-10-29
+ACC-1019,1,5,API integration tested,1,0,2026-11-05
+ACC-1019,2,6,Workspace configured,1,0,2026-11-10
+ACC-1019,2,7,Workflows mapped,1,0,2026-11-16
+ACC-1019,2,8,Roles and permissions set,1,0,2026-11-21
+ACC-1019,3,9,Admin training delivered,1,0,2026-11-26
+ACC-1019,3,10,End-user training delivered,1,0,2026-11-30
+ACC-1019,4,11,UAT scripts shared,0,0,2026-12-29
+ACC-1019,4,12,Defects resolved,0,0,2026-12-29
+ACC-1019,4,13,Customer sign-off received,0,0,2026-12-29
+ACC-1019,5,14,Cutover plan approved,0,0,2027-01-07
+ACC-1019,5,15,Production go-live,0,0,2027-01-07
+ACC-1020,0,0,Kickoff meeting held,1,0,2026-04-04
+ACC-1020,0,1,Success plan agreed,1,0,2026-04-05
+ACC-1020,0,2,Project team named,1,0,2026-04-07
+ACC-1020,1,3,Data extract received,1,0,2026-04-13
+ACC-1020,1,4,SSO configured,1,0,2026-04-18
+ACC-1020,1,5,API integration tested,1,0,2026-04-24
+ACC-1020,2,6,Workspace configured,1,0,2026-04-28
+ACC-1020,2,7,Workflows mapped,1,0,2026-05-03
+ACC-1020,2,8,Roles and permissions set,1,0,2026-05-07
+ACC-1020,3,9,Admin training delivered,1,0,2026-05-11
+ACC-1020,3,10,End-user training delivered,1,0,2026-05-15
+ACC-1020,4,11,UAT scripts shared,1,0,2026-05-19
+ACC-1020,4,12,Defects resolved,1,0,2026-05-24
+ACC-1020,4,13,Customer sign-off received,1,0,2026-05-28
+ACC-1020,5,14,Cutover plan approved,1,0,2026-05-31
+ACC-1020,5,15,Production go-live,1,0,2026-06-03
+ACC-1021,0,0,Kickoff meeting held,1,0,2026-10-14
+ACC-1021,0,1,Success plan agreed,1,0,2026-10-16
+ACC-1021,0,2,Project team named,1,0,2026-10-19
+ACC-1021,1,3,Data extract received,1,0,2026-10-27
+ACC-1021,1,4,SSO configured,1,0,2026-11-05
+ACC-1021,1,5,API integration tested,1,0,2026-11-13
+ACC-1021,2,6,Workspace configured,1,0,2026-11-16
+ACC-1021,2,7,Workflows mapped,1,0,2026-11-19
+ACC-1021,2,8,Roles and permissions set,0,0,2026-11-28
+ACC-1021,3,9,Admin training delivered,0,0,2026-12-09
+ACC-1021,3,10,End-user training delivered,0,0,2026-12-09
+ACC-1021,4,11,UAT scripts shared,0,0,2026-12-26
+ACC-1021,4,12,Defects resolved,0,0,2026-12-26
+ACC-1021,4,13,Customer sign-off received,0,0,2026-12-26
+ACC-1021,5,14,Cutover plan approved,0,0,2027-01-03
+ACC-1021,5,15,Production go-live,0,0,2027-01-03
+ACC-1022,0,0,Kickoff meeting held,1,0,2026-01-27
+ACC-1022,0,1,Success plan agreed,1,0,2026-01-29
+ACC-1022,0,2,Project team named,1,0,2026-02-01
+ACC-1022,1,3,Data extract received,1,0,2026-02-10
+ACC-1022,1,4,SSO configured,1,0,2026-02-20
+ACC-1022,1,5,API integration tested,1,0,2026-03-01
+ACC-1022,2,6,Workspace configured,1,0,2026-03-08
+ACC-1022,2,7,Workflows mapped,1,0,2026-03-16
+ACC-1022,2,8,Roles and permissions set,1,0,2026-03-23
+ACC-1022,3,9,Admin training delivered,1,0,2026-03-30
+ACC-1022,3,10,End-user training delivered,1,0,2026-04-05
+ACC-1022,4,11,UAT scripts shared,1,0,2026-04-12
+ACC-1022,4,12,Defects resolved,1,0,2026-04-20
+ACC-1022,4,13,Customer sign-off received,1,0,2026-04-27
+ACC-1022,5,14,Cutover plan approved,1,0,2026-05-03
+ACC-1022,5,15,Production go-live,1,0,2026-05-09
+ACC-1023,0,0,Kickoff meeting held,1,0,2026-01-15
+ACC-1023,0,1,Success plan agreed,1,0,2026-01-16
+ACC-1023,0,2,Project team named,1,0,2026-01-18
+ACC-1023,1,3,Data extract received,1,0,2026-01-23
+ACC-1023,1,4,SSO configured,1,0,2026-01-28
+ACC-1023,1,5,API integration tested,1,0,2026-02-02
+ACC-1023,2,6,Workspace configured,1,0,2026-02-06
+ACC-1023,2,7,Workflows mapped,1,0,2026-02-10
+ACC-1023,2,8,Roles and permissions set,1,0,2026-02-14
+ACC-1023,3,9,Admin training delivered,1,0,2026-02-17
+ACC-1023,3,10,End-user training delivered,1,0,2026-02-20
+ACC-1023,4,11,UAT scripts shared,1,0,2026-02-24
+ACC-1023,4,12,Defects resolved,1,0,2026-02-28
+ACC-1023,4,13,Customer sign-off received,1,0,2026-03-04
+ACC-1023,5,14,Cutover plan approved,1,0,2026-03-07
+ACC-1023,5,15,Production go-live,1,0,2026-03-09
+ACC-1024,0,0,Kickoff meeting held,1,0,2026-10-09
+ACC-1024,0,1,Success plan agreed,1,0,2026-10-11
+ACC-1024,0,2,Project team named,1,0,2026-10-12
+ACC-1024,1,3,Data extract received,1,0,2026-10-16
+ACC-1024,1,4,SSO configured,1,0,2026-10-21
+ACC-1024,1,5,API integration tested,1,0,2026-10-25
+ACC-1024,2,6,Workspace configured,1,0,2026-10-29
+ACC-1024,2,7,Workflows mapped,1,0,2026-11-01
+ACC-1024,2,8,Roles and permissions set,1,0,2026-11-05
+ACC-1024,3,9,Admin training delivered,1,0,2026-11-09
+ACC-1024,3,10,End-user training delivered,1,0,2026-11-12
+ACC-1024,4,11,UAT scripts shared,1,0,2026-11-16
+ACC-1024,4,12,Defects resolved,1,0,2026-11-19
+ACC-1024,4,13,Customer sign-off received,1,0,2026-11-23
+ACC-1024,5,14,Cutover plan approved,1,0,2026-11-26
+ACC-1024,5,15,Production go-live,1,0,2026-11-28
+ACC-1025,0,0,Kickoff meeting held,1,0,2026-09-02
+ACC-1025,0,1,Success plan agreed,1,0,2026-09-04
+ACC-1025,0,2,Project team named,1,0,2026-09-07
+ACC-1025,1,3,Data extract received,1,0,2026-09-16
+ACC-1025,1,4,SSO configured,1,0,2026-09-24
+ACC-1025,1,5,API integration tested,1,0,2026-10-03
+ACC-1025,2,6,Workspace configured,1,0,2026-10-11
+ACC-1025,2,7,Workflows mapped,1,0,2026-10-19
+ACC-1025,2,8,Roles and permissions set,1,0,2026-10-27
+ACC-1025,3,9,Admin training delivered,1,0,2026-11-03
+ACC-1025,3,10,End-user training delivered,1,0,2026-11-10
+ACC-1025,4,11,UAT scripts shared,1,0,2026-11-14
+ACC-1025,4,12,Defects resolved,1,0,2026-11-17
+ACC-1025,4,13,Customer sign-off received,0,0,2026-12-22
+ACC-1025,5,14,Cutover plan approved,0,0,2027-01-04
+ACC-1025,5,15,Production go-live,0,0,2027-01-04
+ACC-1026,0,0,Kickoff meeting held,1,0,2026-11-18
+ACC-1026,0,1,Success plan agreed,1,0,2026-11-20
+ACC-1026,0,2,Project team named,1,0,2026-11-21
+ACC-1026,1,3,Data extract received,1,0,2026-11-22
+ACC-1026,1,4,SSO configured,1,0,2026-11-24
+ACC-1026,1,5,API integration tested,0,0,2026-12-05
+ACC-1026,2,6,Workspace configured,0,0,2026-12-17
+ACC-1026,2,7,Workflows mapped,0,0,2026-12-17
+ACC-1026,2,8,Roles and permissions set,0,0,2026-12-17
+ACC-1026,3,9,Admin training delivered,0,0,2026-12-24
+ACC-1026,3,10,End-user training delivered,0,0,2026-12-24
+ACC-1026,4,11,UAT scripts shared,0,0,2027-01-04
+ACC-1026,4,12,Defects resolved,0,0,2027-01-04
+ACC-1026,4,13,Customer sign-off received,0,0,2027-01-04
+ACC-1026,5,14,Cutover plan approved,0,0,2027-01-09
+ACC-1026,5,15,Production go-live,0,0,2027-01-09
+ACC-1027,0,0,Kickoff meeting held,1,0,2026-08-26
+ACC-1027,0,1,Success plan agreed,1,0,2026-08-30
+ACC-1027,0,2,Project team named,1,0,2026-09-03
+ACC-1027,1,3,Data extract received,1,0,2026-09-17
+ACC-1027,1,4,SSO configured,1,0,2026-10-01
+ACC-1027,1,5,API integration tested,1,0,2026-10-15
+ACC-1027,2,6,Workspace configured,1,0,2026-10-26
+ACC-1027,2,7,Workflows mapped,1,0,2026-11-05
+ACC-1027,2,8,Roles and permissions set,1,0,2026-11-16
+ACC-1027,3,9,Admin training delivered,1,0,2026-11-20
+ACC-1027,3,10,End-user training delivered,0,0,2026-11-21
+ACC-1027,4,11,UAT scripts shared,0,0,2026-12-17
+ACC-1027,4,12,Defects resolved,0,0,2026-12-17
+ACC-1027,4,13,Customer sign-off received,0,0,2026-12-17
+ACC-1027,5,14,Cutover plan approved,0,0,2026-12-30
+ACC-1027,5,15,Production go-live,0,0,2026-12-30
+ACC-1028,0,0,Kickoff meeting held,1,0,2026-06-19
+ACC-1028,0,1,Success plan agreed,1,0,2026-06-21
+ACC-1028,0,2,Project team named,1,0,2026-06-22
+ACC-1028,1,3,Data extract received,1,0,2026-06-27
+ACC-1028,1,4,SSO configured,1,0,2026-07-01
+ACC-1028,1,5,API integration tested,1,0,2026-07-06
+ACC-1028,2,6,Workspace configured,1,0,2026-07-10
+ACC-1028,2,7,Workflows mapped,1,0,2026-07-13
+ACC-1028,2,8,Roles and permissions set,1,0,2026-07-17
+ACC-1028,3,9,Admin training delivered,1,0,2026-07-21
+ACC-1028,3,10,End-user training delivered,1,0,2026-07-24
+ACC-1028,4,11,UAT scripts shared,1,0,2026-07-28
+ACC-1028,4,12,Defects resolved,1,0,2026-08-01
+ACC-1028,4,13,Customer sign-off received,1,0,2026-08-05
+ACC-1028,5,14,Cutover plan approved,1,0,2026-08-08
+ACC-1028,5,15,Production go-live,1,0,2026-08-11
+ACC-1029,0,0,Kickoff meeting held,1,0,2026-11-23
+ACC-1029,0,1,Success plan agreed,1,0,2026-11-26
+ACC-1029,0,2,Project team named,1,0,2026-11-29
+ACC-1029,1,3,Data extract received,0,0,2026-12-24
+ACC-1029,1,4,SSO configured,0,0,2026-12-24
+ACC-1029,1,5,API integration tested,0,0,2026-12-24
+ACC-1029,2,6,Workspace configured,0,0,2027-01-14
+ACC-1029,2,7,Workflows mapped,0,0,2027-01-14
+ACC-1029,2,8,Roles and permissions set,0,0,2027-01-14
+ACC-1029,3,9,Admin training delivered,0,0,2027-01-26
+ACC-1029,3,10,End-user training delivered,0,0,2027-01-26
+ACC-1029,4,11,UAT scripts shared,0,0,2027-02-14
+ACC-1029,4,12,Defects resolved,0,0,2027-02-14
+ACC-1029,4,13,Customer sign-off received,0,0,2027-02-14
+ACC-1029,5,14,Cutover plan approved,0,0,2027-02-24
+ACC-1029,5,15,Production go-live,0,0,2027-02-24
+ACC-1030,0,0,Kickoff meeting held,1,0,2026-09-28
+ACC-1030,0,1,Success plan agreed,1,0,2026-09-30
+ACC-1030,0,2,Project team named,1,0,2026-10-03
+ACC-1030,1,3,Data extract received,0,1,2026-10-25
+ACC-1030,1,4,SSO configured,0,0,2026-10-25
+ACC-1030,1,5,API integration tested,0,0,2026-10-25
+ACC-1030,2,6,Workspace configured,0,0,2026-11-13
+ACC-1030,2,7,Workflows mapped,0,0,2026-11-13
+ACC-1030,2,8,Roles and permissions set,0,0,2026-11-13
+ACC-1030,3,9,Admin training delivered,0,0,2026-11-24
+ACC-1030,3,10,End-user training delivered,0,0,2026-11-24
+ACC-1030,4,11,UAT scripts shared,0,0,2026-12-11
+ACC-1030,4,12,Defects resolved,0,0,2026-12-11
+ACC-1030,4,13,Customer sign-off received,0,0,2026-12-11
+ACC-1030,5,14,Cutover plan approved,0,0,2026-12-20
+ACC-1030,5,15,Production go-live,0,0,2026-12-20
+ACC-1031,0,0,Kickoff meeting held,1,0,2026-02-09
+ACC-1031,0,1,Success plan agreed,1,0,2026-02-11
+ACC-1031,0,2,Project team named,1,0,2026-02-13
+ACC-1031,1,3,Data extract received,1,0,2026-02-20
+ACC-1031,1,4,SSO configured,1,0,2026-02-28
+ACC-1031,1,5,API integration tested,1,0,2026-03-07
+ACC-1031,2,6,Workspace configured,1,0,2026-03-13
+ACC-1031,2,7,Workflows mapped,1,0,2026-03-20
+ACC-1031,2,8,Roles and permissions set,1,0,2026-03-26
+ACC-1031,3,9,Admin training delivered,1,0,2026-03-31
+ACC-1031,3,10,End-user training delivered,1,0,2026-04-04
+ACC-1031,4,11,UAT scripts shared,1,0,2026-04-10
+ACC-1031,4,12,Defects resolved,1,0,2026-04-16
+ACC-1031,4,13,Customer sign-off received,1,0,2026-04-22
+ACC-1031,5,14,Cutover plan approved,1,0,2026-04-27
+ACC-1031,5,15,Production go-live,1,0,2026-05-01
+ACC-1032,0,0,Kickoff meeting held,1,0,2026-09-18
+ACC-1032,0,1,Success plan agreed,1,0,2026-09-20
+ACC-1032,0,2,Project team named,1,0,2026-09-22
+ACC-1032,1,3,Data extract received,1,0,2026-09-29
+ACC-1032,1,4,SSO configured,1,0,2026-10-06
+ACC-1032,1,5,API integration tested,1,0,2026-10-13
+ACC-1032,2,6,Workspace configured,1,0,2026-10-18
+ACC-1032,2,7,Workflows mapped,1,0,2026-10-24
+ACC-1032,2,8,Roles and permissions set,1,0,2026-10-29
+ACC-1032,3,9,Admin training delivered,1,0,2026-11-03
+ACC-1032,3,10,End-user training delivered,1,0,2026-11-08
+ACC-1032,4,11,UAT scripts shared,1,0,2026-11-12
+ACC-1032,4,12,Defects resolved,1,0,2026-11-17
+ACC-1032,4,13,Customer sign-off received,1,0,2026-11-21
+ACC-1032,5,14,Cutover plan approved,1,0,2026-11-25
+ACC-1032,5,15,Production go-live,1,0,2026-11-29
+ACC-1033,0,0,Kickoff meeting held,1,0,2026-09-08
+ACC-1033,0,1,Success plan agreed,1,0,2026-09-10
+ACC-1033,0,2,Project team named,1,0,2026-09-13
+ACC-1033,1,3,Data extract received,1,0,2026-09-21
+ACC-1033,1,4,SSO configured,1,0,2026-09-29
+ACC-1033,1,5,API integration tested,1,0,2026-10-07
+ACC-1033,2,6,Workspace configured,1,0,2026-10-13
+ACC-1033,2,7,Workflows mapped,1,0,2026-10-20
+ACC-1033,2,8,Roles and permissions set,1,0,2026-10-26
+ACC-1033,3,9,Admin training delivered,1,0,2026-11-01
+ACC-1033,3,10,End-user training delivered,1,0,2026-11-07
+ACC-1033,4,11,UAT scripts shared,1,0,2026-11-14
+ACC-1033,4,12,Defects resolved,1,0,2026-11-20
+ACC-1033,4,13,Customer sign-off received,1,0,2026-11-27
+ACC-1033,5,14,Cutover plan approved,0,0,2026-12-14
+ACC-1033,5,15,Production go-live,0,0,2026-12-14
+ACC-1034,0,0,Kickoff meeting held,1,0,2026-08-10
+ACC-1034,0,1,Success plan agreed,1,0,2026-08-13
+ACC-1034,0,2,Project team named,1,0,2026-08-15
+ACC-1034,1,3,Data extract received,1,0,2026-08-22
+ACC-1034,1,4,SSO configured,1,0,2026-08-29
+ACC-1034,1,5,API integration tested,1,0,2026-09-05
+ACC-1034,2,6,Workspace configured,1,0,2026-09-11
+ACC-1034,2,7,Workflows mapped,1,0,2026-09-16
+ACC-1034,2,8,Roles and permissions set,1,0,2026-09-22
+ACC-1034,3,9,Admin training delivered,1,0,2026-09-28
+ACC-1034,3,10,End-user training delivered,1,0,2026-10-03
+ACC-1034,4,11,UAT scripts shared,1,0,2026-10-08
+ACC-1034,4,12,Defects resolved,1,0,2026-10-12
+ACC-1034,4,13,Customer sign-off received,1,0,2026-10-17
+ACC-1034,5,14,Cutover plan approved,1,0,2026-10-21
+ACC-1034,5,15,Production go-live,1,0,2026-10-25
+ACC-1035,0,0,Kickoff meeting held,1,0,2026-09-15
+ACC-1035,0,1,Success plan agreed,1,0,2026-09-17
+ACC-1035,0,2,Project team named,1,0,2026-09-19
+ACC-1035,1,3,Data extract received,1,0,2026-09-27
+ACC-1035,1,4,SSO configured,1,0,2026-10-04
+ACC-1035,1,5,API integration tested,1,0,2026-10-12
+ACC-1035,2,6,Workspace configured,1,0,2026-10-18
+ACC-1035,2,7,Workflows mapped,1,0,2026-10-23
+ACC-1035,2,8,Roles and permissions set,1,0,2026-10-29
+ACC-1035,3,9,Admin training delivered,1,0,2026-11-03
+ACC-1035,3,10,End-user training delivered,1,0,2026-11-08
+ACC-1035,4,11,UAT scripts shared,1,0,2026-11-13
+ACC-1035,4,12,Defects resolved,1,0,2026-11-17
+ACC-1035,4,13,Customer sign-off received,1,0,2026-11-22
+ACC-1035,5,14,Cutover plan approved,1,0,2026-11-24
+ACC-1035,5,15,Production go-live,0,0,2026-12-18
+ACC-1036,0,0,Kickoff meeting held,1,0,2026-01-28
+ACC-1036,0,1,Success plan agreed,1,0,2026-01-30
+ACC-1036,0,2,Project team named,1,0,2026-01-31
+ACC-1036,1,3,Data extract received,1,0,2026-02-05
+ACC-1036,1,4,SSO configured,1,0,2026-02-09
+ACC-1036,1,5,API integration tested,1,0,2026-02-14
+ACC-1036,2,6,Workspace configured,1,0,2026-02-17
+ACC-1036,2,7,Workflows mapped,1,0,2026-02-21
+ACC-1036,2,8,Roles and permissions set,1,0,2026-02-24
+ACC-1036,3,9,Admin training delivered,1,0,2026-02-28
+ACC-1036,3,10,End-user training delivered,1,0,2026-03-03
+ACC-1036,4,11,UAT scripts shared,1,0,2026-03-06
+ACC-1036,4,12,Defects resolved,1,0,2026-03-09
+ACC-1036,4,13,Customer sign-off received,1,0,2026-03-12
+ACC-1036,5,14,Cutover plan approved,1,0,2026-04-06
+ACC-1036,5,15,Production go-live,1,0,2026-04-30
+ACC-1037,0,0,Kickoff meeting held,1,0,2026-11-12
+ACC-1037,0,1,Success plan agreed,1,0,2026-11-14
+ACC-1037,0,2,Project team named,1,0,2026-11-15
+ACC-1037,1,3,Data extract received,1,0,2026-11-19
+ACC-1037,1,4,SSO configured,1,0,2026-11-24
+ACC-1037,1,5,API integration tested,1,0,2026-11-28
+ACC-1037,2,6,Workspace configured,0,0,2026-12-17
+ACC-1037,2,7,Workflows mapped,0,0,2026-12-17
+ACC-1037,2,8,Roles and permissions set,0,0,2026-12-17
+ACC-1037,3,9,Admin training delivered,0,0,2026-12-25
+ACC-1037,3,10,End-user training delivered,0,0,2026-12-25
+ACC-1037,4,11,UAT scripts shared,0,0,2027-01-06
+ACC-1037,4,12,Defects resolved,0,0,2027-01-06
+ACC-1037,4,13,Customer sign-off received,0,0,2027-01-06
+ACC-1037,5,14,Cutover plan approved,0,0,2027-01-12
+ACC-1037,5,15,Production go-live,0,0,2027-01-12
+ACC-1038,0,0,Kickoff meeting held,1,0,2026-05-07
+ACC-1038,0,1,Success plan agreed,1,0,2026-05-11
+ACC-1038,0,2,Project team named,1,0,2026-05-14
+ACC-1038,1,3,Data extract received,1,0,2026-05-24
+ACC-1038,1,4,SSO configured,1,0,2026-06-02
+ACC-1038,1,5,API integration tested,1,0,2026-06-12
+ACC-1038,2,6,Workspace configured,1,0,2026-06-20
+ACC-1038,2,7,Workflows mapped,1,0,2026-06-27
+ACC-1038,2,8,Roles and permissions set,1,0,2026-07-05
+ACC-1038,3,9,Admin training delivered,1,0,2026-07-14
+ACC-1038,3,10,End-user training delivered,1,0,2026-07-22
+ACC-1038,4,11,UAT scripts shared,1,0,2026-07-31
+ACC-1038,4,12,Defects resolved,1,0,2026-08-08
+ACC-1038,4,13,Customer sign-off received,1,0,2026-08-17
+ACC-1038,5,14,Cutover plan approved,1,0,2026-08-23
+ACC-1038,5,15,Production go-live,1,0,2026-08-28
+ACC-1039,0,0,Kickoff meeting held,1,0,2026-11-12
+ACC-1039,0,1,Success plan agreed,1,0,2026-11-15
+ACC-1039,0,2,Project team named,1,0,2026-11-18
+ACC-1039,1,3,Data extract received,1,0,2026-11-20
+ACC-1039,1,4,SSO configured,0,0,2027-01-01
+ACC-1039,1,5,API integration tested,0,0,2027-01-01
+ACC-1039,2,6,Workspace configured,0,0,2027-02-03
+ACC-1039,2,7,Workflows mapped,0,0,2027-02-03
+ACC-1039,2,8,Roles and permissions set,0,0,2027-02-03
+ACC-1039,3,9,Admin training delivered,0,0,2027-02-23
+ACC-1039,3,10,End-user training delivered,0,0,2027-02-23
+ACC-1039,4,11,UAT scripts shared,0,0,2027-03-25
+ACC-1039,4,12,Defects resolved,0,0,2027-03-25
+ACC-1039,4,13,Customer sign-off received,0,0,2027-03-25
+ACC-1039,5,14,Cutover plan approved,0,0,2027-04-09
+ACC-1039,5,15,Production go-live,0,0,2027-04-09
+ACC-1040,0,0,Kickoff meeting held,1,0,2026-03-18
+ACC-1040,0,1,Success plan agreed,1,0,2026-03-20
+ACC-1040,0,2,Project team named,1,0,2026-03-21
+ACC-1040,1,3,Data extract received,1,0,2026-03-25
+ACC-1040,1,4,SSO configured,1,0,2026-03-29
+ACC-1040,1,5,API integration tested,1,0,2026-04-02
+ACC-1040,2,6,Workspace configured,1,0,2026-04-06
+ACC-1040,2,7,Workflows mapped,1,0,2026-04-10
+ACC-1040,2,8,Roles and permissions set,1,0,2026-04-14
+ACC-1040,3,9,Admin training delivered,1,0,2026-04-18
+ACC-1040,3,10,End-user training delivered,1,0,2026-04-21
+ACC-1040,4,11,UAT scripts shared,1,0,2026-04-25
+ACC-1040,4,12,Defects resolved,1,0,2026-04-28
+ACC-1040,4,13,Customer sign-off received,1,0,2026-05-02
+ACC-1040,5,14,Cutover plan approved,1,0,2026-05-05
+ACC-1040,5,15,Production go-live,1,0,2026-05-07
+ACC-1041,0,0,Kickoff meeting held,1,0,2026-05-30
+ACC-1041,0,1,Success plan agreed,1,0,2026-06-03
+ACC-1041,0,2,Project team named,1,0,2026-06-06
+ACC-1041,1,3,Data extract received,1,0,2026-06-18
+ACC-1041,1,4,SSO configured,1,0,2026-06-29
+ACC-1041,1,5,API integration tested,1,0,2026-07-11
+ACC-1041,2,6,Workspace configured,1,0,2026-07-20
+ACC-1041,2,7,Workflows mapped,1,0,2026-07-29
+ACC-1041,2,8,Roles and permissions set,1,0,2026-08-07
+ACC-1041,3,9,Admin training delivered,1,0,2026-09-11
+ACC-1041,3,10,End-user training delivered,1,0,2026-10-15
+ACC-1041,4,11,UAT scripts shared,1,0,2026-10-24
+ACC-1041,4,12,Defects resolved,1,0,2026-11-02
+ACC-1041,4,13,Customer sign-off received,1,0,2026-11-11
+ACC-1041,5,14,Cutover plan approved,1,0,2026-11-18
+ACC-1041,5,15,Production go-live,1,0,2026-11-24
+ACC-1042,0,0,Kickoff meeting held,1,0,2026-04-24
+ACC-1042,0,1,Success plan agreed,1,0,2026-04-28
+ACC-1042,0,2,Project team named,1,0,2026-05-01
+ACC-1042,1,3,Data extract received,1,0,2026-05-11
+ACC-1042,1,4,SSO configured,1,0,2026-05-21
+ACC-1042,1,5,API integration tested,1,0,2026-05-31
+ACC-1042,2,6,Workspace configured,1,0,2026-06-08
+ACC-1042,2,7,Workflows mapped,1,0,2026-06-17
+ACC-1042,2,8,Roles and permissions set,1,0,2026-06-25
+ACC-1042,3,9,Admin training delivered,1,0,2026-07-04
+ACC-1042,3,10,End-user training delivered,1,0,2026-07-12
+ACC-1042,4,11,UAT scripts shared,1,0,2026-07-21
+ACC-1042,4,12,Defects resolved,1,0,2026-07-29
+ACC-1042,4,13,Customer sign-off received,1,0,2026-08-07
+ACC-1042,5,14,Cutover plan approved,1,0,2026-08-13
+ACC-1042,5,15,Production go-live,1,0,2026-08-19
+ACC-1043,0,0,Kickoff meeting held,1,0,2026-04-23
+ACC-1043,0,1,Success plan agreed,1,0,2026-04-25
+ACC-1043,0,2,Project team named,1,0,2026-04-28
+ACC-1043,1,3,Data extract received,1,0,2026-05-07
+ACC-1043,1,4,SSO configured,1,0,2026-05-15
+ACC-1043,1,5,API integration tested,1,0,2026-05-24
+ACC-1043,2,6,Workspace configured,1,0,2026-05-31
+ACC-1043,2,7,Workflows mapped,1,0,2026-06-08
+ACC-1043,2,8,Roles and permissions set,1,0,2026-06-15
+ACC-1043,3,9,Admin training delivered,1,0,2026-06-21
+ACC-1043,3,10,End-user training delivered,1,0,2026-06-27
+ACC-1043,4,11,UAT scripts shared,1,0,2026-07-04
+ACC-1043,4,12,Defects resolved,1,0,2026-07-12
+ACC-1043,4,13,Customer sign-off received,1,0,2026-07-19
+ACC-1043,5,14,Cutover plan approved,1,0,2026-07-24
+ACC-1043,5,15,Production go-live,1,0,2026-07-29
+ACC-1044,0,0,Kickoff meeting held,1,0,2026-06-12
+ACC-1044,0,1,Success plan agreed,1,0,2026-06-17
+ACC-1044,0,2,Project team named,1,0,2026-06-21
+ACC-1044,1,3,Data extract received,1,0,2026-07-06
+ACC-1044,1,4,SSO configured,1,0,2026-07-22
+ACC-1044,1,5,API integration tested,1,0,2026-08-06
+ACC-1044,2,6,Workspace configured,1,0,2026-08-17
+ACC-1044,2,7,Workflows mapped,1,0,2026-08-28
+ACC-1044,2,8,Roles and permissions set,1,0,2026-09-08
+ACC-1044,3,9,Admin training delivered,1,0,2026-09-19
+ACC-1044,3,10,End-user training delivered,1,0,2026-09-30
+ACC-1044,4,11,UAT scripts shared,1,0,2026-10-10
+ACC-1044,4,12,Defects resolved,1,0,2026-10-19
+ACC-1044,4,13,Customer sign-off received,1,0,2026-10-29
+ACC-1044,5,14,Cutover plan approved,1,0,2026-11-05
+ACC-1044,5,15,Production go-live,1,0,2026-11-12
+ACC-1045,0,0,Kickoff meeting held,1,0,2026-09-13
+ACC-1045,0,1,Success plan agreed,1,0,2026-09-16
+ACC-1045,0,2,Project team named,1,0,2026-09-18
+ACC-1045,1,3,Data extract received,1,0,2026-09-26
+ACC-1045,1,4,SSO configured,1,0,2026-10-05
+ACC-1045,1,5,API integration tested,1,0,2026-10-13
+ACC-1045,2,6,Workspace configured,1,0,2026-10-20
+ACC-1045,2,7,Workflows mapped,1,0,2026-10-27
+ACC-1045,2,8,Roles and permissions set,1,0,2026-11-03
+ACC-1045,3,9,Admin training delivered,1,0,2026-11-10
+ACC-1045,3,10,End-user training delivered,1,0,2026-11-16
+ACC-1045,4,11,UAT scripts shared,0,0,2026-12-01
+ACC-1045,4,12,Defects resolved,0,0,2026-12-01
+ACC-1045,4,13,Customer sign-off received,0,1,2026-12-01
+ACC-1045,5,14,Cutover plan approved,0,0,2026-12-10
+ACC-1045,5,15,Production go-live,0,0,2026-12-10
+ACC-1046,0,0,Kickoff meeting held,1,0,2026-08-02
+ACC-1046,0,1,Success plan agreed,1,0,2026-08-03
+ACC-1046,0,2,Project team named,1,0,2026-08-04
+ACC-1046,1,3,Data extract received,1,0,2026-08-08
+ACC-1046,1,4,SSO configured,1,0,2026-08-11
+ACC-1046,1,5,API integration tested,1,0,2026-08-15
+ACC-1046,2,6,Workspace configured,1,0,2026-08-18
+ACC-1046,2,7,Workflows mapped,1,0,2026-08-20
+ACC-1046,2,8,Roles and permissions set,1,0,2026-08-23
+ACC-1046,3,9,Admin training delivered,1,0,2026-08-26
+ACC-1046,3,10,End-user training delivered,1,0,2026-08-28
+ACC-1046,4,11,UAT scripts shared,1,0,2026-08-30
+ACC-1046,4,12,Defects resolved,1,0,2026-09-02
+ACC-1046,4,13,Customer sign-off received,1,0,2026-09-04
+ACC-1046,5,14,Cutover plan approved,1,0,2026-09-07
+ACC-1046,5,15,Production go-live,1,0,2026-09-09
+ACC-1047,0,0,Kickoff meeting held,1,0,2026-08-23
+ACC-1047,0,1,Success plan agreed,1,0,2026-08-25
+ACC-1047,0,2,Project team named,1,0,2026-08-27
+ACC-1047,1,3,Data extract received,1,0,2026-09-02
+ACC-1047,1,4,SSO configured,1,0,2026-09-07
+ACC-1047,1,5,API integration tested,1,0,2026-09-13
+ACC-1047,2,6,Workspace configured,1,0,2026-09-18
+ACC-1047,2,7,Workflows mapped,1,0,2026-09-23
+ACC-1047,2,8,Roles and permissions set,1,0,2026-09-28
+ACC-1047,3,9,Admin training delivered,1,0,2026-10-02
+ACC-1047,3,10,End-user training delivered,1,0,2026-10-06
+ACC-1047,4,11,UAT scripts shared,1,0,2026-10-11
+ACC-1047,4,12,Defects resolved,1,0,2026-10-15
+ACC-1047,4,13,Customer sign-off received,1,0,2026-10-20
+ACC-1047,5,14,Cutover plan approved,1,0,2026-10-24
+ACC-1047,5,15,Production go-live,1,0,2026-10-27
+ACC-1048,0,0,Kickoff meeting held,1,0,2026-04-06
+ACC-1048,0,1,Success plan agreed,1,0,2026-04-08
+ACC-1048,0,2,Project team named,1,0,2026-04-10
+ACC-1048,1,3,Data extract received,1,0,2026-04-16
+ACC-1048,1,4,SSO configured,1,0,2026-04-23
+ACC-1048,1,5,API integration tested,1,0,2026-04-29
+ACC-1048,2,6,Workspace configured,1,0,2026-05-04
+ACC-1048,2,7,Workflows mapped,1,0,2026-05-08
+ACC-1048,2,8,Roles and permissions set,1,0,2026-05-13
+ACC-1048,3,9,Admin training delivered,1,0,2026-05-17
+ACC-1048,3,10,End-user training delivered,1,0,2026-05-21
+ACC-1048,4,11,UAT scripts shared,1,0,2026-05-25
+ACC-1048,4,12,Defects resolved,1,0,2026-05-30
+ACC-1048,4,13,Customer sign-off received,1,0,2026-06-03
+ACC-1048,5,14,Cutover plan approved,1,0,2026-06-07
+ACC-1048,5,15,Production go-live,1,0,2026-06-10
+ACC-1049,0,0,Kickoff meeting held,1,0,2026-05-09
+ACC-1049,0,1,Success plan agreed,1,0,2026-05-10
+ACC-1049,0,2,Project team named,1,0,2026-05-12
+ACC-1049,1,3,Data extract received,1,0,2026-07-06
+ACC-1049,1,4,SSO configured,1,0,2026-08-29
+ACC-1049,1,5,API integration tested,1,0,2026-10-23
+ACC-1049,2,6,Workspace configured,1,0,2026-10-27
+ACC-1049,2,7,Workflows mapped,1,0,2026-11-01
+ACC-1049,2,8,Roles and permissions set,1,0,2026-11-05
+ACC-1049,3,9,Admin training delivered,1,0,2026-11-09
+ACC-1049,3,10,End-user training delivered,1,0,2026-11-13
+ACC-1049,4,11,UAT scripts shared,1,0,2026-11-17
+ACC-1049,4,12,Defects resolved,1,0,2026-11-21
+ACC-1049,4,13,Customer sign-off received,1,0,2026-11-25
+ACC-1049,5,14,Cutover plan approved,1,0,2026-11-24
+ACC-1049,5,15,Production go-live,0,0,2026-07-01
+ACC-1050,0,0,Kickoff meeting held,1,0,2026-06-28
+ACC-1050,0,1,Success plan agreed,1,0,2026-06-29
+ACC-1050,0,2,Project team named,1,0,2026-07-01
+ACC-1050,1,3,Data extract received,1,0,2026-07-07
+ACC-1050,1,4,SSO configured,1,0,2026-07-12
+ACC-1050,1,5,API integration tested,1,0,2026-07-18
+ACC-1050,2,6,Workspace configured,1,0,2026-07-23
+ACC-1050,2,7,Workflows mapped,1,0,2026-07-27
+ACC-1050,2,8,Roles and permissions set,1,0,2026-08-01
+ACC-1050,3,9,Admin training delivered,1,0,2026-08-05
+ACC-1050,3,10,End-user training delivered,1,0,2026-08-08
+ACC-1050,4,11,UAT scripts shared,1,0,2026-08-12
+ACC-1050,4,12,Defects resolved,1,0,2026-08-17
+ACC-1050,4,13,Customer sign-off received,1,0,2026-08-21
+ACC-1050,5,14,Cutover plan approved,1,0,2026-08-24
+ACC-1050,5,15,Production go-live,1,0,2026-08-27
+ACC-1051,0,0,Kickoff meeting held,1,0,2026-06-15
+ACC-1051,0,1,Success plan agreed,1,0,2026-06-16
+ACC-1051,0,2,Project team named,1,0,2026-06-18
+ACC-1051,1,3,Data extract received,1,0,2026-06-25
+ACC-1051,1,4,SSO configured,1,0,2026-07-01
+ACC-1051,1,5,API integration tested,1,0,2026-07-08
+ACC-1051,2,6,Workspace configured,1,0,2026-07-13
+ACC-1051,2,7,Workflows mapped,1,0,2026-07-17
+ACC-1051,2,8,Roles and permissions set,1,0,2026-07-22
+ACC-1051,3,9,Admin training delivered,1,0,2026-07-26
+ACC-1051,3,10,End-user training delivered,1,0,2026-07-30
+ACC-1051,4,11,UAT scripts shared,1,0,2026-08-03
+ACC-1051,4,12,Defects resolved,1,0,2026-08-08
+ACC-1051,4,13,Customer sign-off received,1,0,2026-08-12
+ACC-1051,5,14,Cutover plan approved,1,0,2026-08-16
+ACC-1051,5,15,Production go-live,1,0,2026-08-20
+ACC-1052,0,0,Kickoff meeting held,1,0,2026-09-23
+ACC-1052,0,1,Success plan agreed,1,0,2026-09-27
+ACC-1052,0,2,Project team named,1,0,2026-10-01
+ACC-1052,1,3,Data extract received,1,0,2026-10-13
+ACC-1052,1,4,SSO configured,1,0,2026-10-26
+ACC-1052,1,5,API integration tested,1,0,2026-11-07
+ACC-1052,2,6,Workspace configured,1,0,2026-11-12
+ACC-1052,2,7,Workflows mapped,1,0,2026-11-17
+ACC-1052,2,8,Roles and permissions set,0,0,2026-12-01
+ACC-1052,3,9,Admin training delivered,0,0,2026-12-18
+ACC-1052,3,10,End-user training delivered,0,0,2026-12-18
+ACC-1052,4,11,UAT scripts shared,0,0,2027-01-13
+ACC-1052,4,12,Defects resolved,0,0,2027-01-13
+ACC-1052,4,13,Customer sign-off received,0,0,2027-01-13
+ACC-1052,5,14,Cutover plan approved,0,0,2027-01-26
+ACC-1052,5,15,Production go-live,0,0,2027-01-26
+ACC-1053,0,0,Kickoff meeting held,1,0,2026-01-18
+ACC-1053,0,1,Success plan agreed,1,0,2026-01-20
+ACC-1053,0,2,Project team named,1,0,2026-01-21
+ACC-1053,1,3,Data extract received,1,0,2026-01-25
+ACC-1053,1,4,SSO configured,1,0,2026-01-28
+ACC-1053,1,5,API integration tested,1,0,2026-02-01
+ACC-1053,2,6,Workspace configured,1,0,2026-02-04
+ACC-1053,2,7,Workflows mapped,1,0,2026-02-08
+ACC-1053,2,8,Roles and permissions set,1,0,2026-02-11
+ACC-1053,3,9,Admin training delivered,1,0,2026-02-14
+ACC-1053,3,10,End-user training delivered,1,0,2026-02-17
+ACC-1053,4,11,UAT scripts shared,1,0,2026-02-20
+ACC-1053,4,12,Defects resolved,1,0,2026-02-23
+ACC-1053,4,13,Customer sign-off received,1,0,2026-02-26
+ACC-1053,5,14,Cutover plan approved,1,0,2026-03-01
+ACC-1053,5,15,Production go-live,1,0,2026-03-03
+ACC-1054,0,0,Kickoff meeting held,1,0,2026-08-01
+ACC-1054,0,1,Success plan agreed,1,0,2026-08-02
+ACC-1054,0,2,Project team named,1,0,2026-08-03
+ACC-1054,1,3,Data extract received,1,0,2026-08-07
+ACC-1054,1,4,SSO configured,1,0,2026-08-10
+ACC-1054,1,5,API integration tested,1,0,2026-08-14
+ACC-1054,2,6,Workspace configured,1,0,2026-08-17
+ACC-1054,2,7,Workflows mapped,1,0,2026-08-20
+ACC-1054,2,8,Roles and permissions set,1,0,2026-08-23
+ACC-1054,3,9,Admin training delivered,1,0,2026-08-26
+ACC-1054,3,10,End-user training delivered,1,0,2026-08-28
+ACC-1054,4,11,UAT scripts shared,1,0,2026-08-31
+ACC-1054,4,12,Defects resolved,1,0,2026-09-02
+ACC-1054,4,13,Customer sign-off received,1,0,2026-09-05
+ACC-1054,5,14,Cutover plan approved,1,0,2026-09-07
+ACC-1054,5,15,Production go-live,1,0,2026-09-09
+ACC-1055,0,0,Kickoff meeting held,1,0,2026-06-09
+ACC-1055,0,1,Success plan agreed,1,0,2026-06-10
+ACC-1055,0,2,Project team named,1,0,2026-06-12
+ACC-1055,1,3,Data extract received,1,0,2026-06-18
+ACC-1055,1,4,SSO configured,1,0,2026-06-25
+ACC-1055,1,5,API integration tested,1,0,2026-07-01
+ACC-1055,2,6,Workspace configured,1,0,2026-07-06
+ACC-1055,2,7,Workflows mapped,1,0,2026-07-11
+ACC-1055,2,8,Roles and permissions set,1,0,2026-07-16
+ACC-1055,3,9,Admin training delivered,1,0,2026-07-21
+ACC-1055,3,10,End-user training delivered,1,0,2026-07-25
+ACC-1055,4,11,UAT scripts shared,1,0,2026-07-30
+ACC-1055,4,12,Defects resolved,1,0,2026-08-04
+ACC-1055,4,13,Customer sign-off received,1,0,2026-08-09
+ACC-1055,5,14,Cutover plan approved,1,0,2026-08-13
+ACC-1055,5,15,Production go-live,1,0,2026-08-16
+ACC-1056,0,0,Kickoff meeting held,1,0,2026-08-01
+ACC-1056,0,1,Success plan agreed,1,0,2026-08-02
+ACC-1056,0,2,Project team named,1,0,2026-08-03
+ACC-1056,1,3,Data extract received,1,0,2026-08-26
+ACC-1056,1,4,SSO configured,0,1,2026-08-19
+ACC-1056,1,5,API integration tested,0,0,2026-08-19
+ACC-1056,2,6,Workspace configured,0,0,2026-08-31
+ACC-1056,2,7,Workflows mapped,0,0,2026-08-31
+ACC-1056,2,8,Roles and permissions set,0,0,2026-08-31
+ACC-1056,3,9,Admin training delivered,0,0,2026-09-07
+ACC-1056,3,10,End-user training delivered,0,0,2026-09-07
+ACC-1056,4,11,UAT scripts shared,0,0,2026-09-18
+ACC-1056,4,12,Defects resolved,0,0,2026-09-18
+ACC-1056,4,13,Customer sign-off received,0,0,2026-09-18
+ACC-1056,5,14,Cutover plan approved,0,0,2026-09-23
+ACC-1056,5,15,Production go-live,0,0,2026-09-23
+ACC-1057,0,0,Kickoff meeting held,1,0,2026-07-24
+ACC-1057,0,1,Success plan agreed,1,0,2026-07-29
+ACC-1057,0,2,Project team named,1,0,2026-08-02
+ACC-1057,1,3,Data extract received,1,0,2026-08-16
+ACC-1057,1,4,SSO configured,1,0,2026-08-30
+ACC-1057,1,5,API integration tested,1,0,2026-09-13
+ACC-1057,2,6,Workspace configured,1,0,2026-09-25
+ACC-1057,2,7,Workflows mapped,1,0,2026-10-07
+ACC-1057,2,8,Roles and permissions set,1,0,2026-10-19
+ACC-1057,3,9,Admin training delivered,0,0,2026-10-24
+ACC-1057,3,10,End-user training delivered,0,1,2026-10-24
+ACC-1057,4,11,UAT scripts shared,0,0,2026-11-20
+ACC-1057,4,12,Defects resolved,0,0,2026-11-20
+ACC-1057,4,13,Customer sign-off received,0,0,2026-11-20
+ACC-1057,5,14,Cutover plan approved,0,0,2026-12-04
+ACC-1057,5,15,Production go-live,0,0,2026-12-04
+ACC-1058,0,0,Kickoff meeting held,1,0,2026-06-28
+ACC-1058,0,1,Success plan agreed,1,0,2026-07-02
+ACC-1058,0,2,Project team named,1,0,2026-07-05
+ACC-1058,1,3,Data extract received,1,0,2026-07-14
+ACC-1058,1,4,SSO configured,1,0,2026-07-23
+ACC-1058,1,5,API integration tested,1,0,2026-08-01
+ACC-1058,2,6,Workspace configured,1,0,2026-08-08
+ACC-1058,2,7,Workflows mapped,1,0,2026-08-15
+ACC-1058,2,8,Roles and permissions set,1,0,2026-08-22
+ACC-1058,3,9,Admin training delivered,1,0,2026-08-29
+ACC-1058,3,10,End-user training delivered,1,0,2026-09-04
+ACC-1058,4,11,UAT scripts shared,1,0,2026-09-11
+ACC-1058,4,12,Defects resolved,1,0,2026-09-19
+ACC-1058,4,13,Customer sign-off received,1,0,2026-09-26
+ACC-1058,5,14,Cutover plan approved,1,0,2026-10-02
+ACC-1058,5,15,Production go-live,1,0,2026-10-07
+ACC-1059,0,0,Kickoff meeting held,1,0,2026-09-27
+ACC-1059,0,1,Success plan agreed,1,0,2026-09-28
+ACC-1059,0,2,Project team named,1,0,2026-09-30
+ACC-1059,1,3,Data extract received,1,0,2026-10-06
+ACC-1059,1,4,SSO configured,1,0,2026-10-13
+ACC-1059,1,5,API integration tested,1,0,2026-10-19
+ACC-1059,2,6,Workspace configured,1,0,2026-10-24
+ACC-1059,2,7,Workflows mapped,1,0,2026-10-29
+ACC-1059,2,8,Roles and permissions set,1,0,2026-11-03
+ACC-1059,3,9,Admin training delivered,1,0,2026-11-07
+ACC-1059,3,10,End-user training delivered,1,0,2026-11-11
+ACC-1059,4,11,UAT scripts shared,1,0,2026-11-16
+ACC-1059,4,12,Defects resolved,1,0,2026-11-20
+ACC-1059,4,13,Customer sign-off received,1,0,2026-11-25
+ACC-1059,5,14,Cutover plan approved,1,0,2026-11-25
+ACC-1059,5,15,Production go-live,0,0,2026-12-20
+ACC-1060,0,0,Kickoff meeting held,1,0,2026-04-06
+ACC-1060,0,1,Success plan agreed,1,0,2026-04-10
+ACC-1060,0,2,Project team named,1,0,2026-04-13
+ACC-1060,1,3,Data extract received,1,0,2026-04-25
+ACC-1060,1,4,SSO configured,1,0,2026-05-06
+ACC-1060,1,5,API integration tested,1,0,2026-05-18
+ACC-1060,2,6,Workspace configured,1,0,2026-05-27
+ACC-1060,2,7,Workflows mapped,1,0,2026-06-06
+ACC-1060,2,8,Roles and permissions set,1,0,2026-06-15
+ACC-1060,3,9,Admin training delivered,1,0,2026-06-23
+ACC-1060,3,10,End-user training delivered,1,0,2026-07-01
+ACC-1060,4,11,UAT scripts shared,1,0,2026-07-09
+ACC-1060,4,12,Defects resolved,1,0,2026-07-18
+ACC-1060,4,13,Customer sign-off received,1,0,2026-07-26
+ACC-1060,5,14,Cutover plan approved,1,0,2026-08-01
+ACC-1060,5,15,Production go-live,1,0,2026-08-07
+ACC-1061,0,0,Kickoff meeting held,1,0,2026-11-17
+ACC-1061,0,1,Success plan agreed,1,0,2026-11-19
+ACC-1061,0,2,Project team named,1,0,2026-11-20
+ACC-1061,1,3,Data extract received,1,0,2026-11-22
+ACC-1061,1,4,SSO configured,1,0,2026-11-25
+ACC-1061,1,5,API integration tested,0,0,2026-12-04
+ACC-1061,2,6,Workspace configured,0,0,2026-12-16
+ACC-1061,2,7,Workflows mapped,0,0,2026-12-16
+ACC-1061,2,8,Roles and permissions set,0,0,2026-12-16
+ACC-1061,3,9,Admin training delivered,0,0,2026-12-23
+ACC-1061,3,10,End-user training delivered,0,0,2026-12-23
+ACC-1061,4,11,UAT scripts shared,0,0,2027-01-03
+ACC-1061,4,12,Defects resolved,0,0,2027-01-03
+ACC-1061,4,13,Customer sign-off received,0,0,2027-01-03
+ACC-1061,5,14,Cutover plan approved,0,0,2027-01-08
+ACC-1061,5,15,Production go-live,0,0,2027-01-08
+ACC-1062,0,0,Kickoff meeting held,1,0,2026-03-19
+ACC-1062,0,1,Success plan agreed,1,0,2026-03-21
+ACC-1062,0,2,Project team named,1,0,2026-03-23
+ACC-1062,1,3,Data extract received,1,0,2026-03-29
+ACC-1062,1,4,SSO configured,1,0,2026-04-05
+ACC-1062,1,5,API integration tested,1,0,2026-04-11
+ACC-1062,2,6,Workspace configured,1,0,2026-04-17
+ACC-1062,2,7,Workflows mapped,1,0,2026-04-22
+ACC-1062,2,8,Roles and permissions set,1,0,2026-04-28
+ACC-1062,3,9,Admin training delivered,1,0,2026-05-03
+ACC-1062,3,10,End-user training delivered,1,0,2026-05-07
+ACC-1062,4,11,UAT scripts shared,1,0,2026-05-12
+ACC-1062,4,12,Defects resolved,1,0,2026-05-16
+ACC-1062,4,13,Customer sign-off received,1,0,2026-05-21
+ACC-1062,5,14,Cutover plan approved,1,0,2026-05-25
+ACC-1062,5,15,Production go-live,1,0,2026-05-29
+ACC-1063,0,0,Kickoff meeting held,1,0,2026-06-21
+ACC-1063,0,1,Success plan agreed,1,0,2026-06-23
+ACC-1063,0,2,Project team named,1,0,2026-06-25
+ACC-1063,1,3,Data extract received,1,0,2026-06-30
+ACC-1063,1,4,SSO configured,1,0,2026-07-05
+ACC-1063,1,5,API integration tested,1,0,2026-07-10
+ACC-1063,2,6,Workspace configured,1,0,2026-07-15
+ACC-1063,2,7,Workflows mapped,1,0,2026-07-19
+ACC-1063,2,8,Roles and permissions set,1,0,2026-07-24
+ACC-1063,3,9,Admin training delivered,1,0,2026-07-28
+ACC-1063,3,10,End-user training delivered,1,0,2026-08-01
+ACC-1063,4,11,UAT scripts shared,1,0,2026-09-03
+ACC-1063,4,12,Defects resolved,1,0,2026-10-07
+ACC-1063,4,13,Customer sign-off received,1,0,2026-11-09
+ACC-1063,5,14,Cutover plan approved,1,0,2026-11-12
+ACC-1063,5,15,Production go-live,1,0,2026-11-15
+ACC-1064,0,0,Kickoff meeting held,1,0,2026-06-15
+ACC-1064,0,1,Success plan agreed,1,0,2026-06-16
+ACC-1064,0,2,Project team named,1,0,2026-06-17
+ACC-1064,1,3,Data extract received,1,0,2026-06-21
+ACC-1064,1,4,SSO configured,1,0,2026-06-25
+ACC-1064,1,5,API integration tested,1,0,2026-06-29
+ACC-1064,2,6,Workspace configured,1,0,2026-07-02
+ACC-1064,2,7,Workflows mapped,1,0,2026-07-06
+ACC-1064,2,8,Roles and permissions set,1,0,2026-07-09
+ACC-1064,3,9,Admin training delivered,1,0,2026-08-02
+ACC-1064,3,10,End-user training delivered,1,0,2026-08-25
+ACC-1064,4,11,UAT scripts shared,1,0,2026-08-28
+ACC-1064,4,12,Defects resolved,1,0,2026-08-31
+ACC-1064,4,13,Customer sign-off received,1,0,2026-09-03
+ACC-1064,5,14,Cutover plan approved,1,0,2026-09-06
+ACC-1064,5,15,Production go-live,1,0,2026-09-08
+ACC-1065,0,0,Kickoff meeting held,1,0,2026-05-05
+ACC-1065,0,1,Success plan agreed,1,0,2026-05-07
+ACC-1065,0,2,Project team named,1,0,2026-05-08
+ACC-1065,1,3,Data extract received,1,0,2026-05-12
+ACC-1065,1,4,SSO configured,1,0,2026-05-17
+ACC-1065,1,5,API integration tested,1,0,2026-05-21
+ACC-1065,2,6,Workspace configured,1,0,2026-06-20
+ACC-1065,2,7,Workflows mapped,1,0,2026-07-21
+ACC-1065,2,8,Roles and permissions set,1,0,2026-08-20
+ACC-1065,3,9,Admin training delivered,1,0,2026-08-23
+ACC-1065,3,10,End-user training delivered,1,0,2026-08-26
+ACC-1065,4,11,UAT scripts shared,1,0,2026-08-29
+ACC-1065,4,12,Defects resolved,1,0,2026-09-02
+ACC-1065,4,13,Customer sign-off received,1,0,2026-09-05
+ACC-1065,5,14,Cutover plan approved,1,0,2026-09-08
+ACC-1065,5,15,Production go-live,1,0,2026-09-10
+ACC-1066,0,0,Kickoff meeting held,1,0,2026-07-01
+ACC-1066,0,1,Success plan agreed,1,0,2026-07-02
+ACC-1066,0,2,Project team named,1,0,2026-07-03
+ACC-1066,1,3,Data extract received,1,0,2026-07-07
+ACC-1066,1,4,SSO configured,1,0,2026-07-12
+ACC-1066,1,5,API integration tested,1,0,2026-07-16
+ACC-1066,2,6,Workspace configured,1,0,2026-08-23
+ACC-1066,2,7,Workflows mapped,1,0,2026-09-30
+ACC-1066,2,8,Roles and permissions set,1,0,2026-11-07
+ACC-1066,3,9,Admin training delivered,1,0,2026-11-10
+ACC-1066,3,10,End-user training delivered,1,0,2026-11-12
+ACC-1066,4,11,UAT scripts shared,1,0,2026-11-15
+ACC-1066,4,12,Defects resolved,1,0,2026-11-18
+ACC-1066,4,13,Customer sign-off received,1,0,2026-11-21
+ACC-1066,5,14,Cutover plan approved,1,0,2026-11-23
+ACC-1066,5,15,Production go-live,1,0,2026-11-25
+ACC-1067,0,0,Kickoff meeting held,1,0,2026-03-02
+ACC-1067,0,1,Success plan agreed,1,0,2026-03-04
+ACC-1067,0,2,Project team named,1,0,2026-03-06
+ACC-1067,1,3,Data extract received,1,0,2026-04-11
+ACC-1067,1,4,SSO configured,1,0,2026-05-16
+ACC-1067,1,5,API integration tested,1,0,2026-06-21
+ACC-1067,2,6,Workspace configured,1,0,2026-06-26
+ACC-1067,2,7,Workflows mapped,1,0,2026-07-02
+ACC-1067,2,8,Roles and permissions set,1,0,2026-07-07
+ACC-1067,3,9,Admin training delivered,1,0,2026-07-11
+ACC-1067,3,10,End-user training delivered,1,0,2026-07-15
+ACC-1067,4,11,UAT scripts shared,1,0,2026-07-20
+ACC-1067,4,12,Defects resolved,1,0,2026-07-25
+ACC-1067,4,13,Customer sign-off received,1,0,2026-07-30
+ACC-1067,5,14,Cutover plan approved,1,0,2026-08-03
+ACC-1067,5,15,Production go-live,1,0,2026-08-06
+ACC-1068,0,0,Kickoff meeting held,1,0,2026-05-21
+ACC-1068,0,1,Success plan agreed,1,0,2026-05-23
+ACC-1068,0,2,Project team named,1,0,2026-05-25
+ACC-1068,1,3,Data extract received,1,0,2026-06-02
+ACC-1068,1,4,SSO configured,1,0,2026-06-11
+ACC-1068,1,5,API integration tested,1,0,2026-06-19
+ACC-1068,2,6,Workspace configured,1,0,2026-06-25
+ACC-1068,2,7,Workflows mapped,1,0,2026-06-30
+ACC-1068,2,8,Roles and permissions set,1,0,2026-07-06
+ACC-1068,3,9,Admin training delivered,1,0,2026-07-12
+ACC-1068,3,10,End-user training delivered,1,0,2026-07-17
+ACC-1068,4,11,UAT scripts shared,1,0,2026-07-23
+ACC-1068,4,12,Defects resolved,1,0,2026-07-29
+ACC-1068,4,13,Customer sign-off received,1,0,2026-08-04
+ACC-1068,5,14,Cutover plan approved,1,0,2026-08-08
+ACC-1068,5,15,Production go-live,1,0,2026-08-12
+ACC-1069,0,0,Kickoff meeting held,1,0,2026-07-09
+ACC-1069,0,1,Success plan agreed,1,0,2026-07-13
+ACC-1069,0,2,Project team named,1,0,2026-07-16
+ACC-1069,1,3,Data extract received,1,0,2026-07-27
+ACC-1069,1,4,SSO configured,1,0,2026-08-08
+ACC-1069,1,5,API integration tested,1,0,2026-08-19
+ACC-1069,2,6,Workspace configured,1,0,2026-08-28
+ACC-1069,2,7,Workflows mapped,1,0,2026-09-05
+ACC-1069,2,8,Roles and permissions set,1,0,2026-09-14
+ACC-1069,3,9,Admin training delivered,1,0,2026-09-22
+ACC-1069,3,10,End-user training delivered,1,0,2026-09-29
+ACC-1069,4,11,UAT scripts shared,1,0,2026-10-06
+ACC-1069,4,12,Defects resolved,1,0,2026-10-14
+ACC-1069,4,13,Customer sign-off received,1,0,2026-10-21
+ACC-1069,5,14,Cutover plan approved,1,0,2026-10-28
+ACC-1069,5,15,Production go-live,1,0,2026-11-03
+ACC-1070,0,0,Kickoff meeting held,1,0,2026-05-01
+ACC-1070,0,1,Success plan agreed,1,0,2026-05-02
+ACC-1070,0,2,Project team named,1,0,2026-05-04
+ACC-1070,1,3,Data extract received,1,0,2026-05-09
+ACC-1070,1,4,SSO configured,1,0,2026-05-15
+ACC-1070,1,5,API integration tested,1,0,2026-05-20
+ACC-1070,2,6,Workspace configured,1,0,2026-05-25
+ACC-1070,2,7,Workflows mapped,1,0,2026-05-30
+ACC-1070,2,8,Roles and permissions set,1,0,2026-06-04
+ACC-1070,3,9,Admin training delivered,1,0,2026-06-08
+ACC-1070,3,10,End-user training delivered,1,0,2026-06-12
+ACC-1070,4,11,UAT scripts shared,1,0,2026-06-16
+ACC-1070,4,12,Defects resolved,1,0,2026-06-21
+ACC-1070,4,13,Customer sign-off received,1,0,2026-06-25
+ACC-1070,5,14,Cutover plan approved,1,0,2026-06-28
+ACC-1070,5,15,Production go-live,1,0,2026-07-01
+ACC-1071,0,0,Kickoff meeting held,1,0,2026-08-30
+ACC-1071,0,1,Success plan agreed,1,0,2026-09-02
+ACC-1071,0,2,Project team named,1,0,2026-09-04
+ACC-1071,1,3,Data extract received,1,0,2026-09-11
+ACC-1071,1,4,SSO configured,1,0,2026-09-19
+ACC-1071,1,5,API integration tested,1,0,2026-09-26
+ACC-1071,2,6,Workspace configured,1,0,2026-10-11
+ACC-1071,2,7,Workflows mapped,0,1,2026-10-22
+ACC-1071,2,8,Roles and permissions set,0,0,2026-10-22
+ACC-1071,3,9,Admin training delivered,0,0,2026-11-03
+ACC-1071,3,10,End-user training delivered,0,0,2026-11-03
+ACC-1071,4,11,UAT scripts shared,0,0,2026-11-22
+ACC-1071,4,12,Defects resolved,0,0,2026-11-22
+ACC-1071,4,13,Customer sign-off received,0,0,2026-11-22
+ACC-1071,5,14,Cutover plan approved,0,0,2026-12-02
+ACC-1071,5,15,Production go-live,0,0,2026-12-02
+ACC-1072,0,0,Kickoff meeting held,1,0,2026-03-21
+ACC-1072,0,1,Success plan agreed,1,0,2026-03-24
+ACC-1072,0,2,Project team named,1,0,2026-03-26
+ACC-1072,1,3,Data extract received,1,0,2026-04-02
+ACC-1072,1,4,SSO configured,1,0,2026-04-09
+ACC-1072,1,5,API integration tested,1,0,2026-04-16
+ACC-1072,2,6,Workspace configured,1,0,2026-04-22
+ACC-1072,2,7,Workflows mapped,1,0,2026-04-28
+ACC-1072,2,8,Roles and permissions set,1,0,2026-05-04
+ACC-1072,3,9,Admin training delivered,1,0,2026-05-10
+ACC-1072,3,10,End-user training delivered,1,0,2026-05-15
+ACC-1072,4,11,UAT scripts shared,1,0,2026-05-21
+ACC-1072,4,12,Defects resolved,1,0,2026-05-26
+ACC-1072,4,13,Customer sign-off received,1,0,2026-06-01
+ACC-1072,5,14,Cutover plan approved,1,0,2026-06-05
+ACC-1072,5,15,Production go-live,1,0,2026-06-09
+ACC-1073,0,0,Kickoff meeting held,1,0,2026-06-28
+ACC-1073,0,1,Success plan agreed,1,0,2026-06-30
+ACC-1073,0,2,Project team named,1,0,2026-07-01
+ACC-1073,1,3,Data extract received,1,0,2026-07-06
+ACC-1073,1,4,SSO configured,1,0,2026-07-10
+ACC-1073,1,5,API integration tested,1,0,2026-07-15
+ACC-1073,2,6,Workspace configured,1,0,2026-07-19
+ACC-1073,2,7,Workflows mapped,1,0,2026-07-22
+ACC-1073,2,8,Roles and permissions set,1,0,2026-07-26
+ACC-1073,3,9,Admin training delivered,1,0,2026-07-30
+ACC-1073,3,10,End-user training delivered,1,0,2026-08-02
+ACC-1073,4,11,UAT scripts shared,1,0,2026-08-05
+ACC-1073,4,12,Defects resolved,1,0,2026-08-08
+ACC-1073,4,13,Customer sign-off received,1,0,2026-08-11
+ACC-1073,5,14,Cutover plan approved,1,0,2026-08-14
+ACC-1073,5,15,Production go-live,1,0,2026-08-16
+ACC-1074,0,0,Kickoff meeting held,1,0,2026-05-15
+ACC-1074,0,1,Success plan agreed,1,0,2026-05-16
+ACC-1074,0,2,Project team named,1,0,2026-05-18
+ACC-1074,1,3,Data extract received,1,0,2026-05-24
+ACC-1074,1,4,SSO configured,1,0,2026-05-29
+ACC-1074,1,5,API integration tested,1,0,2026-06-04
+ACC-1074,2,6,Workspace configured,1,0,2026-06-09
+ACC-1074,2,7,Workflows mapped,1,0,2026-06-13
+ACC-1074,2,8,Roles and permissions set,1,0,2026-06-18
+ACC-1074,3,9,Admin training delivered,1,0,2026-06-23
+ACC-1074,3,10,End-user training delivered,1,0,2026-06-27
+ACC-1074,4,11,UAT scripts shared,1,0,2026-07-01
+ACC-1074,4,12,Defects resolved,1,0,2026-07-05
+ACC-1074,4,13,Customer sign-off received,1,0,2026-07-09
+ACC-1074,5,14,Cutover plan approved,1,0,2026-07-12
+ACC-1074,5,15,Production go-live,1,0,2026-07-15
+ACC-1075,0,0,Kickoff meeting held,1,0,2026-04-18
+ACC-1075,0,1,Success plan agreed,1,0,2026-04-22
+ACC-1075,0,2,Project team named,1,0,2026-04-25
+ACC-1075,1,3,Data extract received,1,0,2026-05-07
+ACC-1075,1,4,SSO configured,1,0,2026-05-19
+ACC-1075,1,5,API integration tested,1,0,2026-05-31
+ACC-1075,2,6,Workspace configured,1,0,2026-06-10
+ACC-1075,2,7,Workflows mapped,1,0,2026-06-19
+ACC-1075,2,8,Roles and permissions set,1,0,2026-06-29
+ACC-1075,3,9,Admin training delivered,1,0,2026-07-08
+ACC-1075,3,10,End-user training delivered,1,0,2026-07-16
+ACC-1075,4,11,UAT scripts shared,1,0,2026-08-18
+ACC-1075,4,12,Defects resolved,0,1,2026-08-24
+ACC-1075,4,13,Customer sign-off received,0,0,2026-08-24
+ACC-1075,5,14,Cutover plan approved,0,0,2026-09-08
+ACC-1075,5,15,Production go-live,0,0,2026-09-08
+ACC-1076,0,0,Kickoff meeting held,1,0,2026-02-16
+ACC-1076,0,1,Success plan agreed,1,0,2026-02-18
+ACC-1076,0,2,Project team named,1,0,2026-02-19
+ACC-1076,1,3,Data extract received,1,0,2026-02-24
+ACC-1076,1,4,SSO configured,1,0,2026-02-28
+ACC-1076,1,5,API integration tested,1,0,2026-03-05
+ACC-1076,2,6,Workspace configured,1,0,2026-03-09
+ACC-1076,2,7,Workflows mapped,1,0,2026-03-13
+ACC-1076,2,8,Roles and permissions set,1,0,2026-03-17
+ACC-1076,3,9,Admin training delivered,1,0,2026-03-21
+ACC-1076,3,10,End-user training delivered,1,0,2026-03-24
+ACC-1076,4,11,UAT scripts shared,1,0,2026-03-28
+ACC-1076,4,12,Defects resolved,1,0,2026-04-02
+ACC-1076,4,13,Customer sign-off received,1,0,2026-04-06
+ACC-1076,5,14,Cutover plan approved,1,0,2026-05-28
+ACC-1076,5,15,Production go-live,1,0,2026-07-19
+ACC-1077,0,0,Kickoff meeting held,1,0,2026-11-22
+ACC-1077,0,1,Success plan agreed,1,0,2026-11-25
+ACC-1077,0,2,Project team named,1,0,2026-11-29
+ACC-1077,1,3,Data extract received,0,0,2027-01-02
+ACC-1077,1,4,SSO configured,0,0,2027-01-02
+ACC-1077,1,5,API integration tested,0,0,2027-01-02
+ACC-1077,2,6,Workspace configured,0,0,2027-01-30
+ACC-1077,2,7,Workflows mapped,0,0,2027-01-30
+ACC-1077,2,8,Roles and permissions set,0,0,2027-01-30
+ACC-1077,3,9,Admin training delivered,0,0,2027-02-16
+ACC-1077,3,10,End-user training delivered,0,0,2027-02-16
+ACC-1077,4,11,UAT scripts shared,0,0,2027-03-14
+ACC-1077,4,12,Defects resolved,0,0,2027-03-14
+ACC-1077,4,13,Customer sign-off received,0,0,2027-03-14
+ACC-1077,5,14,Cutover plan approved,0,0,2027-03-27
+ACC-1077,5,15,Production go-live,0,0,2027-03-27
+ACC-1078,0,0,Kickoff meeting held,1,0,2026-11-21
+ACC-1078,0,1,Success plan agreed,1,0,2026-11-23
+ACC-1078,0,2,Project team named,1,0,2026-11-24
+ACC-1078,1,3,Data extract received,1,0,2026-11-25
+ACC-1078,1,4,SSO configured,0,0,2026-12-10
+ACC-1078,1,5,API integration tested,0,0,2026-12-10
+ACC-1078,2,6,Workspace configured,0,0,2026-12-23
+ACC-1078,2,7,Workflows mapped,0,0,2026-12-23
+ACC-1078,2,8,Roles and permissions set,0,0,2026-12-23
+ACC-1078,3,9,Admin training delivered,0,0,2026-12-30
+ACC-1078,3,10,End-user training delivered,0,0,2026-12-30
+ACC-1078,4,11,UAT scripts shared,0,0,2027-01-10
+ACC-1078,4,12,Defects resolved,0,0,2027-01-10
+ACC-1078,4,13,Customer sign-off received,0,0,2027-01-10
+ACC-1078,5,14,Cutover plan approved,0,0,2027-01-16
+ACC-1078,5,15,Production go-live,0,0,2027-01-16
+ACC-1079,0,0,Kickoff meeting held,1,0,2026-01-06
+ACC-1079,0,1,Success plan agreed,1,0,2026-01-08
+ACC-1079,0,2,Project team named,1,0,2026-01-09
+ACC-1079,1,3,Data extract received,1,0,2026-01-13
+ACC-1079,1,4,SSO configured,1,0,2026-01-17
+ACC-1079,1,5,API integration tested,1,0,2026-01-21
+ACC-1079,2,6,Workspace configured,1,0,2026-01-24
+ACC-1079,2,7,Workflows mapped,1,0,2026-01-28
+ACC-1079,2,8,Roles and permissions set,1,0,2026-01-31
+ACC-1079,3,9,Admin training delivered,1,0,2026-02-03
+ACC-1079,3,10,End-user training delivered,1,0,2026-02-06
+ACC-1079,4,11,UAT scripts shared,1,0,2026-02-09
+ACC-1079,4,12,Defects resolved,1,0,2026-02-12
+ACC-1079,4,13,Customer sign-off received,1,0,2026-02-15
+ACC-1079,5,14,Cutover plan approved,1,0,2026-02-18
+ACC-1079,5,15,Production go-live,1,0,2026-02-20
+ACC-1080,0,0,Kickoff meeting held,1,0,2026-03-31
+ACC-1080,0,1,Success plan agreed,1,0,2026-04-03
+ACC-1080,0,2,Project team named,1,0,2026-04-05
+ACC-1080,1,3,Data extract received,1,0,2026-04-13
+ACC-1080,1,4,SSO configured,1,0,2026-04-21
+ACC-1080,1,5,API integration tested,1,0,2026-04-29
+ACC-1080,2,6,Workspace configured,1,0,2026-05-07
+ACC-1080,2,7,Workflows mapped,1,0,2026-05-14
+ACC-1080,2,8,Roles and permissions set,1,0,2026-05-22
+ACC-1080,3,9,Admin training delivered,1,0,2026-05-28
+ACC-1080,3,10,End-user training delivered,1,0,2026-06-03
+ACC-1080,4,11,UAT scripts shared,1,0,2026-06-09
+ACC-1080,4,12,Defects resolved,1,0,2026-06-14
+ACC-1080,4,13,Customer sign-off received,1,0,2026-06-20
+ACC-1080,5,14,Cutover plan approved,1,0,2026-06-25
+ACC-1080,5,15,Production go-live,1,0,2026-06-30
+ACC-1081,0,0,Kickoff meeting held,1,0,2026-11-20
+ACC-1081,0,1,Success plan agreed,1,0,2026-11-23
+ACC-1081,0,2,Project team named,1,0,2026-11-26
+ACC-1081,1,3,Data extract received,0,0,2027-01-07
+ACC-1081,1,4,SSO configured,0,0,2027-01-07
+ACC-1081,1,5,API integration tested,0,0,2027-01-07
+ACC-1081,2,6,Workspace configured,0,0,2027-02-08
+ACC-1081,2,7,Workflows mapped,0,0,2027-02-08
+ACC-1081,2,8,Roles and permissions set,0,0,2027-02-08
+ACC-1081,3,9,Admin training delivered,0,0,2027-02-27
+ACC-1081,3,10,End-user training delivered,0,0,2027-02-27
+ACC-1081,4,11,UAT scripts shared,0,0,2027-03-28
+ACC-1081,4,12,Defects resolved,0,0,2027-03-28
+ACC-1081,4,13,Customer sign-off received,0,0,2027-03-28
+ACC-1081,5,14,Cutover plan approved,0,0,2027-04-12
+ACC-1081,5,15,Production go-live,0,0,2027-04-12
+ACC-1082,0,0,Kickoff meeting held,1,0,2026-02-28
+ACC-1082,0,1,Success plan agreed,1,0,2026-03-03
+ACC-1082,0,2,Project team named,1,0,2026-03-05
+ACC-1082,1,3,Data extract received,1,0,2026-03-12
+ACC-1082,1,4,SSO configured,1,0,2026-03-19
+ACC-1082,1,5,API integration tested,1,0,2026-03-26
+ACC-1082,2,6,Workspace configured,1,0,2026-04-01
+ACC-1082,2,7,Workflows mapped,1,0,2026-04-07
+ACC-1082,2,8,Roles and permissions set,1,0,2026-04-13
+ACC-1082,3,9,Admin training delivered,1,0,2026-04-18
+ACC-1082,3,10,End-user training delivered,1,0,2026-04-23
+ACC-1082,4,11,UAT scripts shared,1,0,2026-04-28
+ACC-1082,4,12,Defects resolved,1,0,2026-05-03
+ACC-1082,4,13,Customer sign-off received,1,0,2026-05-08
+ACC-1082,5,14,Cutover plan approved,1,0,2026-05-12
+ACC-1082,5,15,Production go-live,1,0,2026-05-16
+ACC-1083,0,0,Kickoff meeting held,1,0,2026-04-08
+ACC-1083,0,1,Success plan agreed,1,0,2026-04-10
+ACC-1083,0,2,Project team named,1,0,2026-04-12
+ACC-1083,1,3,Data extract received,1,0,2026-04-18
+ACC-1083,1,4,SSO configured,1,0,2026-04-25
+ACC-1083,1,5,API integration tested,1,0,2026-05-01
+ACC-1083,2,6,Workspace configured,1,0,2026-05-07
+ACC-1083,2,7,Workflows mapped,1,0,2026-05-12
+ACC-1083,2,8,Roles and permissions set,1,0,2026-05-18
+ACC-1083,3,9,Admin training delivered,1,0,2026-05-23
+ACC-1083,3,10,End-user training delivered,1,0,2026-05-28
+ACC-1083,4,11,UAT scripts shared,1,0,2026-07-06
+ACC-1083,4,12,Defects resolved,1,0,2026-08-13
+ACC-1083,4,13,Customer sign-off received,1,0,2026-09-21
+ACC-1083,5,14,Cutover plan approved,1,0,2026-09-25
+ACC-1083,5,15,Production go-live,1,0,2026-09-29
+ACC-1084,0,0,Kickoff meeting held,1,0,2026-08-12
+ACC-1084,0,1,Success plan agreed,1,0,2026-08-14
+ACC-1084,0,2,Project team named,1,0,2026-08-15
+ACC-1084,1,3,Data extract received,1,0,2026-08-20
+ACC-1084,1,4,SSO configured,1,0,2026-08-24
+ACC-1084,1,5,API integration tested,1,0,2026-08-29
+ACC-1084,2,6,Workspace configured,1,0,2026-09-01
+ACC-1084,2,7,Workflows mapped,1,0,2026-09-05
+ACC-1084,2,8,Roles and permissions set,1,0,2026-09-08
+ACC-1084,3,9,Admin training delivered,1,0,2026-09-12
+ACC-1084,3,10,End-user training delivered,1,0,2026-09-15
+ACC-1084,4,11,UAT scripts shared,1,0,2026-09-18
+ACC-1084,4,12,Defects resolved,1,0,2026-09-22
+ACC-1084,4,13,Customer sign-off received,1,0,2026-09-25
+ACC-1084,5,14,Cutover plan approved,1,0,2026-09-27
+ACC-1084,5,15,Production go-live,1,0,2026-09-29
+ACC-1085,0,0,Kickoff meeting held,1,0,2026-10-03
+ACC-1085,0,1,Success plan agreed,1,0,2026-10-07
+ACC-1085,0,2,Project team named,1,0,2026-10-12
+ACC-1085,1,3,Data extract received,1,0,2026-10-28
+ACC-1085,1,4,SSO configured,1,0,2026-11-12
+ACC-1085,1,5,API integration tested,1,0,2026-11-28
+ACC-1085,2,6,Workspace configured,0,0,2026-12-20
+ACC-1085,2,7,Workflows mapped,0,0,2026-12-20
+ACC-1085,2,8,Roles and permissions set,0,0,2026-12-20
+ACC-1085,3,9,Admin training delivered,0,0,2027-01-08
+ACC-1085,3,10,End-user training delivered,0,0,2027-01-08
+ACC-1085,4,11,UAT scripts shared,0,0,2027-02-06
+ACC-1085,4,12,Defects resolved,0,0,2027-02-06
+ACC-1085,4,13,Customer sign-off received,0,0,2027-02-06
+ACC-1085,5,14,Cutover plan approved,0,0,2027-02-20
+ACC-1085,5,15,Production go-live,0,0,2027-02-20
+ACC-1086,0,0,Kickoff meeting held,1,0,2026-10-02
+ACC-1086,0,1,Success plan agreed,1,0,2026-10-03
+ACC-1086,0,2,Project team named,1,0,2026-10-04
+ACC-1086,1,3,Data extract received,1,0,2026-10-07
+ACC-1086,1,4,SSO configured,1,0,2026-10-11
+ACC-1086,1,5,API integration tested,1,0,2026-10-14
+ACC-1086,2,6,Workspace configured,1,0,2026-10-17
+ACC-1086,2,7,Workflows mapped,1,0,2026-10-19
+ACC-1086,2,8,Roles and permissions set,1,0,2026-10-22
+ACC-1086,3,9,Admin training delivered,1,0,2026-10-25
+ACC-1086,3,10,End-user training delivered,1,0,2026-10-28
+ACC-1086,4,11,UAT scripts shared,1,0,2026-10-31
+ACC-1086,4,12,Defects resolved,1,0,2026-11-03
+ACC-1086,4,13,Customer sign-off received,1,0,2026-11-06
+ACC-1086,5,14,Cutover plan approved,1,0,2026-11-08
+ACC-1086,5,15,Production go-live,1,0,2026-11-10
+ACC-1087,0,0,Kickoff meeting held,1,0,2026-04-28
+ACC-1087,0,1,Success plan agreed,1,0,2026-04-30
+ACC-1087,0,2,Project team named,1,0,2026-05-02
+ACC-1087,1,3,Data extract received,1,0,2026-05-07
+ACC-1087,1,4,SSO configured,1,0,2026-05-13
+ACC-1087,1,5,API integration tested,1,0,2026-05-18
+ACC-1087,2,6,Workspace configured,1,0,2026-06-22
+ACC-1087,2,7,Workflows mapped,1,0,2026-07-27
+ACC-1087,2,8,Roles and permissions set,1,0,2026-08-31
+ACC-1087,3,9,Admin training delivered,1,0,2026-09-04
+ACC-1087,3,10,End-user training delivered,1,0,2026-09-08
+ACC-1087,4,11,UAT scripts shared,1,0,2026-09-12
+ACC-1087,4,12,Defects resolved,1,0,2026-09-17
+ACC-1087,4,13,Customer sign-off received,1,0,2026-09-21
+ACC-1087,5,14,Cutover plan approved,1,0,2026-09-24
+ACC-1087,5,15,Production go-live,1,0,2026-09-27
+ACC-1088,0,0,Kickoff meeting held,1,0,2026-11-08
+ACC-1088,0,1,Success plan agreed,1,0,2026-11-09
+ACC-1088,0,2,Project team named,1,0,2026-11-10
+ACC-1088,1,3,Data extract received,1,0,2026-11-14
+ACC-1088,1,4,SSO configured,1,0,2026-11-19
+ACC-1088,1,5,API integration tested,1,0,2026-11-23
+ACC-1088,2,6,Workspace configured,1,0,2026-11-24
+ACC-1088,2,7,Workflows mapped,1,0,2026-11-25
+ACC-1088,2,8,Roles and permissions set,0,0,2026-12-08
+ACC-1088,3,9,Admin training delivered,0,0,2026-12-15
+ACC-1088,3,10,End-user training delivered,0,0,2026-12-15
+ACC-1088,4,11,UAT scripts shared,0,0,2026-12-26
+ACC-1088,4,12,Defects resolved,0,0,2026-12-26
+ACC-1088,4,13,Customer sign-off received,0,0,2026-12-26
+ACC-1088,5,14,Cutover plan approved,0,0,2027-01-01
+ACC-1088,5,15,Production go-live,0,0,2027-01-01
+ACC-1089,0,0,Kickoff meeting held,1,0,2026-07-01
+ACC-1089,0,1,Success plan agreed,1,0,2026-07-03
+ACC-1089,0,2,Project team named,1,0,2026-07-06
+ACC-1089,1,3,Data extract received,1,0,2026-07-14
+ACC-1089,1,4,SSO configured,1,0,2026-07-21
+ACC-1089,1,5,API integration tested,1,0,2026-07-29
+ACC-1089,2,6,Workspace configured,1,0,2026-08-05
+ACC-1089,2,7,Workflows mapped,1,0,2026-08-13
+ACC-1089,2,8,Roles and permissions set,1,0,2026-08-20
+ACC-1089,3,9,Admin training delivered,1,0,2026-08-26
+ACC-1089,3,10,End-user training delivered,1,0,2026-09-01
+ACC-1089,4,11,UAT scripts shared,1,0,2026-09-07
+ACC-1089,4,12,Defects resolved,1,0,2026-09-13
+ACC-1089,4,13,Customer sign-off received,1,0,2026-09-19
+ACC-1089,5,14,Cutover plan approved,1,0,2026-09-25
+ACC-1089,5,15,Production go-live,1,0,2026-09-30
+ACC-1090,0,0,Kickoff meeting held,1,0,2026-05-18
+ACC-1090,0,1,Success plan agreed,1,0,2026-05-20
+ACC-1090,0,2,Project team named,1,0,2026-05-22
+ACC-1090,1,3,Data extract received,1,0,2026-05-28
+ACC-1090,1,4,SSO configured,1,0,2026-06-02
+ACC-1090,1,5,API integration tested,1,0,2026-06-08
+ACC-1090,2,6,Workspace configured,1,0,2026-06-13
+ACC-1090,2,7,Workflows mapped,1,0,2026-06-17
+ACC-1090,2,8,Roles and permissions set,1,0,2026-06-22
+ACC-1090,3,9,Admin training delivered,1,0,2026-06-26
+ACC-1090,3,10,End-user training delivered,1,0,2026-06-30
+ACC-1090,4,11,UAT scripts shared,1,0,2026-07-04
+ACC-1090,4,12,Defects resolved,1,0,2026-07-07
+ACC-1090,4,13,Customer sign-off received,1,0,2026-07-11
+ACC-1090,5,14,Cutover plan approved,1,0,2026-07-14
+ACC-1090,5,15,Production go-live,1,0,2026-07-16
+ACC-1091,0,0,Kickoff meeting held,1,0,2026-10-24
+ACC-1091,0,1,Success plan agreed,1,0,2026-10-26
+ACC-1091,0,2,Project team named,1,0,2026-10-28
+ACC-1091,1,3,Data extract received,1,0,2026-11-04
+ACC-1091,1,4,SSO configured,1,0,2026-11-10
+ACC-1091,1,5,API integration tested,1,0,2026-11-17
+ACC-1091,2,6,Workspace configured,1,0,2026-11-20
+ACC-1091,2,7,Workflows mapped,1,0,2026-11-23
+ACC-1091,2,8,Roles and permissions set,0,0,2026-12-16
+ACC-1091,3,9,Admin training delivered,0,0,2026-12-28
+ACC-1091,3,10,End-user training delivered,0,0,2026-12-28
+ACC-1091,4,11,UAT scripts shared,0,0,2027-01-16
+ACC-1091,4,12,Defects resolved,0,0,2027-01-16
+ACC-1091,4,13,Customer sign-off received,0,0,2027-01-16
+ACC-1091,5,14,Cutover plan approved,0,0,2027-01-26
+ACC-1091,5,15,Production go-live,0,0,2027-01-26
+ACC-1092,0,0,Kickoff meeting held,1,0,2026-09-23
+ACC-1092,0,1,Success plan agreed,1,0,2026-09-27
+ACC-1092,0,2,Project team named,1,0,2026-09-30
+ACC-1092,1,3,Data extract received,1,0,2026-10-11
+ACC-1092,1,4,SSO configured,1,0,2026-10-22
+ACC-1092,1,5,API integration tested,1,0,2026-11-02
+ACC-1092,2,6,Workspace configured,1,0,2026-11-11
+ACC-1092,2,7,Workflows mapped,1,0,2026-11-19
+ACC-1092,2,8,Roles and permissions set,1,0,2026-11-28
+ACC-1092,3,9,Admin training delivered,0,0,2026-12-24
+ACC-1092,3,10,End-user training delivered,0,0,2026-12-24
+ACC-1092,4,11,UAT scripts shared,0,0,2027-01-20
+ACC-1092,4,12,Defects resolved,0,0,2027-01-20
+ACC-1092,4,13,Customer sign-off received,0,0,2027-01-20
+ACC-1092,5,14,Cutover plan approved,0,0,2027-02-03
+ACC-1092,5,15,Production go-live,0,0,2027-02-03
+ACC-1093,0,0,Kickoff meeting held,1,0,2026-05-20
+ACC-1093,0,1,Success plan agreed,1,0,2026-05-23
+ACC-1093,0,2,Project team named,1,0,2026-05-26
+ACC-1093,1,3,Data extract received,1,0,2026-06-05
+ACC-1093,1,4,SSO configured,1,0,2026-06-15
+ACC-1093,1,5,API integration tested,1,0,2026-06-25
+ACC-1093,2,6,Workspace configured,1,0,2026-07-03
+ACC-1093,2,7,Workflows mapped,1,0,2026-07-10
+ACC-1093,2,8,Roles and permissions set,1,0,2026-07-18
+ACC-1093,3,9,Admin training delivered,1,0,2026-07-26
+ACC-1093,3,10,End-user training delivered,1,0,2026-08-02
+ACC-1093,4,11,UAT scripts shared,1,0,2026-08-09
+ACC-1093,4,12,Defects resolved,1,0,2026-08-15
+ACC-1093,4,13,Customer sign-off received,1,0,2026-08-22
+ACC-1093,5,14,Cutover plan approved,1,0,2026-08-27
+ACC-1093,5,15,Production go-live,1,0,2026-09-01
+ACC-1094,0,0,Kickoff meeting held,1,0,2026-02-16
+ACC-1094,0,1,Success plan agreed,1,0,2026-02-19
+ACC-1094,0,2,Project team named,1,0,2026-02-21
+ACC-1094,1,3,Data extract received,1,0,2026-03-01
+ACC-1094,1,4,SSO configured,1,0,2026-03-08
+ACC-1094,1,5,API integration tested,1,0,2026-03-16
+ACC-1094,2,6,Workspace configured,1,0,2026-03-22
+ACC-1094,2,7,Workflows mapped,1,0,2026-03-28
+ACC-1094,2,8,Roles and permissions set,1,0,2026-04-03
+ACC-1094,3,9,Admin training delivered,1,0,2026-04-09
+ACC-1094,3,10,End-user training delivered,1,0,2026-04-14
+ACC-1094,4,11,UAT scripts shared,1,0,2026-04-19
+ACC-1094,4,12,Defects resolved,1,0,2026-04-25
+ACC-1094,4,13,Customer sign-off received,1,0,2026-04-30
+ACC-1094,5,14,Cutover plan approved,1,0,2026-05-04
+ACC-1094,5,15,Production go-live,1,0,2026-05-08
+ACC-1095,0,0,Kickoff meeting held,1,0,2026-06-15
+ACC-1095,0,1,Success plan agreed,1,0,2026-06-16
+ACC-1095,0,2,Project team named,1,0,2026-06-18
+ACC-1095,1,3,Data extract received,1,0,2026-06-25
+ACC-1095,1,4,SSO configured,1,0,2026-07-01
+ACC-1095,1,5,API integration tested,1,0,2026-07-08
+ACC-1095,2,6,Workspace configured,1,0,2026-07-13
+ACC-1095,2,7,Workflows mapped,1,0,2026-07-17
+ACC-1095,2,8,Roles and permissions set,1,0,2026-07-22
+ACC-1095,3,9,Admin training delivered,1,0,2026-07-27
+ACC-1095,3,10,End-user training delivered,1,0,2026-08-01
+ACC-1095,4,11,UAT scripts shared,1,0,2026-08-06
+ACC-1095,4,12,Defects resolved,1,0,2026-08-10
+ACC-1095,4,13,Customer sign-off received,1,0,2026-08-15
+ACC-1095,5,14,Cutover plan approved,1,0,2026-08-19
+ACC-1095,5,15,Production go-live,1,0,2026-08-22
+ACC-1096,0,0,Kickoff meeting held,1,0,2026-09-04
+ACC-1096,0,1,Success plan agreed,1,0,2026-09-05
+ACC-1096,0,2,Project team named,1,0,2026-09-07
+ACC-1096,1,3,Data extract received,1,0,2026-09-14
+ACC-1096,1,4,SSO configured,1,0,2026-09-21
+ACC-1096,1,5,API integration tested,1,0,2026-09-28
+ACC-1096,2,6,Workspace configured,1,0,2026-10-03
+ACC-1096,2,7,Workflows mapped,1,0,2026-10-09
+ACC-1096,2,8,Roles and permissions set,1,0,2026-10-14
+ACC-1096,3,9,Admin training delivered,1,0,2026-10-19
+ACC-1096,3,10,End-user training delivered,1,0,2026-10-23
+ACC-1096,4,11,UAT scripts shared,1,0,2026-10-28
+ACC-1096,4,12,Defects resolved,1,0,2026-11-01
+ACC-1096,4,13,Customer sign-off received,1,0,2026-11-06
+ACC-1096,5,14,Cutover plan approved,1,0,2026-11-10
+ACC-1096,5,15,Production go-live,1,0,2026-11-13
+ACC-1097,0,0,Kickoff meeting held,1,0,2026-07-23
+ACC-1097,0,1,Success plan agreed,1,0,2026-07-25
+ACC-1097,0,2,Project team named,1,0,2026-07-28
+ACC-1097,1,3,Data extract received,1,0,2026-08-06
+ACC-1097,1,4,SSO configured,1,0,2026-08-14
+ACC-1097,1,5,API integration tested,1,0,2026-08-23
+ACC-1097,2,6,Workspace configured,1,0,2026-08-31
+ACC-1097,2,7,Workflows mapped,1,0,2026-09-07
+ACC-1097,2,8,Roles and permissions set,1,0,2026-09-15
+ACC-1097,3,9,Admin training delivered,1,0,2026-09-21
+ACC-1097,3,10,End-user training delivered,1,0,2026-09-27
+ACC-1097,4,11,UAT scripts shared,1,0,2026-10-04
+ACC-1097,4,12,Defects resolved,1,0,2026-10-10
+ACC-1097,4,13,Customer sign-off received,1,0,2026-10-17
+ACC-1097,5,14,Cutover plan approved,1,0,2026-10-22
+ACC-1097,5,15,Production go-live,1,0,2026-10-27
+ACC-1098,0,0,Kickoff meeting held,1,0,2026-02-16
+ACC-1098,0,1,Success plan agreed,1,0,2026-02-18
+ACC-1098,0,2,Project team named,1,0,2026-02-19
+ACC-1098,1,3,Data extract received,1,0,2026-02-23
+ACC-1098,1,4,SSO configured,1,0,2026-02-28
+ACC-1098,1,5,API integration tested,1,0,2026-03-04
+ACC-1098,2,6,Workspace configured,1,0,2026-03-07
+ACC-1098,2,7,Workflows mapped,1,0,2026-03-11
+ACC-1098,2,8,Roles and permissions set,1,0,2026-03-14
+ACC-1098,3,9,Admin training delivered,1,0,2026-03-17
+ACC-1098,3,10,End-user training delivered,1,0,2026-03-20
+ACC-1098,4,11,UAT scripts shared,1,0,2026-03-23
+ACC-1098,4,12,Defects resolved,1,0,2026-03-27
+ACC-1098,4,13,Customer sign-off received,1,0,2026-03-30
+ACC-1098,5,14,Cutover plan approved,1,0,2026-04-02
+ACC-1098,5,15,Production go-live,1,0,2026-04-04
+ACC-1099,0,0,Kickoff meeting held,1,0,2026-05-21
+ACC-1099,0,1,Success plan agreed,1,0,2026-05-23
+ACC-1099,0,2,Project team named,1,0,2026-05-24
+ACC-1099,1,3,Data extract received,1,0,2026-05-28
+ACC-1099,1,4,SSO configured,1,0,2026-06-02
+ACC-1099,1,5,API integration tested,1,0,2026-06-06
+ACC-1099,2,6,Workspace configured,1,0,2026-06-10
+ACC-1099,2,7,Workflows mapped,1,0,2026-06-13
+ACC-1099,2,8,Roles and permissions set,1,0,2026-06-17
+ACC-1099,3,9,Admin training delivered,1,0,2026-06-21
+ACC-1099,3,10,End-user training delivered,1,0,2026-06-24
+ACC-1099,4,11,UAT scripts shared,1,0,2026-06-27
+ACC-1099,4,12,Defects resolved,1,0,2026-07-01
+ACC-1099,4,13,Customer sign-off received,1,0,2026-07-04
+ACC-1099,5,14,Cutover plan approved,1,0,2026-07-07
+ACC-1099,5,15,Production go-live,1,0,2026-07-09
+ACC-1100,0,0,Kickoff meeting held,1,0,2026-08-31
+ACC-1100,0,1,Success plan agreed,1,0,2026-09-01
+ACC-1100,0,2,Project team named,1,0,2026-09-02
+ACC-1100,1,3,Data extract received,1,0,2026-09-05
+ACC-1100,1,4,SSO configured,1,0,2026-09-09
+ACC-1100,1,5,API integration tested,1,0,2026-09-12
+ACC-1100,2,6,Workspace configured,1,0,2026-09-15
+ACC-1100,2,7,Workflows mapped,1,0,2026-09-18
+ACC-1100,2,8,Roles and permissions set,1,0,2026-09-21
+ACC-1100,3,9,Admin training delivered,1,0,2026-09-24
+ACC-1100,3,10,End-user training delivered,1,0,2026-09-26
+ACC-1100,4,11,UAT scripts shared,1,0,2026-09-28
+ACC-1100,4,12,Defects resolved,1,0,2026-10-01
+ACC-1100,4,13,Customer sign-off received,1,0,2026-10-03
+ACC-1100,5,14,Cutover plan approved,1,0,2026-10-05
+ACC-1100,5,15,Production go-live,1,0,2026-10-07
+ACC-1101,0,0,Kickoff meeting held,1,0,2026-08-11
+ACC-1101,0,1,Success plan agreed,1,0,2026-08-13
+ACC-1101,0,2,Project team named,1,0,2026-08-16
+ACC-1101,1,3,Data extract received,1,0,2026-08-24
+ACC-1101,1,4,SSO configured,1,0,2026-09-02
+ACC-1101,1,5,API integration tested,1,0,2026-09-10
+ACC-1101,2,6,Workspace configured,1,0,2026-09-17
+ACC-1101,2,7,Workflows mapped,1,0,2026-09-25
+ACC-1101,2,8,Roles and permissions set,1,0,2026-10-02
+ACC-1101,3,9,Admin training delivered,1,0,2026-10-08
+ACC-1101,3,10,End-user training delivered,1,0,2026-10-14
+ACC-1101,4,11,UAT scripts shared,1,0,2026-10-21
+ACC-1101,4,12,Defects resolved,1,0,2026-10-28
+ACC-1101,4,13,Customer sign-off received,1,0,2026-11-04
+ACC-1101,5,14,Cutover plan approved,1,0,2026-11-09
+ACC-1101,5,15,Production go-live,1,0,2026-11-13
+ACC-1102,0,0,Kickoff meeting held,1,0,2026-02-15
+ACC-1102,0,1,Success plan agreed,1,0,2026-02-16
+ACC-1102,0,2,Project team named,1,0,2026-02-17
+ACC-1102,1,3,Data extract received,1,0,2026-02-21
+ACC-1102,1,4,SSO configured,1,0,2026-02-24
+ACC-1102,1,5,API integration tested,1,0,2026-02-28
+ACC-1102,2,6,Workspace configured,1,0,2026-03-03
+ACC-1102,2,7,Workflows mapped,1,0,2026-03-07
+ACC-1102,2,8,Roles and permissions set,1,0,2026-03-10
+ACC-1102,3,9,Admin training delivered,1,0,2026-03-13
+ACC-1102,3,10,End-user training delivered,1,0,2026-03-16
+ACC-1102,4,11,UAT scripts shared,1,0,2026-03-19
+ACC-1102,4,12,Defects resolved,1,0,2026-03-22
+ACC-1102,4,13,Customer sign-off received,1,0,2026-03-25
+ACC-1102,5,14,Cutover plan approved,1,0,2026-03-27
+ACC-1102,5,15,Production go-live,1,0,2026-03-29
+ACC-1103,0,0,Kickoff meeting held,1,0,2026-05-23
+ACC-1103,0,1,Success plan agreed,1,0,2026-05-25
+ACC-1103,0,2,Project team named,1,0,2026-05-26
+ACC-1103,1,3,Data extract received,1,0,2026-05-30
+ACC-1103,1,4,SSO configured,1,0,2026-06-03
+ACC-1103,1,5,API integration tested,1,0,2026-06-07
+ACC-1103,2,6,Workspace configured,1,0,2026-07-09
+ACC-1103,2,7,Workflows mapped,1,0,2026-08-09
+ACC-1103,2,8,Roles and permissions set,1,0,2026-09-10
+ACC-1103,3,9,Admin training delivered,1,0,2026-09-13
+ACC-1103,3,10,End-user training delivered,1,0,2026-09-16
+ACC-1103,4,11,UAT scripts shared,1,0,2026-09-19
+ACC-1103,4,12,Defects resolved,1,0,2026-09-23
+ACC-1103,4,13,Customer sign-off received,1,0,2026-09-26
+ACC-1103,5,14,Cutover plan approved,1,0,2026-09-28
+ACC-1103,5,15,Production go-live,1,0,2026-09-30
+ACC-1104,0,0,Kickoff meeting held,1,0,2026-04-12
+ACC-1104,0,1,Success plan agreed,1,0,2026-04-15
+ACC-1104,0,2,Project team named,1,0,2026-04-17
+ACC-1104,1,3,Data extract received,1,0,2026-04-25
+ACC-1104,1,4,SSO configured,1,0,2026-05-03
+ACC-1104,1,5,API integration tested,1,0,2026-05-11
+ACC-1104,2,6,Workspace configured,1,0,2026-05-17
+ACC-1104,2,7,Workflows mapped,1,0,2026-05-24
+ACC-1104,2,8,Roles and permissions set,1,0,2026-05-30
+ACC-1104,3,9,Admin training delivered,1,0,2026-06-04
+ACC-1104,3,10,End-user training delivered,1,0,2026-06-09
+ACC-1104,4,11,UAT scripts shared,1,0,2026-06-14
+ACC-1104,4,12,Defects resolved,1,0,2026-06-20
+ACC-1104,4,13,Customer sign-off received,1,0,2026-06-25
+ACC-1104,5,14,Cutover plan approved,1,0,2026-06-30
+ACC-1104,5,15,Production go-live,1,0,2026-07-04
+ACC-1105,0,0,Kickoff meeting held,1,0,2026-07-18
+ACC-1105,0,1,Success plan agreed,1,0,2026-07-20
+ACC-1105,0,2,Project team named,1,0,2026-07-22
+ACC-1105,1,3,Data extract received,1,0,2026-07-29
+ACC-1105,1,4,SSO configured,1,0,2026-08-04
+ACC-1105,1,5,API integration tested,1,0,2026-08-11
+ACC-1105,2,6,Workspace configured,1,0,2026-09-06
+ACC-1105,2,7,Workflows mapped,1,0,2026-10-02
+ACC-1105,2,8,Roles and permissions set,1,0,2026-10-28
+ACC-1105,3,9,Admin training delivered,1,0,2026-11-02
+ACC-1105,3,10,End-user training delivered,1,0,2026-11-06
+ACC-1105,4,11,UAT scripts shared,1,0,2026-11-10
+ACC-1105,4,12,Defects resolved,1,0,2026-11-15
+ACC-1105,4,13,Customer sign-off received,1,0,2026-11-19
+ACC-1105,5,14,Cutover plan approved,1,0,2026-11-22
+ACC-1105,5,15,Production go-live,1,0,2026-11-25
+ACC-1106,0,0,Kickoff meeting held,1,0,2026-04-20
+ACC-1106,0,1,Success plan agreed,1,0,2026-04-22
+ACC-1106,0,2,Project team named,1,0,2026-04-23
+ACC-1106,1,3,Data extract received,1,0,2026-04-28
+ACC-1106,1,4,SSO configured,1,0,2026-05-02
+ACC-1106,1,5,API integration tested,1,0,2026-05-07
+ACC-1106,2,6,Workspace configured,1,0,2026-05-11
+ACC-1106,2,7,Workflows mapped,1,0,2026-05-15
+ACC-1106,2,8,Roles and permissions set,1,0,2026-05-19
+ACC-1106,3,9,Admin training delivered,1,0,2026-05-23
+ACC-1106,3,10,End-user training delivered,1,0,2026-05-26
+ACC-1106,4,11,UAT scripts shared,1,0,2026-05-30
+ACC-1106,4,12,Defects resolved,1,0,2026-06-02
+ACC-1106,4,13,Customer sign-off received,1,0,2026-06-06
+ACC-1106,5,14,Cutover plan approved,1,0,2026-06-09
+ACC-1106,5,15,Production go-live,1,0,2026-06-11
+ACC-1107,0,0,Kickoff meeting held,1,0,2026-04-16
+ACC-1107,0,1,Success plan agreed,1,0,2026-04-17
+ACC-1107,0,2,Project team named,1,0,2026-04-19
+ACC-1107,1,3,Data extract received,1,0,2026-04-25
+ACC-1107,1,4,SSO configured,1,0,2026-05-01
+ACC-1107,1,5,API integration tested,1,0,2026-05-07
+ACC-1107,2,6,Workspace configured,1,0,2026-05-12
+ACC-1107,2,7,Workflows mapped,1,0,2026-05-18
+ACC-1107,2,8,Roles and permissions set,1,0,2026-05-23
+ACC-1107,3,9,Admin training delivered,1,0,2026-05-28
+ACC-1107,3,10,End-user training delivered,1,0,2026-06-01
+ACC-1107,4,11,UAT scripts shared,1,0,2026-06-05
+ACC-1107,4,12,Defects resolved,1,0,2026-06-10
+ACC-1107,4,13,Customer sign-off received,1,0,2026-06-14
+ACC-1107,5,14,Cutover plan approved,1,0,2026-06-18
+ACC-1107,5,15,Production go-live,1,0,2026-06-21
+ACC-1108,0,0,Kickoff meeting held,1,0,2026-04-03
+ACC-1108,0,1,Success plan agreed,1,0,2026-04-05
+ACC-1108,0,2,Project team named,1,0,2026-04-06
+ACC-1108,1,3,Data extract received,1,0,2026-04-11
+ACC-1108,1,4,SSO configured,1,0,2026-04-15
+ACC-1108,1,5,API integration tested,1,0,2026-04-20
+ACC-1108,2,6,Workspace configured,1,0,2026-05-21
+ACC-1108,2,7,Workflows mapped,1,0,2026-06-21
+ACC-1108,2,8,Roles and permissions set,1,0,2026-07-22
+ACC-1108,3,9,Admin training delivered,1,0,2026-07-26
+ACC-1108,3,10,End-user training delivered,1,0,2026-07-29
+ACC-1108,4,11,UAT scripts shared,1,0,2026-08-01
+ACC-1108,4,12,Defects resolved,1,0,2026-08-05
+ACC-1108,4,13,Customer sign-off received,1,0,2026-08-08
+ACC-1108,5,14,Cutover plan approved,1,0,2026-08-11
+ACC-1108,5,15,Production go-live,1,0,2026-08-13
+ACC-1109,0,0,Kickoff meeting held,1,0,2026-09-25
+ACC-1109,0,1,Success plan agreed,1,0,2026-09-26
+ACC-1109,0,2,Project team named,1,0,2026-09-28
+ACC-1109,1,3,Data extract received,1,0,2026-10-04
+ACC-1109,1,4,SSO configured,1,0,2026-10-11
+ACC-1109,1,5,API integration tested,1,0,2026-10-17
+ACC-1109,2,6,Workspace configured,1,0,2026-10-22
+ACC-1109,2,7,Workflows mapped,1,0,2026-10-27
+ACC-1109,2,8,Roles and permissions set,1,0,2026-11-01
+ACC-1109,3,9,Admin training delivered,1,0,2026-11-06
+ACC-1109,3,10,End-user training delivered,1,0,2026-11-11
+ACC-1109,4,11,UAT scripts shared,1,0,2026-11-16
+ACC-1109,4,12,Defects resolved,1,0,2026-11-21
+ACC-1109,4,13,Customer sign-off received,1,0,2026-11-26
+ACC-1109,5,14,Cutover plan approved,1,0,2026-11-26
+ACC-1109,5,15,Production go-live,0,0,2026-12-23
+ACC-1110,0,0,Kickoff meeting held,1,0,2026-10-18
+ACC-1110,0,1,Success plan agreed,1,0,2026-10-20
+ACC-1110,0,2,Project team named,1,0,2026-10-23
+ACC-1110,1,3,Data extract received,1,0,2026-11-01
+ACC-1110,1,4,SSO configured,1,0,2026-11-11
+ACC-1110,1,5,API integration tested,1,0,2026-11-20
+ACC-1110,2,6,Workspace configured,1,0,2026-11-22
+ACC-1110,2,7,Workflows mapped,0,0,2026-12-27
+ACC-1110,2,8,Roles and permissions set,0,0,2026-12-27
+ACC-1110,3,9,Admin training delivered,0,0,2027-01-13
+ACC-1110,3,10,End-user training delivered,0,0,2027-01-13
+ACC-1110,4,11,UAT scripts shared,0,0,2027-02-08
+ACC-1110,4,12,Defects resolved,0,0,2027-02-08
+ACC-1110,4,13,Customer sign-off received,0,0,2027-02-08
+ACC-1110,5,14,Cutover plan approved,0,0,2027-02-21
+ACC-1110,5,15,Production go-live,0,0,2027-02-21
+ACC-1111,0,0,Kickoff meeting held,1,0,2026-02-14
+ACC-1111,0,1,Success plan agreed,1,0,2026-02-18
+ACC-1111,0,2,Project team named,1,0,2026-02-21
+ACC-1111,1,3,Data extract received,1,0,2026-03-03
+ACC-1111,1,4,SSO configured,1,0,2026-03-14
+ACC-1111,1,5,API integration tested,1,0,2026-03-24
+ACC-1111,2,6,Workspace configured,1,0,2026-04-01
+ACC-1111,2,7,Workflows mapped,1,0,2026-04-10
+ACC-1111,2,8,Roles and permissions set,1,0,2026-04-18
+ACC-1111,3,9,Admin training delivered,1,0,2026-04-26
+ACC-1111,3,10,End-user training delivered,1,0,2026-05-04
+ACC-1111,4,11,UAT scripts shared,1,0,2026-05-11
+ACC-1111,4,12,Defects resolved,1,0,2026-05-18
+ACC-1111,4,13,Customer sign-off received,1,0,2026-05-25
+ACC-1111,5,14,Cutover plan approved,1,0,2026-05-30
+ACC-1111,5,15,Production go-live,1,0,2026-06-04
+ACC-1112,0,0,Kickoff meeting held,1,0,2026-07-12
+ACC-1112,0,1,Success plan agreed,1,0,2026-07-14
+ACC-1112,0,2,Project team named,1,0,2026-07-16
+ACC-1112,1,3,Data extract received,1,0,2026-07-22
+ACC-1112,1,4,SSO configured,1,0,2026-07-29
+ACC-1112,1,5,API integration tested,1,0,2026-08-04
+ACC-1112,2,6,Workspace configured,1,0,2026-08-09
+ACC-1112,2,7,Workflows mapped,1,0,2026-08-15
+ACC-1112,2,8,Roles and permissions set,1,0,2026-08-20
+ACC-1112,3,9,Admin training delivered,1,0,2026-08-25
+ACC-1112,3,10,End-user training delivered,1,0,2026-08-30
+ACC-1112,4,11,UAT scripts shared,1,0,2026-09-04
+ACC-1112,4,12,Defects resolved,1,0,2026-09-09
+ACC-1112,4,13,Customer sign-off received,1,0,2026-09-14
+ACC-1112,5,14,Cutover plan approved,1,0,2026-09-18
+ACC-1112,5,15,Production go-live,1,0,2026-09-22
+ACC-1113,0,0,Kickoff meeting held,1,0,2026-02-17
+ACC-1113,0,1,Success plan agreed,1,0,2026-02-18
+ACC-1113,0,2,Project team named,1,0,2026-02-20
+ACC-1113,1,3,Data extract received,1,0,2026-03-17
+ACC-1113,1,4,SSO configured,1,0,2026-04-11
+ACC-1113,1,5,API integration tested,1,0,2026-05-06
+ACC-1113,2,6,Workspace configured,1,0,2026-05-12
+ACC-1113,2,7,Workflows mapped,1,0,2026-05-17
+ACC-1113,2,8,Roles and permissions set,1,0,2026-05-23
+ACC-1113,3,9,Admin training delivered,1,0,2026-05-28
+ACC-1113,3,10,End-user training delivered,1,0,2026-06-01
+ACC-1113,4,11,UAT scripts shared,1,0,2026-06-06
+ACC-1113,4,12,Defects resolved,1,0,2026-06-12
+ACC-1113,4,13,Customer sign-off received,1,0,2026-06-17
+ACC-1113,5,14,Cutover plan approved,1,0,2026-06-21
+ACC-1113,5,15,Production go-live,1,0,2026-06-25
+ACC-1114,0,0,Kickoff meeting held,1,0,2026-07-26
+ACC-1114,0,1,Success plan agreed,1,0,2026-07-28
+ACC-1114,0,2,Project team named,1,0,2026-07-30
+ACC-1114,1,3,Data extract received,1,0,2026-08-05
+ACC-1114,1,4,SSO configured,1,0,2026-08-11
+ACC-1114,1,5,API integration tested,1,0,2026-08-17
+ACC-1114,2,6,Workspace configured,1,0,2026-08-23
+ACC-1114,2,7,Workflows mapped,1,0,2026-08-28
+ACC-1114,2,8,Roles and permissions set,1,0,2026-09-03
+ACC-1114,3,9,Admin training delivered,1,0,2026-09-08
+ACC-1114,3,10,End-user training delivered,1,0,2026-09-13
+ACC-1114,4,11,UAT scripts shared,1,0,2026-09-18
+ACC-1114,4,12,Defects resolved,1,0,2026-09-23
+ACC-1114,4,13,Customer sign-off received,1,0,2026-09-28
+ACC-1114,5,14,Cutover plan approved,1,0,2026-10-02
+ACC-1114,5,15,Production go-live,1,0,2026-10-05
+ACC-1115,0,0,Kickoff meeting held,1,0,2026-04-26
+ACC-1115,0,1,Success plan agreed,1,0,2026-04-30
+ACC-1115,0,2,Project team named,1,0,2026-05-03
+ACC-1115,1,3,Data extract received,1,0,2026-05-14
+ACC-1115,1,4,SSO configured,1,0,2026-05-25
+ACC-1115,1,5,API integration tested,1,0,2026-06-05
+ACC-1115,2,6,Workspace configured,1,0,2026-06-13
+ACC-1115,2,7,Workflows mapped,1,0,2026-06-20
+ACC-1115,2,8,Roles and permissions set,1,0,2026-06-28
+ACC-1115,3,9,Admin training delivered,1,0,2026-07-06
+ACC-1115,3,10,End-user training delivered,1,0,2026-07-14
+ACC-1115,4,11,UAT scripts shared,1,0,2026-07-22
+ACC-1115,4,12,Defects resolved,1,0,2026-07-30
+ACC-1115,4,13,Customer sign-off received,1,0,2026-08-07
+ACC-1115,5,14,Cutover plan approved,1,0,2026-08-13
+ACC-1115,5,15,Production go-live,1,0,2026-08-18
+ACC-1116,0,0,Kickoff meeting held,1,0,2026-06-24
+ACC-1116,0,1,Success plan agreed,1,0,2026-06-25
+ACC-1116,0,2,Project team named,1,0,2026-06-27
+ACC-1116,1,3,Data extract received,1,0,2026-07-03
+ACC-1116,1,4,SSO configured,1,0,2026-07-08
+ACC-1116,1,5,API integration tested,1,0,2026-07-14
+ACC-1116,2,6,Workspace configured,1,0,2026-07-19
+ACC-1116,2,7,Workflows mapped,1,0,2026-07-24
+ACC-1116,2,8,Roles and permissions set,1,0,2026-07-29
+ACC-1116,3,9,Admin training delivered,1,0,2026-08-03
+ACC-1116,3,10,End-user training delivered,1,0,2026-08-08
+ACC-1116,4,11,UAT scripts shared,1,0,2026-08-12
+ACC-1116,4,12,Defects resolved,1,0,2026-08-17
+ACC-1116,4,13,Customer sign-off received,1,0,2026-08-21
+ACC-1116,5,14,Cutover plan approved,1,0,2026-08-24
+ACC-1116,5,15,Production go-live,1,0,2026-08-27
+ACC-1117,0,0,Kickoff meeting held,1,0,2026-11-13
+ACC-1117,0,1,Success plan agreed,1,0,2026-11-15
+ACC-1117,0,2,Project team named,1,0,2026-11-17
+ACC-1117,1,3,Data extract received,1,0,2026-11-19
+ACC-1117,1,4,SSO configured,1,0,2026-11-22
+ACC-1117,1,5,API integration tested,0,0,2026-12-12
+ACC-1117,2,6,Workspace configured,0,0,2027-01-01
+ACC-1117,2,7,Workflows mapped,0,0,2027-01-01
+ACC-1117,2,8,Roles and permissions set,0,0,2027-01-01
+ACC-1117,3,9,Admin training delivered,0,0,2027-01-13
+ACC-1117,3,10,End-user training delivered,0,0,2027-01-13
+ACC-1117,4,11,UAT scripts shared,0,0,2027-01-31
+ACC-1117,4,12,Defects resolved,0,0,2027-01-31
+ACC-1117,4,13,Customer sign-off received,0,0,2027-01-31
+ACC-1117,5,14,Cutover plan approved,0,0,2027-02-09
+ACC-1117,5,15,Production go-live,0,0,2027-02-09
+ACC-1118,0,0,Kickoff meeting held,1,0,2026-03-05
+ACC-1118,0,1,Success plan agreed,1,0,2026-03-06
+ACC-1118,0,2,Project team named,1,0,2026-03-08
+ACC-1118,1,3,Data extract received,1,0,2026-03-15
+ACC-1118,1,4,SSO configured,1,0,2026-03-21
+ACC-1118,1,5,API integration tested,1,0,2026-03-28
+ACC-1118,2,6,Workspace configured,1,0,2026-04-03
+ACC-1118,2,7,Workflows mapped,1,0,2026-04-08
+ACC-1118,2,8,Roles and permissions set,1,0,2026-04-14
+ACC-1118,3,9,Admin training delivered,1,0,2026-04-19
+ACC-1118,3,10,End-user training delivered,1,0,2026-04-24
+ACC-1118,4,11,UAT scripts shared,1,0,2026-04-29
+ACC-1118,4,12,Defects resolved,1,0,2026-05-04
+ACC-1118,4,13,Customer sign-off received,1,0,2026-05-09
+ACC-1118,5,14,Cutover plan approved,1,0,2026-07-20
+ACC-1118,5,15,Production go-live,1,0,2026-09-29
+ACC-1119,0,0,Kickoff meeting held,1,0,2026-02-23
+ACC-1119,0,1,Success plan agreed,1,0,2026-02-24
+ACC-1119,0,2,Project team named,1,0,2026-02-25
+ACC-1119,1,3,Data extract received,1,0,2026-03-01
+ACC-1119,1,4,SSO configured,1,0,2026-03-04
+ACC-1119,1,5,API integration tested,1,0,2026-03-08
+ACC-1119,2,6,Workspace configured,1,0,2026-03-11
+ACC-1119,2,7,Workflows mapped,1,0,2026-03-15
+ACC-1119,2,8,Roles and permissions set,1,0,2026-03-18
+ACC-1119,3,9,Admin training delivered,1,0,2026-03-21
+ACC-1119,3,10,End-user training delivered,1,0,2026-03-23
+ACC-1119,4,11,UAT scripts shared,1,0,2026-03-26
+ACC-1119,4,12,Defects resolved,1,0,2026-03-29
+ACC-1119,4,13,Customer sign-off received,1,0,2026-04-01
+ACC-1119,5,14,Cutover plan approved,1,0,2026-04-04
+ACC-1119,5,15,Production go-live,1,0,2026-04-06
+ACC-1120,0,0,Kickoff meeting held,1,0,2026-10-28
+ACC-1120,0,1,Success plan agreed,1,0,2026-10-30
+ACC-1120,0,2,Project team named,1,0,2026-10-31
+ACC-1120,1,3,Data extract received,1,0,2026-11-04
+ACC-1120,1,4,SSO configured,1,0,2026-11-09
+ACC-1120,1,5,API integration tested,1,0,2026-11-13
+ACC-1120,2,6,Workspace configured,1,0,2026-11-17
+ACC-1120,2,7,Workflows mapped,1,0,2026-11-20
+ACC-1120,2,8,Roles and permissions set,1,0,2026-11-24
+ACC-1120,3,9,Admin training delivered,1,0,2026-11-24
+ACC-1120,3,10,End-user training delivered,0,0,2026-12-08
+ACC-1120,4,11,UAT scripts shared,0,0,2026-12-20
+ACC-1120,4,12,Defects resolved,0,0,2026-12-20
+ACC-1120,4,13,Customer sign-off received,0,0,2026-12-20
+ACC-1120,5,14,Cutover plan approved,0,0,2026-12-26
+ACC-1120,5,15,Production go-live,0,0,2026-12-26
+ACC-1121,0,0,Kickoff meeting held,1,0,2026-02-13
+ACC-1121,0,1,Success plan agreed,1,0,2026-02-15
+ACC-1121,0,2,Project team named,1,0,2026-02-16
+ACC-1121,1,3,Data extract received,1,0,2026-02-20
+ACC-1121,1,4,SSO configured,1,0,2026-02-25
+ACC-1121,1,5,API integration tested,1,0,2026-03-01
+ACC-1121,2,6,Workspace configured,1,0,2026-03-04
+ACC-1121,2,7,Workflows mapped,1,0,2026-03-08
+ACC-1121,2,8,Roles and permissions set,1,0,2026-03-11
+ACC-1121,3,9,Admin training delivered,1,0,2026-03-14
+ACC-1121,3,10,End-user training delivered,1,0,2026-03-17
+ACC-1121,4,11,UAT scripts shared,1,0,2026-03-20
+ACC-1121,4,12,Defects resolved,1,0,2026-03-22
+ACC-1121,4,13,Customer sign-off received,1,0,2026-03-25
+ACC-1121,5,14,Cutover plan approved,1,0,2026-03-28
+ACC-1121,5,15,Production go-live,1,0,2026-03-30
+ACC-1122,0,0,Kickoff meeting held,1,0,2026-11-16
+ACC-1122,0,1,Success plan agreed,1,0,2026-11-18
+ACC-1122,0,2,Project team named,1,0,2026-11-20
+ACC-1122,1,3,Data extract received,1,0,2026-11-22
+ACC-1122,1,4,SSO configured,0,0,2026-12-18
+ACC-1122,1,5,API integration tested,0,0,2026-12-18
+ACC-1122,2,6,Workspace configured,0,0,2027-01-08
+ACC-1122,2,7,Workflows mapped,0,0,2027-01-08
+ACC-1122,2,8,Roles and permissions set,0,0,2027-01-08
+ACC-1122,3,9,Admin training delivered,0,0,2027-01-20
+ACC-1122,3,10,End-user training delivered,0,0,2027-01-20
+ACC-1122,4,11,UAT scripts shared,0,0,2027-02-08
+ACC-1122,4,12,Defects resolved,0,0,2027-02-08
+ACC-1122,4,13,Customer sign-off received,0,0,2027-02-08
+ACC-1122,5,14,Cutover plan approved,0,0,2027-02-18
+ACC-1122,5,15,Production go-live,0,0,2027-02-18
+ACC-1123,0,0,Kickoff meeting held,1,0,2026-08-03
+ACC-1123,0,1,Success plan agreed,1,0,2026-08-05
+ACC-1123,0,2,Project team named,1,0,2026-08-07
+ACC-1123,1,3,Data extract received,1,0,2026-08-30
+ACC-1123,1,4,SSO configured,0,1,2026-08-22
+ACC-1123,1,5,API integration tested,0,0,2026-08-22
+ACC-1123,2,6,Workspace configured,0,0,2026-09-04
+ACC-1123,2,7,Workflows mapped,0,0,2026-09-04
+ACC-1123,2,8,Roles and permissions set,0,0,2026-09-04
+ACC-1123,3,9,Admin training delivered,0,0,2026-09-12
+ACC-1123,3,10,End-user training delivered,0,0,2026-09-12
+ACC-1123,4,11,UAT scripts shared,0,0,2026-09-24
+ACC-1123,4,12,Defects resolved,0,0,2026-09-24
+ACC-1123,4,13,Customer sign-off received,0,0,2026-09-24
+ACC-1123,5,14,Cutover plan approved,0,0,2026-09-30
+ACC-1123,5,15,Production go-live,0,0,2026-09-30
+ACC-1124,0,0,Kickoff meeting held,1,0,2026-10-02
+ACC-1124,0,1,Success plan agreed,1,0,2026-10-05
+ACC-1124,0,2,Project team named,1,0,2026-10-08
+ACC-1124,1,3,Data extract received,1,0,2026-10-19
+ACC-1124,1,4,SSO configured,1,0,2026-10-29
+ACC-1124,1,5,API integration tested,1,0,2026-11-09
+ACC-1124,2,6,Workspace configured,1,0,2026-11-13
+ACC-1124,2,7,Workflows mapped,1,0,2026-11-17
+ACC-1124,2,8,Roles and permissions set,0,0,2026-11-25
+ACC-1124,3,9,Admin training delivered,0,0,2026-12-08
+ACC-1124,3,10,End-user training delivered,0,0,2026-12-08
+ACC-1124,4,11,UAT scripts shared,0,0,2026-12-28
+ACC-1124,4,12,Defects resolved,0,0,2026-12-28
+ACC-1124,4,13,Customer sign-off received,0,0,2026-12-28
+ACC-1124,5,14,Cutover plan approved,0,0,2027-01-07
+ACC-1124,5,15,Production go-live,0,0,2027-01-07
+ACC-1125,0,0,Kickoff meeting held,1,0,2026-07-16
+ACC-1125,0,1,Success plan agreed,1,0,2026-07-17
+ACC-1125,0,2,Project team named,1,0,2026-07-19
+ACC-1125,1,3,Data extract received,1,0,2026-07-26
+ACC-1125,1,4,SSO configured,1,0,2026-08-02
+ACC-1125,1,5,API integration tested,1,0,2026-08-09
+ACC-1125,2,6,Workspace configured,1,0,2026-08-15
+ACC-1125,2,7,Workflows mapped,1,0,2026-08-20
+ACC-1125,2,8,Roles and permissions set,1,0,2026-08-26
+ACC-1125,3,9,Admin training delivered,1,0,2026-08-31
+ACC-1125,3,10,End-user training delivered,1,0,2026-09-05
+ACC-1125,4,11,UAT scripts shared,1,0,2026-09-10
+ACC-1125,4,12,Defects resolved,1,0,2026-09-14
+ACC-1125,4,13,Customer sign-off received,1,0,2026-09-19
+ACC-1125,5,14,Cutover plan approved,1,0,2026-09-22
+ACC-1125,5,15,Production go-live,1,0,2026-09-25
+ACC-1126,0,0,Kickoff meeting held,1,0,2026-09-09
+ACC-1126,0,1,Success plan agreed,1,0,2026-09-10
+ACC-1126,0,2,Project team named,1,0,2026-09-11
+ACC-1126,1,3,Data extract received,1,0,2026-09-15
+ACC-1126,1,4,SSO configured,1,0,2026-09-19
+ACC-1126,1,5,API integration tested,1,0,2026-09-23
+ACC-1126,2,6,Workspace configured,1,0,2026-09-27
+ACC-1126,2,7,Workflows mapped,1,0,2026-09-30
+ACC-1126,2,8,Roles and permissions set,1,0,2026-10-04
+ACC-1126,3,9,Admin training delivered,1,0,2026-10-07
+ACC-1126,3,10,End-user training delivered,1,0,2026-10-09
+ACC-1126,4,11,UAT scripts shared,1,0,2026-10-12
+ACC-1126,4,12,Defects resolved,1,0,2026-10-16
+ACC-1126,4,13,Customer sign-off received,1,0,2026-10-19
+ACC-1126,5,14,Cutover plan approved,1,0,2026-10-22
+ACC-1126,5,15,Production go-live,1,0,2026-10-24
+ACC-1127,0,0,Kickoff meeting held,1,0,2026-03-22
+ACC-1127,0,1,Success plan agreed,1,0,2026-03-24
+ACC-1127,0,2,Project team named,1,0,2026-03-27
+ACC-1127,1,3,Data extract received,1,0,2026-04-05
+ACC-1127,1,4,SSO configured,1,0,2026-04-15
+ACC-1127,1,5,API integration tested,1,0,2026-04-24
+ACC-1127,2,6,Workspace configured,1,0,2026-05-01
+ACC-1127,2,7,Workflows mapped,1,0,2026-05-09
+ACC-1127,2,8,Roles and permissions set,1,0,2026-05-16
+ACC-1127,3,9,Admin training delivered,1,0,2026-05-22
+ACC-1127,3,10,End-user training delivered,1,0,2026-05-28
+ACC-1127,4,11,UAT scripts shared,1,0,2026-06-04
+ACC-1127,4,12,Defects resolved,1,0,2026-06-12
+ACC-1127,4,13,Customer sign-off received,1,0,2026-06-19
+ACC-1127,5,14,Cutover plan approved,1,0,2026-06-24
+ACC-1127,5,15,Production go-live,1,0,2026-06-28
+ACC-1128,0,0,Kickoff meeting held,1,0,2026-01-19
+ACC-1128,0,1,Success plan agreed,1,0,2026-01-21
+ACC-1128,0,2,Project team named,1,0,2026-01-22
+ACC-1128,1,3,Data extract received,1,0,2026-01-26
+ACC-1128,1,4,SSO configured,1,0,2026-01-30
+ACC-1128,1,5,API integration tested,1,0,2026-02-03
+ACC-1128,2,6,Workspace configured,1,0,2026-02-06
+ACC-1128,2,7,Workflows mapped,1,0,2026-02-10
+ACC-1128,2,8,Roles and permissions set,1,0,2026-02-13
+ACC-1128,3,9,Admin training delivered,1,0,2026-02-16
+ACC-1128,3,10,End-user training delivered,1,0,2026-02-19
+ACC-1128,4,11,UAT scripts shared,1,0,2026-02-22
+ACC-1128,4,12,Defects resolved,1,0,2026-02-25
+ACC-1128,4,13,Customer sign-off received,1,0,2026-02-28
+ACC-1128,5,14,Cutover plan approved,1,0,2026-03-02
+ACC-1128,5,15,Production go-live,1,0,2026-03-04
+ACC-1129,0,0,Kickoff meeting held,1,0,2026-02-02
+ACC-1129,0,1,Success plan agreed,1,0,2026-02-03
+ACC-1129,0,2,Project team named,1,0,2026-02-05
+ACC-1129,1,3,Data extract received,1,0,2026-02-11
+ACC-1129,1,4,SSO configured,1,0,2026-02-18
+ACC-1129,1,5,API integration tested,1,0,2026-02-24
+ACC-1129,2,6,Workspace configured,1,0,2026-03-01
+ACC-1129,2,7,Workflows mapped,1,0,2026-03-07
+ACC-1129,2,8,Roles and permissions set,1,0,2026-03-12
+ACC-1129,3,9,Admin training delivered,1,0,2026-03-17
+ACC-1129,3,10,End-user training delivered,1,0,2026-03-21
+ACC-1129,4,11,UAT scripts shared,1,0,2026-03-26
+ACC-1129,4,12,Defects resolved,1,0,2026-03-31
+ACC-1129,4,13,Customer sign-off received,1,0,2026-04-05
+ACC-1129,5,14,Cutover plan approved,1,0,2026-04-09
+ACC-1129,5,15,Production go-live,1,0,2026-04-12
+ACC-1130,0,0,Kickoff meeting held,1,0,2026-11-09
+ACC-1130,0,1,Success plan agreed,1,0,2026-11-12
+ACC-1130,0,2,Project team named,1,0,2026-11-15
+ACC-1130,1,3,Data extract received,1,0,2026-11-18
+ACC-1130,1,4,SSO configured,0,0,2026-12-23
+ACC-1130,1,5,API integration tested,0,0,2026-12-23
+ACC-1130,2,6,Workspace configured,0,0,2027-01-21
+ACC-1130,2,7,Workflows mapped,0,0,2027-01-21
+ACC-1130,2,8,Roles and permissions set,0,0,2027-01-21
+ACC-1130,3,9,Admin training delivered,0,0,2027-02-07
+ACC-1130,3,10,End-user training delivered,0,0,2027-02-07
+ACC-1130,4,11,UAT scripts shared,0,0,2027-03-06
+ACC-1130,4,12,Defects resolved,0,0,2027-03-06
+ACC-1130,4,13,Customer sign-off received,0,0,2027-03-06
+ACC-1130,5,14,Cutover plan approved,0,0,2027-03-19
+ACC-1130,5,15,Production go-live,0,0,2027-03-19
+ACC-1131,0,0,Kickoff meeting held,1,0,2026-03-31
+ACC-1131,0,1,Success plan agreed,1,0,2026-04-03
+ACC-1131,0,2,Project team named,1,0,2026-04-06
+ACC-1131,1,3,Data extract received,1,0,2026-04-16
+ACC-1131,1,4,SSO configured,1,0,2026-04-27
+ACC-1131,1,5,API integration tested,1,0,2026-05-07
+ACC-1131,2,6,Workspace configured,1,0,2026-05-15
+ACC-1131,2,7,Workflows mapped,1,0,2026-05-23
+ACC-1131,2,8,Roles and permissions set,1,0,2026-05-31
+ACC-1131,3,9,Admin training delivered,1,0,2026-08-04
+ACC-1131,3,10,End-user training delivered,1,0,2026-10-08
+ACC-1131,4,11,UAT scripts shared,1,0,2026-10-15
+ACC-1131,4,12,Defects resolved,1,0,2026-10-22
+ACC-1131,4,13,Customer sign-off received,1,0,2026-10-29
+ACC-1131,5,14,Cutover plan approved,1,0,2026-11-04
+ACC-1131,5,15,Production go-live,1,0,2026-11-09
+ACC-1132,0,0,Kickoff meeting held,1,0,2026-04-09
+ACC-1132,0,1,Success plan agreed,1,0,2026-04-11
+ACC-1132,0,2,Project team named,1,0,2026-04-13
+ACC-1132,1,3,Data extract received,1,0,2026-04-19
+ACC-1132,1,4,SSO configured,1,0,2026-04-25
+ACC-1132,1,5,API integration tested,1,0,2026-05-01
+ACC-1132,2,6,Workspace configured,1,0,2026-05-06
+ACC-1132,2,7,Workflows mapped,1,0,2026-05-12
+ACC-1132,2,8,Roles and permissions set,1,0,2026-05-17
+ACC-1132,3,9,Admin training delivered,1,0,2026-05-22
+ACC-1132,3,10,End-user training delivered,1,0,2026-05-27
+ACC-1132,4,11,UAT scripts shared,1,0,2026-05-31
+ACC-1132,4,12,Defects resolved,1,0,2026-06-05
+ACC-1132,4,13,Customer sign-off received,1,0,2026-06-09
+ACC-1132,5,14,Cutover plan approved,1,0,2026-06-12
+ACC-1132,5,15,Production go-live,1,0,2026-06-15
+ACC-1133,0,0,Kickoff meeting held,1,0,2026-08-05
+ACC-1133,0,1,Success plan agreed,1,0,2026-08-08
+ACC-1133,0,2,Project team named,1,0,2026-08-10
+ACC-1133,1,3,Data extract received,1,0,2026-08-16
+ACC-1133,1,4,SSO configured,1,0,2026-08-23
+ACC-1133,1,5,API integration tested,1,0,2026-08-29
+ACC-1133,2,6,Workspace configured,1,0,2026-09-04
+ACC-1133,2,7,Workflows mapped,1,0,2026-09-11
+ACC-1133,2,8,Roles and permissions set,1,0,2026-09-17
+ACC-1133,3,9,Admin training delivered,1,0,2026-09-22
+ACC-1133,3,10,End-user training delivered,1,0,2026-09-26
+ACC-1133,4,11,UAT scripts shared,1,0,2026-10-02
+ACC-1133,4,12,Defects resolved,1,0,2026-10-07
+ACC-1133,4,13,Customer sign-off received,1,0,2026-10-13
+ACC-1133,5,14,Cutover plan approved,1,0,2026-10-17
+ACC-1133,5,15,Production go-live,1,0,2026-10-21
+ACC-1134,0,0,Kickoff meeting held,1,0,2026-11-09
+ACC-1134,0,1,Success plan agreed,1,0,2026-11-11
+ACC-1134,0,2,Project team named,1,0,2026-11-13
+ACC-1134,1,3,Data extract received,1,0,2026-11-16
+ACC-1134,1,4,SSO configured,1,0,2026-11-19
+ACC-1134,1,5,API integration tested,0,0,2026-12-09
+ACC-1134,2,6,Workspace configured,0,0,2026-12-29
+ACC-1134,2,7,Workflows mapped,0,0,2026-12-29
+ACC-1134,2,8,Roles and permissions set,0,0,2026-12-29
+ACC-1134,3,9,Admin training delivered,0,0,2027-01-10
+ACC-1134,3,10,End-user training delivered,0,0,2027-01-10
+ACC-1134,4,11,UAT scripts shared,0,0,2027-01-29
+ACC-1134,4,12,Defects resolved,0,0,2027-01-29
+ACC-1134,4,13,Customer sign-off received,0,0,2027-01-29
+ACC-1134,5,14,Cutover plan approved,0,0,2027-02-07
+ACC-1134,5,15,Production go-live,0,0,2027-02-07
+ACC-1135,0,0,Kickoff meeting held,1,0,2026-07-17
+ACC-1135,0,1,Success plan agreed,1,0,2026-07-19
+ACC-1135,0,2,Project team named,1,0,2026-07-22
+ACC-1135,1,3,Data extract received,1,0,2026-07-31
+ACC-1135,1,4,SSO configured,1,0,2026-08-09
+ACC-1135,1,5,API integration tested,1,0,2026-08-18
+ACC-1135,2,6,Workspace configured,1,0,2026-08-27
+ACC-1135,2,7,Workflows mapped,1,0,2026-09-04
+ACC-1135,2,8,Roles and permissions set,1,0,2026-09-13
+ACC-1135,3,9,Admin training delivered,1,0,2026-09-21
+ACC-1135,3,10,End-user training delivered,1,0,2026-09-28
+ACC-1135,4,11,UAT scripts shared,1,0,2026-10-05
+ACC-1135,4,12,Defects resolved,1,0,2026-10-13
+ACC-1135,4,13,Customer sign-off received,1,0,2026-10-20
+ACC-1135,5,14,Cutover plan approved,1,0,2026-10-25
+ACC-1135,5,15,Production go-live,1,0,2026-10-30
+ACC-1136,0,0,Kickoff meeting held,1,0,2026-08-27
+ACC-1136,0,1,Success plan agreed,1,0,2026-08-29
+ACC-1136,0,2,Project team named,1,0,2026-08-31
+ACC-1136,1,3,Data extract received,0,1,2026-09-15
+ACC-1136,1,4,SSO configured,0,0,2026-09-15
+ACC-1136,1,5,API integration tested,0,0,2026-09-15
+ACC-1136,2,6,Workspace configured,0,0,2026-09-28
+ACC-1136,2,7,Workflows mapped,0,0,2026-09-28
+ACC-1136,2,8,Roles and permissions set,0,0,2026-09-28
+ACC-1136,3,9,Admin training delivered,0,0,2026-10-06
+ACC-1136,3,10,End-user training delivered,0,0,2026-10-06
+ACC-1136,4,11,UAT scripts shared,0,0,2026-10-18
+ACC-1136,4,12,Defects resolved,0,0,2026-10-18
+ACC-1136,4,13,Customer sign-off received,0,0,2026-10-18
+ACC-1136,5,14,Cutover plan approved,0,0,2026-10-24
+ACC-1136,5,15,Production go-live,0,0,2026-10-24
+ACC-1137,0,0,Kickoff meeting held,1,0,2026-09-26
+ACC-1137,0,1,Success plan agreed,1,0,2026-09-28
+ACC-1137,0,2,Project team named,1,0,2026-09-30
+ACC-1137,1,3,Data extract received,1,0,2026-10-06
+ACC-1137,1,4,SSO configured,1,0,2026-10-11
+ACC-1137,1,5,API integration tested,1,0,2026-10-17
+ACC-1137,2,6,Workspace configured,1,0,2026-10-22
+ACC-1137,2,7,Workflows mapped,1,0,2026-10-26
+ACC-1137,2,8,Roles and permissions set,1,0,2026-10-31
+ACC-1137,3,9,Admin training delivered,0,0,2026-11-03
+ACC-1137,3,10,End-user training delivered,0,1,2026-11-03
+ACC-1137,4,11,UAT scripts shared,0,0,2026-11-14
+ACC-1137,4,12,Defects resolved,0,0,2026-11-14
+ACC-1137,4,13,Customer sign-off received,0,0,2026-11-14
+ACC-1137,5,14,Cutover plan approved,0,0,2026-11-20
+ACC-1137,5,15,Production go-live,0,0,2026-11-20
+ACC-1138,0,0,Kickoff meeting held,1,0,2026-09-16
+ACC-1138,0,1,Success plan agreed,1,0,2026-09-18
+ACC-1138,0,2,Project team named,1,0,2026-09-21
+ACC-1138,1,3,Data extract received,1,0,2026-09-29
+ACC-1138,1,4,SSO configured,1,0,2026-10-08
+ACC-1138,1,5,API integration tested,1,0,2026-10-16
+ACC-1138,2,6,Workspace configured,1,0,2026-10-24
+ACC-1138,2,7,Workflows mapped,1,0,2026-10-31
+ACC-1138,2,8,Roles and permissions set,1,0,2026-11-08
+ACC-1138,3,9,Admin training delivered,1,0,2026-11-15
+ACC-1138,3,10,End-user training delivered,1,0,2026-11-21
+ACC-1138,4,11,UAT scripts shared,1,0,2026-11-22
+ACC-1138,4,12,Defects resolved,0,0,2027-01-13
+ACC-1138,4,13,Customer sign-off received,0,0,2027-01-13
+ACC-1138,5,14,Cutover plan approved,0,0,2027-01-27
+ACC-1138,5,15,Production go-live,0,0,2027-01-27
+ACC-1139,0,0,Kickoff meeting held,1,0,2026-03-24
+ACC-1139,0,1,Success plan agreed,1,0,2026-03-26
+ACC-1139,0,2,Project team named,1,0,2026-03-28
+ACC-1139,1,3,Data extract received,1,0,2026-04-03
+ACC-1139,1,4,SSO configured,1,0,2026-04-10
+ACC-1139,1,5,API integration tested,1,0,2026-04-16
+ACC-1139,2,6,Workspace configured,1,0,2026-04-21
+ACC-1139,2,7,Workflows mapped,1,0,2026-04-27
+ACC-1139,2,8,Roles and permissions set,1,0,2026-05-02
+ACC-1139,3,9,Admin training delivered,1,0,2026-05-07
+ACC-1139,3,10,End-user training delivered,1,0,2026-05-11
+ACC-1139,4,11,UAT scripts shared,1,0,2026-05-16
+ACC-1139,4,12,Defects resolved,1,0,2026-05-21
+ACC-1139,4,13,Customer sign-off received,1,0,2026-05-26
+ACC-1139,5,14,Cutover plan approved,1,0,2026-05-30
+ACC-1139,5,15,Production go-live,1,0,2026-06-03
+ACC-1140,0,0,Kickoff meeting held,1,0,2026-10-21
+ACC-1140,0,1,Success plan agreed,1,0,2026-10-23
+ACC-1140,0,2,Project team named,1,0,2026-10-24
+ACC-1140,1,3,Data extract received,1,0,2026-10-29
+ACC-1140,1,4,SSO configured,1,0,2026-11-02
+ACC-1140,1,5,API integration tested,1,0,2026-11-07
+ACC-1140,2,6,Workspace configured,1,0,2026-11-10
+ACC-1140,2,7,Workflows mapped,1,0,2026-11-13
+ACC-1140,2,8,Roles and permissions set,1,0,2026-11-16
+ACC-1140,3,9,Admin training delivered,1,0,2026-11-20
+ACC-1140,3,10,End-user training delivered,1,0,2026-11-23
+ACC-1140,4,11,UAT scripts shared,0,0,2026-12-13
+ACC-1140,4,12,Defects resolved,0,0,2026-12-13
+ACC-1140,4,13,Customer sign-off received,0,1,2026-12-13
+ACC-1140,5,14,Cutover plan approved,0,0,2026-12-19
+ACC-1140,5,15,Production go-live,0,0,2026-12-19
+ACC-1141,0,0,Kickoff meeting held,1,0,2026-10-01
+ACC-1141,0,1,Success plan agreed,1,0,2026-10-04
+ACC-1141,0,2,Project team named,1,0,2026-10-08
+ACC-1141,1,3,Data extract received,1,0,2026-10-19
+ACC-1141,1,4,SSO configured,1,0,2026-10-30
+ACC-1141,1,5,API integration tested,1,0,2026-11-10
+ACC-1141,2,6,Workspace configured,1,0,2026-11-14
+ACC-1141,2,7,Workflows mapped,1,0,2026-11-18
+ACC-1141,2,8,Roles and permissions set,0,0,2026-12-21
+ACC-1141,3,9,Admin training delivered,0,0,2027-01-09
+ACC-1141,3,10,End-user training delivered,0,0,2027-01-09
+ACC-1141,4,11,UAT scripts shared,0,0,2027-02-08
+ACC-1141,4,12,Defects resolved,0,0,2027-02-08
+ACC-1141,4,13,Customer sign-off received,0,0,2027-02-08
+ACC-1141,5,14,Cutover plan approved,0,0,2027-02-23
+ACC-1141,5,15,Production go-live,0,0,2027-02-23
+ACC-1142,0,0,Kickoff meeting held,1,0,2026-05-03
+ACC-1142,0,1,Success plan agreed,1,0,2026-05-05
+ACC-1142,0,2,Project team named,1,0,2026-05-07
+ACC-1142,1,3,Data extract received,1,0,2026-05-14
+ACC-1142,1,4,SSO configured,1,0,2026-05-21
+ACC-1142,1,5,API integration tested,1,0,2026-05-28
+ACC-1142,2,6,Workspace configured,1,0,2026-06-03
+ACC-1142,2,7,Workflows mapped,1,0,2026-06-08
+ACC-1142,2,8,Roles and permissions set,1,0,2026-06-14
+ACC-1142,3,9,Admin training delivered,1,0,2026-06-19
+ACC-1142,3,10,End-user training delivered,1,0,2026-06-24
+ACC-1142,4,11,UAT scripts shared,1,0,2026-06-29
+ACC-1142,4,12,Defects resolved,1,0,2026-07-03
+ACC-1142,4,13,Customer sign-off received,1,0,2026-07-08
+ACC-1142,5,14,Cutover plan approved,1,0,2026-07-12
+ACC-1142,5,15,Production go-live,1,0,2026-07-16
+ACC-1143,0,0,Kickoff meeting held,1,0,2026-07-18
+ACC-1143,0,1,Success plan agreed,1,0,2026-07-20
+ACC-1143,0,2,Project team named,1,0,2026-07-21
+ACC-1143,1,3,Data extract received,1,0,2026-07-26
+ACC-1143,1,4,SSO configured,1,0,2026-07-30
+ACC-1143,1,5,API integration tested,1,0,2026-08-04
+ACC-1143,2,6,Workspace configured,1,0,2026-08-08
+ACC-1143,2,7,Workflows mapped,1,0,2026-08-13
+ACC-1143,2,8,Roles and permissions set,1,0,2026-08-17
+ACC-1143,3,9,Admin training delivered,1,0,2026-08-21
+ACC-1143,3,10,End-user training delivered,1,0,2026-08-24
+ACC-1143,4,11,UAT scripts shared,1,0,2026-08-28
+ACC-1143,4,12,Defects resolved,1,0,2026-09-01
+ACC-1143,4,13,Customer sign-off received,1,0,2026-09-05
+ACC-1143,5,14,Cutover plan approved,1,0,2026-09-08
+ACC-1143,5,15,Production go-live,1,0,2026-09-10
+ACC-1144,0,0,Kickoff meeting held,1,0,2026-09-23
+ACC-1144,0,1,Success plan agreed,1,0,2026-09-25
+ACC-1144,0,2,Project team named,1,0,2026-09-26
+ACC-1144,1,3,Data extract received,1,0,2026-10-01
+ACC-1144,1,4,SSO configured,1,0,2026-10-06
+ACC-1144,1,5,API integration tested,1,0,2026-10-11
+ACC-1144,2,6,Workspace configured,1,0,2026-10-16
+ACC-1144,2,7,Workflows mapped,1,0,2026-10-20
+ACC-1144,2,8,Roles and permissions set,1,0,2026-10-25
+ACC-1144,3,9,Admin training delivered,1,0,2026-10-29
+ACC-1144,3,10,End-user training delivered,1,0,2026-11-02
+ACC-1144,4,11,UAT scripts shared,1,0,2026-11-06
+ACC-1144,4,12,Defects resolved,1,0,2026-11-09
+ACC-1144,4,13,Customer sign-off received,1,0,2026-11-13
+ACC-1144,5,14,Cutover plan approved,1,0,2026-11-17
+ACC-1144,5,15,Production go-live,1,0,2026-11-20
+ACC-1145,0,0,Kickoff meeting held,1,0,2026-05-24
+ACC-1145,0,1,Success plan agreed,1,0,2026-05-25
+ACC-1145,0,2,Project team named,1,0,2026-05-26
+ACC-1145,1,3,Data extract received,1,0,2026-05-30
+ACC-1145,1,4,SSO configured,1,0,2026-06-02
+ACC-1145,1,5,API integration tested,1,0,2026-06-06
+ACC-1145,2,6,Workspace configured,1,0,2026-06-09
+ACC-1145,2,7,Workflows mapped,1,0,2026-06-12
+ACC-1145,2,8,Roles and permissions set,1,0,2026-06-15
+ACC-1145,3,9,Admin training delivered,1,0,2026-06-18
+ACC-1145,3,10,End-user training delivered,1,0,2026-06-21
+ACC-1145,4,11,UAT scripts shared,1,0,2026-06-24
+ACC-1145,4,12,Defects resolved,1,0,2026-06-26
+ACC-1145,4,13,Customer sign-off received,1,0,2026-06-29
+ACC-1145,5,14,Cutover plan approved,1,0,2026-07-01
+ACC-1145,5,15,Production go-live,1,0,2026-07-03
+ACC-1146,0,0,Kickoff meeting held,1,0,2026-09-03
+ACC-1146,0,1,Success plan agreed,1,0,2026-09-04
+ACC-1146,0,2,Project team named,1,0,2026-09-05
+ACC-1146,1,3,Data extract received,1,0,2026-09-09
+ACC-1146,1,4,SSO configured,1,0,2026-09-12
+ACC-1146,1,5,API integration tested,1,0,2026-09-16
+ACC-1146,2,6,Workspace configured,1,0,2026-09-19
+ACC-1146,2,7,Workflows mapped,1,0,2026-09-22
+ACC-1146,2,8,Roles and permissions set,1,0,2026-09-25
+ACC-1146,3,9,Admin training delivered,1,0,2026-09-28
+ACC-1146,3,10,End-user training delivered,1,0,2026-10-01
+ACC-1146,4,11,UAT scripts shared,1,0,2026-10-04
+ACC-1146,4,12,Defects resolved,1,0,2026-10-08
+ACC-1146,4,13,Customer sign-off received,1,0,2026-10-11
+ACC-1146,5,14,Cutover plan approved,1,0,2026-10-13
+ACC-1146,5,15,Production go-live,1,0,2026-10-15
+ACC-1147,0,0,Kickoff meeting held,1,0,2026-06-23
+ACC-1147,0,1,Success plan agreed,1,0,2026-06-26
+ACC-1147,0,2,Project team named,1,0,2026-06-29
+ACC-1147,1,3,Data extract received,1,0,2026-07-08
+ACC-1147,1,4,SSO configured,1,0,2026-07-16
+ACC-1147,1,5,API integration tested,1,0,2026-07-25
+ACC-1147,2,6,Workspace configured,1,0,2026-08-01
+ACC-1147,2,7,Workflows mapped,1,0,2026-08-08
+ACC-1147,2,8,Roles and permissions set,1,0,2026-08-15
+ACC-1147,3,9,Admin training delivered,1,0,2026-09-15
+ACC-1147,3,10,End-user training delivered,0,1,2026-09-30
+ACC-1147,4,11,UAT scripts shared,0,0,2026-10-29
+ACC-1147,4,12,Defects resolved,0,0,2026-10-29
+ACC-1147,4,13,Customer sign-off received,0,0,2026-10-29
+ACC-1147,5,14,Cutover plan approved,0,0,2026-11-13
+ACC-1147,5,15,Production go-live,0,0,2026-11-13
+ACC-1148,0,0,Kickoff meeting held,1,0,2026-09-12
+ACC-1148,0,1,Success plan agreed,1,0,2026-09-14
+ACC-1148,0,2,Project team named,1,0,2026-09-17
+ACC-1148,1,3,Data extract received,1,0,2026-09-27
+ACC-1148,1,4,SSO configured,1,0,2026-10-06
+ACC-1148,1,5,API integration tested,1,0,2026-10-16
+ACC-1148,2,6,Workspace configured,1,0,2026-10-24
+ACC-1148,2,7,Workflows mapped,1,0,2026-11-01
+ACC-1148,2,8,Roles and permissions set,1,0,2026-11-09
+ACC-1148,3,9,Admin training delivered,1,0,2026-11-16
+ACC-1148,3,10,End-user training delivered,1,0,2026-11-23
+ACC-1148,4,11,UAT scripts shared,1,0,2026-11-24
+ACC-1148,4,12,Defects resolved,0,0,2027-01-13
+ACC-1148,4,13,Customer sign-off received,0,0,2027-01-13
+ACC-1148,5,14,Cutover plan approved,0,0,2027-01-27
+ACC-1148,5,15,Production go-live,0,0,2027-01-27
+ACC-1149,0,0,Kickoff meeting held,1,0,2026-01-12
+ACC-1149,0,1,Success plan agreed,1,0,2026-01-14
+ACC-1149,0,2,Project team named,1,0,2026-01-16
+ACC-1149,1,3,Data extract received,1,0,2026-03-03
+ACC-1149,1,4,SSO configured,1,0,2026-04-18
+ACC-1149,1,5,API integration tested,1,0,2026-06-03
+ACC-1149,2,6,Workspace configured,1,0,2026-06-09
+ACC-1149,2,7,Workflows mapped,1,0,2026-06-14
+ACC-1149,2,8,Roles and permissions set,1,0,2026-06-20
+ACC-1149,3,9,Admin training delivered,1,0,2026-06-25
+ACC-1149,3,10,End-user training delivered,1,0,2026-06-29
+ACC-1149,4,11,UAT scripts shared,1,0,2026-07-04
+ACC-1149,4,12,Defects resolved,1,0,2026-07-08
+ACC-1149,4,13,Customer sign-off received,1,0,2026-07-13
+ACC-1149,5,14,Cutover plan approved,1,0,2026-07-17
+ACC-1149,5,15,Production go-live,1,0,2026-07-21
+ACC-1150,0,0,Kickoff meeting held,1,0,2026-09-07
+ACC-1150,0,1,Success plan agreed,1,0,2026-09-09
+ACC-1150,0,2,Project team named,1,0,2026-09-11
+ACC-1150,1,3,Data extract received,1,0,2026-09-18
+ACC-1150,1,4,SSO configured,1,0,2026-09-25
+ACC-1150,1,5,API integration tested,1,0,2026-10-02
+ACC-1150,2,6,Workspace configured,1,0,2026-10-07
+ACC-1150,2,7,Workflows mapped,1,0,2026-10-12
+ACC-1150,2,8,Roles and permissions set,1,0,2026-10-17
+ACC-1150,3,9,Admin training delivered,1,0,2026-10-21
+ACC-1150,3,10,End-user training delivered,1,0,2026-10-25
+ACC-1150,4,11,UAT scripts shared,1,0,2026-10-29
+ACC-1150,4,12,Defects resolved,1,0,2026-11-03
+ACC-1150,4,13,Customer sign-off received,1,0,2026-11-07
+ACC-1150,5,14,Cutover plan approved,1,0,2026-11-11
+ACC-1150,5,15,Production go-live,1,0,2026-11-14
+ACC-1151,0,0,Kickoff meeting held,1,0,2026-11-19
+ACC-1151,0,1,Success plan agreed,1,0,2026-11-23
+ACC-1151,0,2,Project team named,1,0,2026-11-28
+ACC-1151,1,3,Data extract received,0,0,2027-01-04
+ACC-1151,1,4,SSO configured,0,0,2027-01-04
+ACC-1151,1,5,API integration tested,0,0,2027-01-04
+ACC-1151,2,6,Workspace configured,0,0,2027-02-05
+ACC-1151,2,7,Workflows mapped,0,0,2027-02-05
+ACC-1151,2,8,Roles and permissions set,0,0,2027-02-05
+ACC-1151,3,9,Admin training delivered,0,0,2027-02-24
+ACC-1151,3,10,End-user training delivered,0,0,2027-02-24
+ACC-1151,4,11,UAT scripts shared,0,0,2027-03-25
+ACC-1151,4,12,Defects resolved,0,0,2027-03-25
+ACC-1151,4,13,Customer sign-off received,0,0,2027-03-25
+ACC-1151,5,14,Cutover plan approved,0,0,2027-04-09
+ACC-1151,5,15,Production go-live,0,0,2027-04-09
+ACC-1152,0,0,Kickoff meeting held,1,0,2026-09-21
+ACC-1152,0,1,Success plan agreed,1,0,2026-09-23
+ACC-1152,0,2,Project team named,1,0,2026-09-24
+ACC-1152,1,3,Data extract received,1,0,2026-09-29
+ACC-1152,1,4,SSO configured,1,0,2026-10-03
+ACC-1152,1,5,API integration tested,1,0,2026-10-08
+ACC-1152,2,6,Workspace configured,1,0,2026-10-12
+ACC-1152,2,7,Workflows mapped,1,0,2026-10-16
+ACC-1152,2,8,Roles and permissions set,1,0,2026-10-20
+ACC-1152,3,9,Admin training delivered,1,0,2026-10-24
+ACC-1152,3,10,End-user training delivered,1,0,2026-10-27
+ACC-1152,4,11,UAT scripts shared,1,0,2026-10-31
+ACC-1152,4,12,Defects resolved,1,0,2026-11-03
+ACC-1152,4,13,Customer sign-off received,1,0,2026-11-07
+ACC-1152,5,14,Cutover plan approved,1,0,2026-11-10
+ACC-1152,5,15,Production go-live,1,0,2026-11-12
+ACC-1153,0,0,Kickoff meeting held,1,0,2026-11-21
+ACC-1153,0,1,Success plan agreed,1,0,2026-11-23
+ACC-1153,0,2,Project team named,1,0,2026-11-24
+ACC-1153,1,3,Data extract received,1,0,2026-11-24
+ACC-1153,1,4,SSO configured,0,0,2026-12-09
+ACC-1153,1,5,API integration tested,0,0,2026-12-09
+ACC-1153,2,6,Workspace configured,0,0,2026-12-21
+ACC-1153,2,7,Workflows mapped,0,0,2026-12-21
+ACC-1153,2,8,Roles and permissions set,0,0,2026-12-21
+ACC-1153,3,9,Admin training delivered,0,0,2026-12-28
+ACC-1153,3,10,End-user training delivered,0,0,2026-12-28
+ACC-1153,4,11,UAT scripts shared,0,0,2027-01-08
+ACC-1153,4,12,Defects resolved,0,0,2027-01-08
+ACC-1153,4,13,Customer sign-off received,0,0,2027-01-08
+ACC-1153,5,14,Cutover plan approved,0,0,2027-01-14
+ACC-1153,5,15,Production go-live,0,0,2027-01-14
+ACC-1154,0,0,Kickoff meeting held,1,0,2026-10-09
+ACC-1154,0,1,Success plan agreed,1,0,2026-10-11
+ACC-1154,0,2,Project team named,1,0,2026-10-13
+ACC-1154,1,3,Data extract received,1,0,2026-10-19
+ACC-1154,1,4,SSO configured,1,0,2026-10-26
+ACC-1154,1,5,API integration tested,1,0,2026-11-01
+ACC-1154,2,6,Workspace configured,1,0,2026-11-06
+ACC-1154,2,7,Workflows mapped,1,0,2026-11-10
+ACC-1154,2,8,Roles and permissions set,1,0,2026-11-15
+ACC-1154,3,9,Admin training delivered,1,0,2026-11-20
+ACC-1154,3,10,End-user training delivered,1,0,2026-11-24
+ACC-1154,4,11,UAT scripts shared,1,0,2026-11-25
+ACC-1154,4,12,Defects resolved,0,0,2026-12-03
+ACC-1154,4,13,Customer sign-off received,0,0,2026-12-03
+ACC-1154,5,14,Cutover plan approved,0,0,2026-12-09
+ACC-1154,5,15,Production go-live,0,0,2026-12-09
+ACC-1155,0,0,Kickoff meeting held,1,0,2026-02-08
+ACC-1155,0,1,Success plan agreed,1,0,2026-02-11
+ACC-1155,0,2,Project team named,1,0,2026-02-15
+ACC-1155,1,3,Data extract received,1,0,2026-02-26
+ACC-1155,1,4,SSO configured,1,0,2026-03-08
+ACC-1155,1,5,API integration tested,1,0,2026-03-19
+ACC-1155,2,6,Workspace configured,1,0,2026-03-29
+ACC-1155,2,7,Workflows mapped,1,0,2026-04-07
+ACC-1155,2,8,Roles and permissions set,1,0,2026-04-17
+ACC-1155,3,9,Admin training delivered,1,0,2026-04-26
+ACC-1155,3,10,End-user training delivered,1,0,2026-05-04
+ACC-1155,4,11,UAT scripts shared,1,0,2026-05-13
+ACC-1155,4,12,Defects resolved,1,0,2026-05-22
+ACC-1155,4,13,Customer sign-off received,1,0,2026-05-31
+ACC-1155,5,14,Cutover plan approved,1,0,2026-06-06
+ACC-1155,5,15,Production go-live,1,0,2026-06-12
+ACC-1156,0,0,Kickoff meeting held,1,0,2026-10-18
+ACC-1156,0,1,Success plan agreed,1,0,2026-10-20
+ACC-1156,0,2,Project team named,1,0,2026-10-22
+ACC-1156,1,3,Data extract received,1,0,2026-10-29
+ACC-1156,1,4,SSO configured,1,0,2026-11-04
+ACC-1156,1,5,API integration tested,1,0,2026-11-11
+ACC-1156,2,6,Workspace configured,1,0,2026-11-16
+ACC-1156,2,7,Workflows mapped,1,0,2026-11-22
+ACC-1156,2,8,Roles and permissions set,1,0,2026-11-27
+ACC-1156,3,9,Admin training delivered,0,0,2026-12-15
+ACC-1156,3,10,End-user training delivered,0,0,2026-12-15
+ACC-1156,4,11,UAT scripts shared,0,0,2027-01-01
+ACC-1156,4,12,Defects resolved,0,0,2027-01-01
+ACC-1156,4,13,Customer sign-off received,0,0,2027-01-01
+ACC-1156,5,14,Cutover plan approved,0,0,2027-01-10
+ACC-1156,5,15,Production go-live,0,0,2027-01-10
+ACC-1157,0,0,Kickoff meeting held,1,0,2026-05-29
+ACC-1157,0,1,Success plan agreed,1,0,2026-05-30
+ACC-1157,0,2,Project team named,1,0,2026-05-31
+ACC-1157,1,3,Data extract received,1,0,2026-06-04
+ACC-1157,1,4,SSO configured,1,0,2026-06-09
+ACC-1157,1,5,API integration tested,1,0,2026-06-13
+ACC-1157,2,6,Workspace configured,1,0,2026-06-16
+ACC-1157,2,7,Workflows mapped,1,0,2026-06-20
+ACC-1157,2,8,Roles and permissions set,1,0,2026-06-23
+ACC-1157,3,9,Admin training delivered,1,0,2026-06-26
+ACC-1157,3,10,End-user training delivered,1,0,2026-06-29
+ACC-1157,4,11,UAT scripts shared,1,0,2026-07-02
+ACC-1157,4,12,Defects resolved,1,0,2026-07-04
+ACC-1157,4,13,Customer sign-off received,1,0,2026-07-07
+ACC-1157,5,14,Cutover plan approved,1,0,2026-07-10
+ACC-1157,5,15,Production go-live,1,0,2026-07-12
+ACC-1158,0,0,Kickoff meeting held,1,0,2026-04-07
+ACC-1158,0,1,Success plan agreed,1,0,2026-04-08
+ACC-1158,0,2,Project team named,1,0,2026-04-09
+ACC-1158,1,3,Data extract received,1,0,2026-04-12
+ACC-1158,1,4,SSO configured,1,0,2026-04-16
+ACC-1158,1,5,API integration tested,1,0,2026-04-19
+ACC-1158,2,6,Workspace configured,1,0,2026-04-22
+ACC-1158,2,7,Workflows mapped,1,0,2026-04-24
+ACC-1158,2,8,Roles and permissions set,1,0,2026-04-27
+ACC-1158,3,9,Admin training delivered,1,0,2026-04-30
+ACC-1158,3,10,End-user training delivered,1,0,2026-05-02
+ACC-1158,4,11,UAT scripts shared,1,0,2026-05-05
+ACC-1158,4,12,Defects resolved,1,0,2026-05-07
+ACC-1158,4,13,Customer sign-off received,1,0,2026-05-10
+ACC-1158,5,14,Cutover plan approved,1,0,2026-05-12
+ACC-1158,5,15,Production go-live,1,0,2026-05-14
+ACC-1159,0,0,Kickoff meeting held,1,0,2026-10-13
+ACC-1159,0,1,Success plan agreed,1,0,2026-10-15
+ACC-1159,0,2,Project team named,1,0,2026-10-17
+ACC-1159,1,3,Data extract received,1,0,2026-10-22
+ACC-1159,1,4,SSO configured,1,0,2026-10-28
+ACC-1159,1,5,API integration tested,1,0,2026-11-02
+ACC-1159,2,6,Workspace configured,1,0,2026-11-06
+ACC-1159,2,7,Workflows mapped,1,0,2026-11-11
+ACC-1159,2,8,Roles and permissions set,1,0,2026-11-15
+ACC-1159,3,9,Admin training delivered,0,0,2026-11-22
+ACC-1159,3,10,End-user training delivered,0,1,2026-11-22
+ACC-1159,4,11,UAT scripts shared,0,0,2026-12-04
+ACC-1159,4,12,Defects resolved,0,0,2026-12-04
+ACC-1159,4,13,Customer sign-off received,0,0,2026-12-04
+ACC-1159,5,14,Cutover plan approved,0,0,2026-12-10
+ACC-1159,5,15,Production go-live,0,0,2026-12-10
+ACC-1160,0,0,Kickoff meeting held,1,0,2026-09-22
+ACC-1160,0,1,Success plan agreed,1,0,2026-09-24
+ACC-1160,0,2,Project team named,1,0,2026-09-26
+ACC-1160,1,3,Data extract received,1,0,2026-10-11
+ACC-1160,1,4,SSO configured,0,1,2026-10-21
+ACC-1160,1,5,API integration tested,0,0,2026-10-21
+ACC-1160,2,6,Workspace configured,0,0,2026-11-09
+ACC-1160,2,7,Workflows mapped,0,0,2026-11-09
+ACC-1160,2,8,Roles and permissions set,0,0,2026-11-09
+ACC-1160,3,9,Admin training delivered,0,0,2026-11-20
+ACC-1160,3,10,End-user training delivered,0,0,2026-11-20
+ACC-1160,4,11,UAT scripts shared,0,0,2026-12-08
+ACC-1160,4,12,Defects resolved,0,0,2026-12-08
+ACC-1160,4,13,Customer sign-off received,0,0,2026-12-08
+ACC-1160,5,14,Cutover plan approved,0,0,2026-12-17
+ACC-1160,5,15,Production go-live,0,0,2026-12-17
+ACC-1161,0,0,Kickoff meeting held,1,0,2026-07-23
+ACC-1161,0,1,Success plan agreed,1,0,2026-07-26
+ACC-1161,0,2,Project team named,1,0,2026-07-28
+ACC-1161,1,3,Data extract received,1,0,2026-08-04
+ACC-1161,1,4,SSO configured,1,0,2026-08-12
+ACC-1161,1,5,API integration tested,1,0,2026-08-19
+ACC-1161,2,6,Workspace configured,1,0,2026-09-09
+ACC-1161,2,7,Workflows mapped,0,1,2026-09-14
+ACC-1161,2,8,Roles and permissions set,0,0,2026-09-14
+ACC-1161,3,9,Admin training delivered,0,0,2026-09-26
+ACC-1161,3,10,End-user training delivered,0,0,2026-09-26
+ACC-1161,4,11,UAT scripts shared,0,0,2026-10-15
+ACC-1161,4,12,Defects resolved,0,0,2026-10-15
+ACC-1161,4,13,Customer sign-off received,0,0,2026-10-15
+ACC-1161,5,14,Cutover plan approved,0,0,2026-10-25
+ACC-1161,5,15,Production go-live,0,0,2026-10-25
+ACC-1162,0,0,Kickoff meeting held,1,0,2026-07-22
+ACC-1162,0,1,Success plan agreed,1,0,2026-07-25
+ACC-1162,0,2,Project team named,1,0,2026-07-28
+ACC-1162,1,3,Data extract received,1,0,2026-08-07
+ACC-1162,1,4,SSO configured,1,0,2026-08-16
+ACC-1162,1,5,API integration tested,1,0,2026-08-26
+ACC-1162,2,6,Workspace configured,1,0,2026-09-04
+ACC-1162,2,7,Workflows mapped,1,0,2026-09-12
+ACC-1162,2,8,Roles and permissions set,1,0,2026-09-21
+ACC-1162,3,9,Admin training delivered,1,0,2026-09-28
+ACC-1162,3,10,End-user training delivered,1,0,2026-10-04
+ACC-1162,4,11,UAT scripts shared,1,0,2026-10-12
+ACC-1162,4,12,Defects resolved,1,0,2026-10-19
+ACC-1162,4,13,Customer sign-off received,1,0,2026-10-27
+ACC-1162,5,14,Cutover plan approved,0,1,2026-12-06
+ACC-1162,5,15,Production go-live,0,0,2026-12-06
+ACC-1163,0,0,Kickoff meeting held,1,0,2026-11-11
+ACC-1163,0,1,Success plan agreed,1,0,2026-11-15
+ACC-1163,0,2,Project team named,1,0,2026-11-19
+ACC-1163,1,3,Data extract received,0,0,2026-12-24
+ACC-1163,1,4,SSO configured,0,1,2026-12-24
+ACC-1163,1,5,API integration tested,0,0,2026-12-24
+ACC-1163,2,6,Workspace configured,0,0,2027-01-22
+ACC-1163,2,7,Workflows mapped,0,0,2027-01-22
+ACC-1163,2,8,Roles and permissions set,0,0,2027-01-22
+ACC-1163,3,9,Admin training delivered,0,0,2027-02-08
+ACC-1163,3,10,End-user training delivered,0,0,2027-02-08
+ACC-1163,4,11,UAT scripts shared,0,0,2027-03-07
+ACC-1163,4,12,Defects resolved,0,0,2027-03-07
+ACC-1163,4,13,Customer sign-off received,0,0,2027-03-07
+ACC-1163,5,14,Cutover plan approved,0,0,2027-03-20
+ACC-1163,5,15,Production go-live,0,0,2027-03-20
+ACC-1164,0,0,Kickoff meeting held,1,0,2026-09-08
+ACC-1164,0,1,Success plan agreed,1,0,2026-09-09
+ACC-1164,0,2,Project team named,1,0,2026-09-11
+ACC-1164,1,3,Data extract received,1,0,2026-09-17
+ACC-1164,1,4,SSO configured,1,0,2026-09-24
+ACC-1164,1,5,API integration tested,1,0,2026-09-30
+ACC-1164,2,6,Workspace configured,1,0,2026-10-06
+ACC-1164,2,7,Workflows mapped,1,0,2026-10-12
+ACC-1164,2,8,Roles and permissions set,1,0,2026-10-18
+ACC-1164,3,9,Admin training delivered,1,0,2026-10-23
+ACC-1164,3,10,End-user training delivered,1,0,2026-10-28
+ACC-1164,4,11,UAT scripts shared,1,0,2026-11-02
+ACC-1164,4,12,Defects resolved,1,0,2026-11-06
+ACC-1164,4,13,Customer sign-off received,1,0,2026-11-11
+ACC-1164,5,14,Cutover plan approved,1,0,2026-11-15
+ACC-1164,5,15,Production go-live,1,0,2026-11-18
+ACC-1165,0,0,Kickoff meeting held,1,0,2026-11-16
+ACC-1165,0,1,Success plan agreed,1,0,2026-11-18
+ACC-1165,0,2,Project team named,1,0,2026-11-20
+ACC-1165,1,3,Data extract received,1,0,2026-11-22
+ACC-1165,1,4,SSO configured,0,0,2026-12-18
+ACC-1165,1,5,API integration tested,0,0,2026-12-18
+ACC-1165,2,6,Workspace configured,0,0,2027-01-09
+ACC-1165,2,7,Workflows mapped,0,0,2027-01-09
+ACC-1165,2,8,Roles and permissions set,0,0,2027-01-09
+ACC-1165,3,9,Admin training delivered,0,0,2027-01-22
+ACC-1165,3,10,End-user training delivered,0,0,2027-01-22
+ACC-1165,4,11,UAT scripts shared,0,0,2027-02-11
+ACC-1165,4,12,Defects resolved,0,0,2027-02-11
+ACC-1165,4,13,Customer sign-off received,0,0,2027-02-11
+ACC-1165,5,14,Cutover plan approved,0,0,2027-02-21
+ACC-1165,5,15,Production go-live,0,0,2027-02-21
+ACC-1166,0,0,Kickoff meeting held,1,0,2026-04-03
+ACC-1166,0,1,Success plan agreed,1,0,2026-04-04
+ACC-1166,0,2,Project team named,1,0,2026-04-06
+ACC-1166,1,3,Data extract received,1,0,2026-04-13
+ACC-1166,1,4,SSO configured,1,0,2026-04-19
+ACC-1166,1,5,API integration tested,1,0,2026-04-26
+ACC-1166,2,6,Workspace configured,1,0,2026-05-01
+ACC-1166,2,7,Workflows mapped,1,0,2026-05-06
+ACC-1166,2,8,Roles and permissions set,1,0,2026-05-11
+ACC-1166,3,9,Admin training delivered,1,0,2026-05-16
+ACC-1166,3,10,End-user training delivered,1,0,2026-05-21
+ACC-1166,4,11,UAT scripts shared,1,0,2026-05-26
+ACC-1166,4,12,Defects resolved,1,0,2026-05-31
+ACC-1166,4,13,Customer sign-off received,1,0,2026-06-05
+ACC-1166,5,14,Cutover plan approved,1,0,2026-06-09
+ACC-1166,5,15,Production go-live,1,0,2026-06-12
+ACC-1167,0,0,Kickoff meeting held,1,0,2026-03-27
+ACC-1167,0,1,Success plan agreed,1,0,2026-03-29
+ACC-1167,0,2,Project team named,1,0,2026-03-31
+ACC-1167,1,3,Data extract received,1,0,2026-04-08
+ACC-1167,1,4,SSO configured,1,0,2026-04-15
+ACC-1167,1,5,API integration tested,1,0,2026-04-23
+ACC-1167,2,6,Workspace configured,1,0,2026-04-29
+ACC-1167,2,7,Workflows mapped,1,0,2026-05-05
+ACC-1167,2,8,Roles and permissions set,1,0,2026-05-11
+ACC-1167,3,9,Admin training delivered,1,0,2026-05-16
+ACC-1167,3,10,End-user training delivered,1,0,2026-05-21
+ACC-1167,4,11,UAT scripts shared,1,0,2026-07-11
+ACC-1167,4,12,Defects resolved,1,0,2026-08-31
+ACC-1167,4,13,Customer sign-off received,1,0,2026-10-21
+ACC-1167,5,14,Cutover plan approved,1,0,2026-10-25
+ACC-1167,5,15,Production go-live,1,0,2026-10-28
+ACC-1168,0,0,Kickoff meeting held,1,0,2026-09-06
+ACC-1168,0,1,Success plan agreed,1,0,2026-09-08
+ACC-1168,0,2,Project team named,1,0,2026-09-09
+ACC-1168,1,3,Data extract received,1,0,2026-09-14
+ACC-1168,1,4,SSO configured,1,0,2026-09-20
+ACC-1168,1,5,API integration tested,1,0,2026-09-25
+ACC-1168,2,6,Workspace configured,1,0,2026-09-29
+ACC-1168,2,7,Workflows mapped,1,0,2026-10-03
+ACC-1168,2,8,Roles and permissions set,1,0,2026-10-07
+ACC-1168,3,9,Admin training delivered,1,0,2026-10-11
+ACC-1168,3,10,End-user training delivered,1,0,2026-10-14
+ACC-1168,4,11,UAT scripts shared,1,0,2026-10-18
+ACC-1168,4,12,Defects resolved,1,0,2026-10-21
+ACC-1168,4,13,Customer sign-off received,1,0,2026-10-25
+ACC-1168,5,14,Cutover plan approved,1,0,2026-10-28
+ACC-1168,5,15,Production go-live,1,0,2026-10-31
+ACC-1169,0,0,Kickoff meeting held,1,0,2026-11-21
+ACC-1169,0,1,Success plan agreed,1,0,2026-11-24
+ACC-1169,0,2,Project team named,1,0,2026-11-26
+ACC-1169,1,3,Data extract received,0,0,2026-12-23
+ACC-1169,1,4,SSO configured,0,0,2026-12-23
+ACC-1169,1,5,API integration tested,0,0,2026-12-23
+ACC-1169,2,6,Workspace configured,0,0,2027-01-13
+ACC-1169,2,7,Workflows mapped,0,0,2027-01-13
+ACC-1169,2,8,Roles and permissions set,0,0,2027-01-13
+ACC-1169,3,9,Admin training delivered,0,0,2027-01-25
+ACC-1169,3,10,End-user training delivered,0,0,2027-01-25
+ACC-1169,4,11,UAT scripts shared,0,0,2027-02-13
+ACC-1169,4,12,Defects resolved,0,0,2027-02-13
+ACC-1169,4,13,Customer sign-off received,0,0,2027-02-13
+ACC-1169,5,14,Cutover plan approved,0,0,2027-02-23
+ACC-1169,5,15,Production go-live,0,0,2027-02-23
+ACC-1170,0,0,Kickoff meeting held,1,0,2026-05-03
+ACC-1170,0,1,Success plan agreed,1,0,2026-05-04
+ACC-1170,0,2,Project team named,1,0,2026-05-06
+ACC-1170,1,3,Data extract received,1,0,2026-05-12
+ACC-1170,1,4,SSO configured,1,0,2026-05-19
+ACC-1170,1,5,API integration tested,1,0,2026-05-25
+ACC-1170,2,6,Workspace configured,1,0,2026-05-30
+ACC-1170,2,7,Workflows mapped,1,0,2026-06-05
+ACC-1170,2,8,Roles and permissions set,1,0,2026-06-10
+ACC-1170,3,9,Admin training delivered,1,0,2026-06-14
+ACC-1170,3,10,End-user training delivered,1,0,2026-06-18
+ACC-1170,4,11,UAT scripts shared,1,0,2026-06-23
+ACC-1170,4,12,Defects resolved,1,0,2026-06-27
+ACC-1170,4,13,Customer sign-off received,1,0,2026-07-02
+ACC-1170,5,14,Cutover plan approved,1,0,2026-07-05
+ACC-1170,5,15,Production go-live,1,0,2026-07-08
+ACC-1171,0,0,Kickoff meeting held,1,0,2026-04-01
+ACC-1171,0,1,Success plan agreed,1,0,2026-04-03
+ACC-1171,0,2,Project team named,1,0,2026-04-04
+ACC-1171,1,3,Data extract received,1,0,2026-04-09
+ACC-1171,1,4,SSO configured,1,0,2026-04-13
+ACC-1171,1,5,API integration tested,1,0,2026-04-18
+ACC-1171,2,6,Workspace configured,1,0,2026-04-22
+ACC-1171,2,7,Workflows mapped,1,0,2026-04-25
+ACC-1171,2,8,Roles and permissions set,1,0,2026-04-29
+ACC-1171,3,9,Admin training delivered,1,0,2026-05-03
+ACC-1171,3,10,End-user training delivered,1,0,2026-05-06
+ACC-1171,4,11,UAT scripts shared,1,0,2026-05-09
+ACC-1171,4,12,Defects resolved,1,0,2026-05-12
+ACC-1171,4,13,Customer sign-off received,1,0,2026-05-15
+ACC-1171,5,14,Cutover plan approved,1,0,2026-05-18
+ACC-1171,5,15,Production go-live,1,0,2026-05-20
+ACC-1172,0,0,Kickoff meeting held,1,0,2026-07-09
+ACC-1172,0,1,Success plan agreed,1,0,2026-07-10
+ACC-1172,0,2,Project team named,1,0,2026-07-11
+ACC-1172,1,3,Data extract received,1,0,2026-07-15
+ACC-1172,1,4,SSO configured,1,0,2026-07-18
+ACC-1172,1,5,API integration tested,1,0,2026-07-22
+ACC-1172,2,6,Workspace configured,1,0,2026-07-25
+ACC-1172,2,7,Workflows mapped,1,0,2026-07-28
+ACC-1172,2,8,Roles and permissions set,1,0,2026-07-31
+ACC-1172,3,9,Admin training delivered,1,0,2026-08-03
+ACC-1172,3,10,End-user training delivered,1,0,2026-08-06
+ACC-1172,4,11,UAT scripts shared,1,0,2026-08-09
+ACC-1172,4,12,Defects resolved,1,0,2026-08-12
+ACC-1172,4,13,Customer sign-off received,1,0,2026-08-15
+ACC-1172,5,14,Cutover plan approved,1,0,2026-08-18
+ACC-1172,5,15,Production go-live,1,0,2026-08-20
+ACC-1173,0,0,Kickoff meeting held,1,0,2026-07-07
+ACC-1173,0,1,Success plan agreed,1,0,2026-07-10
+ACC-1173,0,2,Project team named,1,0,2026-07-12
+ACC-1173,1,3,Data extract received,1,0,2026-07-21
+ACC-1173,1,4,SSO configured,1,0,2026-07-31
+ACC-1173,1,5,API integration tested,1,0,2026-08-09
+ACC-1173,2,6,Workspace configured,1,0,2026-08-31
+ACC-1173,2,7,Workflows mapped,0,1,2026-08-26
+ACC-1173,2,8,Roles and permissions set,0,0,2026-08-26
+ACC-1173,3,9,Admin training delivered,0,0,2026-09-07
+ACC-1173,3,10,End-user training delivered,0,0,2026-09-07
+ACC-1173,4,11,UAT scripts shared,0,0,2026-09-25
+ACC-1173,4,12,Defects resolved,0,0,2026-09-25
+ACC-1173,4,13,Customer sign-off received,0,0,2026-09-25
+ACC-1173,5,14,Cutover plan approved,0,0,2026-10-04
+ACC-1173,5,15,Production go-live,0,0,2026-10-04
+ACC-1174,0,0,Kickoff meeting held,1,0,2026-09-04
+ACC-1174,0,1,Success plan agreed,1,0,2026-09-06
+ACC-1174,0,2,Project team named,1,0,2026-09-07
+ACC-1174,1,3,Data extract received,1,0,2026-09-11
+ACC-1174,1,4,SSO configured,1,0,2026-09-15
+ACC-1174,1,5,API integration tested,1,0,2026-09-19
+ACC-1174,2,6,Workspace configured,1,0,2026-09-23
+ACC-1174,2,7,Workflows mapped,1,0,2026-09-27
+ACC-1174,2,8,Roles and permissions set,1,0,2026-10-01
+ACC-1174,3,9,Admin training delivered,1,0,2026-10-04
+ACC-1174,3,10,End-user training delivered,1,0,2026-10-07
+ACC-1174,4,11,UAT scripts shared,1,0,2026-10-10
+ACC-1174,4,12,Defects resolved,1,0,2026-10-14
+ACC-1174,4,13,Customer sign-off received,1,0,2026-10-17
+ACC-1174,5,14,Cutover plan approved,1,0,2026-10-20
+ACC-1174,5,15,Production go-live,1,0,2026-10-22
+ACC-1175,0,0,Kickoff meeting held,1,0,2026-07-12
+ACC-1175,0,1,Success plan agreed,1,0,2026-07-13
+ACC-1175,0,2,Project team named,1,0,2026-07-14
+ACC-1175,1,3,Data extract received,1,0,2026-07-18
+ACC-1175,1,4,SSO configured,1,0,2026-07-22
+ACC-1175,1,5,API integration tested,1,0,2026-07-26
+ACC-1175,2,6,Workspace configured,1,0,2026-07-29
+ACC-1175,2,7,Workflows mapped,1,0,2026-08-01
+ACC-1175,2,8,Roles and permissions set,1,0,2026-08-04
+ACC-1175,3,9,Admin training delivered,1,0,2026-08-07
+ACC-1175,3,10,End-user training delivered,1,0,2026-08-09
+ACC-1175,4,11,UAT scripts shared,1,0,2026-08-12
+ACC-1175,4,12,Defects resolved,1,0,2026-08-14
+ACC-1175,4,13,Customer sign-off received,1,0,2026-08-17
+ACC-1175,5,14,Cutover plan approved,1,0,2026-08-19
+ACC-1175,5,15,Production go-live,1,0,2026-08-21
+ACC-1176,0,0,Kickoff meeting held,1,0,2026-04-21
+ACC-1176,0,1,Success plan agreed,1,0,2026-04-23
+ACC-1176,0,2,Project team named,1,0,2026-04-26
+ACC-1176,1,3,Data extract received,1,0,2026-05-05
+ACC-1176,1,4,SSO configured,1,0,2026-05-13
+ACC-1176,1,5,API integration tested,1,0,2026-05-22
+ACC-1176,2,6,Workspace configured,1,0,2026-05-29
+ACC-1176,2,7,Workflows mapped,1,0,2026-06-04
+ACC-1176,2,8,Roles and permissions set,1,0,2026-06-11
+ACC-1176,3,9,Admin training delivered,1,0,2026-06-18
+ACC-1176,3,10,End-user training delivered,1,0,2026-06-25
+ACC-1176,4,11,UAT scripts shared,1,0,2026-07-02
+ACC-1176,4,12,Defects resolved,1,0,2026-07-08
+ACC-1176,4,13,Customer sign-off received,1,0,2026-07-15
+ACC-1176,5,14,Cutover plan approved,1,0,2026-07-21
+ACC-1176,5,15,Production go-live,1,0,2026-07-26
+ACC-1177,0,0,Kickoff meeting held,1,0,2026-02-14
+ACC-1177,0,1,Success plan agreed,1,0,2026-02-19
+ACC-1177,0,2,Project team named,1,0,2026-02-23
+ACC-1177,1,3,Data extract received,1,0,2026-03-09
+ACC-1177,1,4,SSO configured,1,0,2026-03-24
+ACC-1177,1,5,API integration tested,1,0,2026-04-07
+ACC-1177,2,6,Workspace configured,1,0,2026-04-20
+ACC-1177,2,7,Workflows mapped,1,0,2026-05-02
+ACC-1177,2,8,Roles and permissions set,1,0,2026-05-15
+ACC-1177,3,9,Admin training delivered,1,0,2026-05-26
+ACC-1177,3,10,End-user training delivered,1,0,2026-06-06
+ACC-1177,4,11,UAT scripts shared,1,0,2026-06-17
+ACC-1177,4,12,Defects resolved,1,0,2026-06-28
+ACC-1177,4,13,Customer sign-off received,1,0,2026-07-09
+ACC-1177,5,14,Cutover plan approved,1,0,2026-07-17
+ACC-1177,5,15,Production go-live,1,0,2026-07-25
+ACC-1178,0,0,Kickoff meeting held,1,0,2026-11-05
+ACC-1178,0,1,Success plan agreed,1,0,2026-11-06
+ACC-1178,0,2,Project team named,1,0,2026-11-08
+ACC-1178,1,3,Data extract received,1,0,2026-11-14
+ACC-1178,1,4,SSO configured,1,0,2026-11-20
+ACC-1178,1,5,API integration tested,1,0,2026-11-26
+ACC-1178,2,6,Workspace configured,0,0,2026-12-25
+ACC-1178,2,7,Workflows mapped,0,0,2026-12-25
+ACC-1178,2,8,Roles and permissions set,0,0,2026-12-25
+ACC-1178,3,9,Admin training delivered,0,0,2027-01-06
+ACC-1178,3,10,End-user training delivered,0,0,2027-01-06
+ACC-1178,4,11,UAT scripts shared,0,0,2027-01-24
+ACC-1178,4,12,Defects resolved,0,0,2027-01-24
+ACC-1178,4,13,Customer sign-off received,0,0,2027-01-24
+ACC-1178,5,14,Cutover plan approved,0,0,2027-02-02
+ACC-1178,5,15,Production go-live,0,0,2027-02-02
+ACC-1179,0,0,Kickoff meeting held,1,0,2026-07-30
+ACC-1179,0,1,Success plan agreed,1,0,2026-08-01
+ACC-1179,0,2,Project team named,1,0,2026-08-03
+ACC-1179,1,3,Data extract received,1,0,2026-08-09
+ACC-1179,1,4,SSO configured,1,0,2026-08-16
+ACC-1179,1,5,API integration tested,1,0,2026-08-22
+ACC-1179,2,6,Workspace configured,1,0,2026-08-27
+ACC-1179,2,7,Workflows mapped,1,0,2026-09-02
+ACC-1179,2,8,Roles and permissions set,1,0,2026-09-07
+ACC-1179,3,9,Admin training delivered,1,0,2026-09-12
+ACC-1179,3,10,End-user training delivered,1,0,2026-09-16
+ACC-1179,4,11,UAT scripts shared,1,0,2026-09-20
+ACC-1179,4,12,Defects resolved,1,0,2026-09-25
+ACC-1179,4,13,Customer sign-off received,1,0,2026-09-29
+ACC-1179,5,14,Cutover plan approved,1,0,2026-10-03
+ACC-1179,5,15,Production go-live,1,0,2026-10-07
+ACC-1180,0,0,Kickoff meeting held,1,0,2026-07-01
+ACC-1180,0,1,Success plan agreed,1,0,2026-07-05
+ACC-1180,0,2,Project team named,1,0,2026-07-08
+ACC-1180,1,3,Data extract received,1,0,2026-07-19
+ACC-1180,1,4,SSO configured,1,0,2026-07-31
+ACC-1180,1,5,API integration tested,1,0,2026-08-11
+ACC-1180,2,6,Workspace configured,1,0,2026-08-19
+ACC-1180,2,7,Workflows mapped,1,0,2026-08-28
+ACC-1180,2,8,Roles and permissions set,1,0,2026-09-05
+ACC-1180,3,9,Admin training delivered,1,0,2026-09-12
+ACC-1180,3,10,End-user training delivered,1,0,2026-09-19
+ACC-1180,4,11,UAT scripts shared,1,0,2026-09-27
+ACC-1180,4,12,Defects resolved,1,0,2026-10-06
+ACC-1180,4,13,Customer sign-off received,1,0,2026-10-14
+ACC-1180,5,14,Cutover plan approved,0,1,2026-11-26
+ACC-1180,5,15,Production go-live,0,0,2026-11-26
+ACC-1181,0,0,Kickoff meeting held,1,0,2026-09-02
+ACC-1181,0,1,Success plan agreed,1,0,2026-09-05
+ACC-1181,0,2,Project team named,1,0,2026-09-08
+ACC-1181,1,3,Data extract received,1,0,2026-09-19
+ACC-1181,1,4,SSO configured,1,0,2026-09-29
+ACC-1181,1,5,API integration tested,1,0,2026-10-10
+ACC-1181,2,6,Workspace configured,1,0,2026-10-19
+ACC-1181,2,7,Workflows mapped,1,0,2026-10-27
+ACC-1181,2,8,Roles and permissions set,1,0,2026-11-05
+ACC-1181,3,9,Admin training delivered,1,0,2026-11-12
+ACC-1181,3,10,End-user training delivered,1,0,2026-11-19
+ACC-1181,4,11,UAT scripts shared,1,0,2026-11-21
+ACC-1181,4,12,Defects resolved,0,0,2027-01-13
+ACC-1181,4,13,Customer sign-off received,0,0,2027-01-13
+ACC-1181,5,14,Cutover plan approved,0,0,2027-01-28
+ACC-1181,5,15,Production go-live,0,0,2027-01-28
+ACC-1182,0,0,Kickoff meeting held,1,0,2026-08-28
+ACC-1182,0,1,Success plan agreed,1,0,2026-08-30
+ACC-1182,0,2,Project team named,1,0,2026-09-01
+ACC-1182,1,3,Data extract received,0,1,2026-09-25
+ACC-1182,1,4,SSO configured,1,0,2026-10-13
+ACC-1182,1,5,API integration tested,0,0,2026-09-25
+ACC-1182,2,6,Workspace configured,0,0,2026-10-14
+ACC-1182,2,7,Workflows mapped,0,0,2026-10-14
+ACC-1182,2,8,Roles and permissions set,0,0,2026-10-14
+ACC-1182,3,9,Admin training delivered,0,0,2026-10-25
+ACC-1182,3,10,End-user training delivered,0,0,2026-10-25
+ACC-1182,4,11,UAT scripts shared,0,0,2026-11-11
+ACC-1182,4,12,Defects resolved,0,0,2026-11-11
+ACC-1182,4,13,Customer sign-off received,0,0,2026-11-11
+ACC-1182,5,14,Cutover plan approved,0,0,2026-11-20
+ACC-1182,5,15,Production go-live,0,0,2026-11-20
+ACC-1183,0,0,Kickoff meeting held,1,0,2026-02-24
+ACC-1183,0,1,Success plan agreed,1,0,2026-02-26
+ACC-1183,0,2,Project team named,1,0,2026-03-01
+ACC-1183,1,3,Data extract received,1,0,2026-03-11
+ACC-1183,1,4,SSO configured,1,0,2026-03-21
+ACC-1183,1,5,API integration tested,1,0,2026-03-31
+ACC-1183,2,6,Workspace configured,1,0,2026-04-09
+ACC-1183,2,7,Workflows mapped,1,0,2026-04-17
+ACC-1183,2,8,Roles and permissions set,1,0,2026-04-26
+ACC-1183,3,9,Admin training delivered,1,0,2026-05-03
+ACC-1183,3,10,End-user training delivered,1,0,2026-05-10
+ACC-1183,4,11,UAT scripts shared,1,0,2026-05-17
+ACC-1183,4,12,Defects resolved,1,0,2026-05-24
+ACC-1183,4,13,Customer sign-off received,1,0,2026-05-31
+ACC-1183,5,14,Cutover plan approved,1,0,2026-06-06
+ACC-1183,5,15,Production go-live,1,0,2026-06-12
+ACC-1184,0,0,Kickoff meeting held,1,0,2026-09-22
+ACC-1184,0,1,Success plan agreed,1,0,2026-09-24
+ACC-1184,0,2,Project team named,1,0,2026-09-26
+ACC-1184,1,3,Data extract received,1,0,2026-10-03
+ACC-1184,1,4,SSO configured,1,0,2026-10-11
+ACC-1184,1,5,API integration tested,1,0,2026-10-18
+ACC-1184,2,6,Workspace configured,1,0,2026-10-24
+ACC-1184,2,7,Workflows mapped,1,0,2026-10-29
+ACC-1184,2,8,Roles and permissions set,1,0,2026-11-04
+ACC-1184,3,9,Admin training delivered,1,0,2026-11-09
+ACC-1184,3,10,End-user training delivered,1,0,2026-11-14
+ACC-1184,4,11,UAT scripts shared,1,0,2026-11-19
+ACC-1184,4,12,Defects resolved,1,0,2026-11-24
+ACC-1184,4,13,Customer sign-off received,1,0,2026-11-29
+ACC-1184,5,14,Cutover plan approved,0,0,2026-12-23
+ACC-1184,5,15,Production go-live,0,0,2026-12-23
+ACC-1185,0,0,Kickoff meeting held,1,0,2026-07-30
+ACC-1185,0,1,Success plan agreed,1,0,2026-08-01
+ACC-1185,0,2,Project team named,1,0,2026-08-02
+ACC-1185,1,3,Data extract received,1,0,2026-09-11
+ACC-1185,1,4,SSO configured,1,0,2026-10-20
+ACC-1185,1,5,API integration tested,1,0,2026-11-29
+ACC-1185,2,6,Workspace configured,0,0,2026-08-28
+ACC-1185,2,7,Workflows mapped,0,1,2026-08-28
+ACC-1185,2,8,Roles and permissions set,0,0,2026-08-28
+ACC-1185,3,9,Admin training delivered,0,0,2026-09-04
+ACC-1185,3,10,End-user training delivered,0,0,2026-09-04
+ACC-1185,4,11,UAT scripts shared,0,0,2026-09-15
+ACC-1185,4,12,Defects resolved,0,0,2026-09-15
+ACC-1185,4,13,Customer sign-off received,0,0,2026-09-15
+ACC-1185,5,14,Cutover plan approved,0,0,2026-09-20
+ACC-1185,5,15,Production go-live,0,0,2026-09-20
+ACC-1186,0,0,Kickoff meeting held,1,0,2026-01-28
+ACC-1186,0,1,Success plan agreed,1,0,2026-02-01
+ACC-1186,0,2,Project team named,1,0,2026-02-04
+ACC-1186,1,3,Data extract received,1,0,2026-02-14
+ACC-1186,1,4,SSO configured,1,0,2026-02-24
+ACC-1186,1,5,API integration tested,1,0,2026-03-06
+ACC-1186,2,6,Workspace configured,1,0,2026-03-14
+ACC-1186,2,7,Workflows mapped,1,0,2026-03-23
+ACC-1186,2,8,Roles and permissions set,1,0,2026-03-31
+ACC-1186,3,9,Admin training delivered,1,0,2026-04-08
+ACC-1186,3,10,End-user training delivered,1,0,2026-04-15
+ACC-1186,4,11,UAT scripts shared,1,0,2026-04-24
+ACC-1186,4,12,Defects resolved,1,0,2026-05-03
+ACC-1186,4,13,Customer sign-off received,1,0,2026-05-12
+ACC-1186,5,14,Cutover plan approved,1,0,2026-05-18
+ACC-1186,5,15,Production go-live,1,0,2026-05-23
+ACC-1187,0,0,Kickoff meeting held,1,0,2026-06-22
+ACC-1187,0,1,Success plan agreed,1,0,2026-06-24
+ACC-1187,0,2,Project team named,1,0,2026-06-27
+ACC-1187,1,3,Data extract received,1,0,2026-07-06
+ACC-1187,1,4,SSO configured,1,0,2026-07-14
+ACC-1187,1,5,API integration tested,1,0,2026-07-23
+ACC-1187,2,6,Workspace configured,1,0,2026-07-31
+ACC-1187,2,7,Workflows mapped,1,0,2026-08-08
+ACC-1187,2,8,Roles and permissions set,1,0,2026-08-16
+ACC-1187,3,9,Admin training delivered,1,0,2026-09-21
+ACC-1187,3,10,End-user training delivered,1,0,2026-10-26
+ACC-1187,4,11,UAT scripts shared,1,0,2026-11-02
+ACC-1187,4,12,Defects resolved,1,0,2026-11-10
+ACC-1187,4,13,Customer sign-off received,1,0,2026-11-17
+ACC-1187,5,14,Cutover plan approved,1,0,2026-11-22
+ACC-1187,5,15,Production go-live,1,0,2026-11-27
+ACC-1188,0,0,Kickoff meeting held,1,0,2026-06-15
+ACC-1188,0,1,Success plan agreed,1,0,2026-06-17
+ACC-1188,0,2,Project team named,1,0,2026-06-18
+ACC-1188,1,3,Data extract received,1,0,2026-06-23
+ACC-1188,1,4,SSO configured,1,0,2026-06-27
+ACC-1188,1,5,API integration tested,1,0,2026-07-02
+ACC-1188,2,6,Workspace configured,1,0,2026-07-05
+ACC-1188,2,7,Workflows mapped,1,0,2026-07-09
+ACC-1188,2,8,Roles and permissions set,1,0,2026-07-12
+ACC-1188,3,9,Admin training delivered,1,0,2026-07-16
+ACC-1188,3,10,End-user training delivered,1,0,2026-07-19
+ACC-1188,4,11,UAT scripts shared,1,0,2026-07-22
+ACC-1188,4,12,Defects resolved,1,0,2026-07-25
+ACC-1188,4,13,Customer sign-off received,1,0,2026-07-28
+ACC-1188,5,14,Cutover plan approved,1,0,2026-07-31
+ACC-1188,5,15,Production go-live,1,0,2026-08-02
+ACC-1189,0,0,Kickoff meeting held,1,0,2026-07-18
+ACC-1189,0,1,Success plan agreed,1,0,2026-07-20
+ACC-1189,0,2,Project team named,1,0,2026-07-23
+ACC-1189,1,3,Data extract received,1,0,2026-08-01
+ACC-1189,1,4,SSO configured,1,0,2026-08-11
+ACC-1189,1,5,API integration tested,1,0,2026-08-20
+ACC-1189,2,6,Workspace configured,1,0,2026-08-27
+ACC-1189,2,7,Workflows mapped,1,0,2026-09-02
+ACC-1189,2,8,Roles and permissions set,1,0,2026-09-09
+ACC-1189,3,9,Admin training delivered,1,0,2026-09-16
+ACC-1189,3,10,End-user training delivered,1,0,2026-09-22
+ACC-1189,4,11,UAT scripts shared,1,0,2026-09-29
+ACC-1189,4,12,Defects resolved,1,0,2026-10-05
+ACC-1189,4,13,Customer sign-off received,1,0,2026-10-12
+ACC-1189,5,14,Cutover plan approved,0,1,2026-10-15
+ACC-1189,5,15,Production go-live,0,0,2026-10-15
+ACC-1190,0,0,Kickoff meeting held,1,0,2026-10-08
+ACC-1190,0,1,Success plan agreed,1,0,2026-10-10
+ACC-1190,0,2,Project team named,1,0,2026-10-11
+ACC-1190,1,3,Data extract received,1,0,2026-10-16
+ACC-1190,1,4,SSO configured,1,0,2026-10-20
+ACC-1190,1,5,API integration tested,1,0,2026-10-25
+ACC-1190,2,6,Workspace configured,1,0,2026-10-29
+ACC-1190,2,7,Workflows mapped,1,0,2026-11-01
+ACC-1190,2,8,Roles and permissions set,1,0,2026-11-05
+ACC-1190,3,9,Admin training delivered,1,0,2026-11-09
+ACC-1190,3,10,End-user training delivered,1,0,2026-11-12
+ACC-1190,4,11,UAT scripts shared,1,0,2026-11-15
+ACC-1190,4,12,Defects resolved,1,0,2026-11-18
+ACC-1190,4,13,Customer sign-off received,1,0,2026-11-21
+ACC-1190,5,14,Cutover plan approved,1,0,2026-11-23
+ACC-1190,5,15,Production go-live,1,0,2026-11-25
+ACC-1191,0,0,Kickoff meeting held,1,0,2026-01-27
+ACC-1191,0,1,Success plan agreed,1,0,2026-01-28
+ACC-1191,0,2,Project team named,1,0,2026-01-29
+ACC-1191,1,3,Data extract received,1,0,2026-02-01
+ACC-1191,1,4,SSO configured,1,0,2026-02-05
+ACC-1191,1,5,API integration tested,1,0,2026-02-08
+ACC-1191,2,6,Workspace configured,1,0,2026-02-11
+ACC-1191,2,7,Workflows mapped,1,0,2026-02-13
+ACC-1191,2,8,Roles and permissions set,1,0,2026-02-16
+ACC-1191,3,9,Admin training delivered,1,0,2026-02-19
+ACC-1191,3,10,End-user training delivered,1,0,2026-02-21
+ACC-1191,4,11,UAT scripts shared,1,0,2026-02-24
+ACC-1191,4,12,Defects resolved,1,0,2026-02-26
+ACC-1191,4,13,Customer sign-off received,1,0,2026-03-01
+ACC-1191,5,14,Cutover plan approved,1,0,2026-03-03
+ACC-1191,5,15,Production go-live,1,0,2026-03-04
+ACC-1192,0,0,Kickoff meeting held,1,0,2026-03-13
+ACC-1192,0,1,Success plan agreed,1,0,2026-03-14
+ACC-1192,0,2,Project team named,1,0,2026-03-16
+ACC-1192,1,3,Data extract received,1,0,2026-03-21
+ACC-1192,1,4,SSO configured,1,0,2026-03-27
+ACC-1192,1,5,API integration tested,1,0,2026-04-01
+ACC-1192,2,6,Workspace configured,1,0,2026-04-06
+ACC-1192,2,7,Workflows mapped,1,0,2026-04-12
+ACC-1192,2,8,Roles and permissions set,1,0,2026-04-17
+ACC-1192,3,9,Admin training delivered,1,0,2026-07-02
+ACC-1192,3,10,End-user training delivered,1,0,2026-09-15
+ACC-1192,4,11,UAT scripts shared,1,0,2026-09-20
+ACC-1192,4,12,Defects resolved,1,0,2026-09-25
+ACC-1192,4,13,Customer sign-off received,1,0,2026-09-30
+ACC-1192,5,14,Cutover plan approved,1,0,2026-10-03
+ACC-1192,5,15,Production go-live,1,0,2026-10-06
+ACC-1193,0,0,Kickoff meeting held,1,0,2026-06-13
+ACC-1193,0,1,Success plan agreed,1,0,2026-06-16
+ACC-1193,0,2,Project team named,1,0,2026-06-19
+ACC-1193,1,3,Data extract received,1,0,2026-06-29
+ACC-1193,1,4,SSO configured,1,0,2026-07-08
+ACC-1193,1,5,API integration tested,1,0,2026-07-18
+ACC-1193,2,6,Workspace configured,1,0,2026-07-26
+ACC-1193,2,7,Workflows mapped,1,0,2026-08-02
+ACC-1193,2,8,Roles and permissions set,1,0,2026-08-10
+ACC-1193,3,9,Admin training delivered,1,0,2026-08-18
+ACC-1193,3,10,End-user training delivered,1,0,2026-08-25
+ACC-1193,4,11,UAT scripts shared,1,0,2026-09-02
+ACC-1193,4,12,Defects resolved,1,0,2026-09-09
+ACC-1193,4,13,Customer sign-off received,1,0,2026-09-17
+ACC-1193,5,14,Cutover plan approved,1,0,2026-09-22
+ACC-1193,5,15,Production go-live,1,0,2026-09-27
+ACC-1194,0,0,Kickoff meeting held,1,0,2026-10-01
+ACC-1194,0,1,Success plan agreed,1,0,2026-10-02
+ACC-1194,0,2,Project team named,1,0,2026-10-04
+ACC-1194,1,3,Data extract received,1,0,2026-10-10
+ACC-1194,1,4,SSO configured,1,0,2026-10-16
+ACC-1194,1,5,API integration tested,1,0,2026-10-22
+ACC-1194,2,6,Workspace configured,1,0,2026-10-28
+ACC-1194,2,7,Workflows mapped,1,0,2026-11-02
+ACC-1194,2,8,Roles and permissions set,1,0,2026-11-08
+ACC-1194,3,9,Admin training delivered,1,0,2026-11-14
+ACC-1194,3,10,End-user training delivered,1,0,2026-11-19
+ACC-1194,4,11,UAT scripts shared,1,0,2026-11-21
+ACC-1194,4,12,Defects resolved,1,0,2026-11-24
+ACC-1194,4,13,Customer sign-off received,0,0,2026-12-20
+ACC-1194,5,14,Cutover plan approved,0,0,2026-12-29
+ACC-1194,5,15,Production go-live,0,0,2026-12-29
+ACC-1195,0,0,Kickoff meeting held,1,0,2026-03-18
+ACC-1195,0,1,Success plan agreed,1,0,2026-03-19
+ACC-1195,0,2,Project team named,1,0,2026-03-21
+ACC-1195,1,3,Data extract received,1,0,2026-03-26
+ACC-1195,1,4,SSO configured,1,0,2026-03-31
+ACC-1195,1,5,API integration tested,1,0,2026-04-05
+ACC-1195,2,6,Workspace configured,1,0,2026-05-19
+ACC-1195,2,7,Workflows mapped,1,0,2026-07-02
+ACC-1195,2,8,Roles and permissions set,1,0,2026-08-15
+ACC-1195,3,9,Admin training delivered,1,0,2026-08-19
+ACC-1195,3,10,End-user training delivered,1,0,2026-08-22
+ACC-1195,4,11,UAT scripts shared,1,0,2026-08-26
+ACC-1195,4,12,Defects resolved,1,0,2026-08-29
+ACC-1195,4,13,Customer sign-off received,1,0,2026-09-02
+ACC-1195,5,14,Cutover plan approved,1,0,2026-09-05
+ACC-1195,5,15,Production go-live,1,0,2026-09-07
+ACC-1196,0,0,Kickoff meeting held,1,0,2026-07-26
+ACC-1196,0,1,Success plan agreed,1,0,2026-07-30
+ACC-1196,0,2,Project team named,1,0,2026-08-04
+ACC-1196,1,3,Data extract received,1,0,2026-08-18
+ACC-1196,1,4,SSO configured,1,0,2026-09-02
+ACC-1196,1,5,API integration tested,1,0,2026-09-16
+ACC-1196,2,6,Workspace configured,1,0,2026-09-28
+ACC-1196,2,7,Workflows mapped,1,0,2026-10-11
+ACC-1196,2,8,Roles and permissions set,1,0,2026-10-23
+ACC-1196,3,9,Admin training delivered,1,0,2026-11-02
+ACC-1196,3,10,End-user training delivered,1,0,2026-11-12
+ACC-1196,4,11,UAT scripts shared,1,0,2026-11-16
+ACC-1196,4,12,Defects resolved,0,0,2026-12-04
+ACC-1196,4,13,Customer sign-off received,0,0,2026-12-04
+ACC-1196,5,14,Cutover plan approved,0,0,2026-12-19
+ACC-1196,5,15,Production go-live,0,0,2026-12-19
+ACC-1197,0,0,Kickoff meeting held,1,0,2026-09-05
+ACC-1197,0,1,Success plan agreed,1,0,2026-09-09
+ACC-1197,0,2,Project team named,1,0,2026-09-12
+ACC-1197,1,3,Data extract received,1,0,2026-09-22
+ACC-1197,1,4,SSO configured,1,0,2026-10-01
+ACC-1197,1,5,API integration tested,1,0,2026-10-11
+ACC-1197,2,6,Workspace configured,1,0,2026-10-19
+ACC-1197,2,7,Workflows mapped,1,0,2026-10-26
+ACC-1197,2,8,Roles and permissions set,1,0,2026-11-03
+ACC-1197,3,9,Admin training delivered,1,0,2026-11-11
+ACC-1197,3,10,End-user training delivered,1,0,2026-11-18
+ACC-1197,4,11,UAT scripts shared,1,0,2026-11-20
+ACC-1197,4,12,Defects resolved,0,0,2027-01-14
+ACC-1197,4,13,Customer sign-off received,0,0,2027-01-14
+ACC-1197,5,14,Cutover plan approved,0,0,2027-01-29
+ACC-1197,5,15,Production go-live,0,0,2027-01-29
+ACC-1198,0,0,Kickoff meeting held,1,0,2026-02-11
+ACC-1198,0,1,Success plan agreed,1,0,2026-02-13
+ACC-1198,0,2,Project team named,1,0,2026-02-14
+ACC-1198,1,3,Data extract received,1,0,2026-02-18
+ACC-1198,1,4,SSO configured,1,0,2026-02-23
+ACC-1198,1,5,API integration tested,1,0,2026-02-27
+ACC-1198,2,6,Workspace configured,1,0,2026-03-02
+ACC-1198,2,7,Workflows mapped,1,0,2026-03-06
+ACC-1198,2,8,Roles and permissions set,1,0,2026-03-09
+ACC-1198,3,9,Admin training delivered,1,0,2026-03-12
+ACC-1198,3,10,End-user training delivered,1,0,2026-03-15
+ACC-1198,4,11,UAT scripts shared,1,0,2026-03-18
+ACC-1198,4,12,Defects resolved,1,0,2026-03-21
+ACC-1198,4,13,Customer sign-off received,1,0,2026-03-24
+ACC-1198,5,14,Cutover plan approved,1,0,2026-03-26
+ACC-1198,5,15,Production go-live,1,0,2026-03-28
+ACC-1199,0,0,Kickoff meeting held,1,0,2026-04-20
+ACC-1199,0,1,Success plan agreed,1,0,2026-04-23
+ACC-1199,0,2,Project team named,1,0,2026-04-25
+ACC-1199,1,3,Data extract received,1,0,2026-05-02
+ACC-1199,1,4,SSO configured,1,0,2026-05-08
+ACC-1199,1,5,API integration tested,1,0,2026-05-15
+ACC-1199,2,6,Workspace configured,1,0,2026-05-20
+ACC-1199,2,7,Workflows mapped,1,0,2026-05-26
+ACC-1199,2,8,Roles and permissions set,1,0,2026-05-31
+ACC-1199,3,9,Admin training delivered,1,0,2026-07-04
+ACC-1199,3,10,End-user training delivered,1,0,2026-08-07
+ACC-1199,4,11,UAT scripts shared,1,0,2026-08-13
+ACC-1199,4,12,Defects resolved,1,0,2026-08-18
+ACC-1199,4,13,Customer sign-off received,1,0,2026-08-24
+ACC-1199,5,14,Cutover plan approved,1,0,2026-08-28
+ACC-1199,5,15,Production go-live,1,0,2026-09-01
+ACC-1200,0,0,Kickoff meeting held,1,0,2026-02-18
+ACC-1200,0,1,Success plan agreed,1,0,2026-02-20
+ACC-1200,0,2,Project team named,1,0,2026-02-22
+ACC-1200,1,3,Data extract received,1,0,2026-02-28
+ACC-1200,1,4,SSO configured,1,0,2026-03-05
+ACC-1200,1,5,API integration tested,1,0,2026-03-11
+ACC-1200,2,6,Workspace configured,1,0,2026-03-16
+ACC-1200,2,7,Workflows mapped,1,0,2026-03-20
+ACC-1200,2,8,Roles and permissions set,1,0,2026-03-25
+ACC-1200,3,9,Admin training delivered,1,0,2026-03-29
+ACC-1200,3,10,End-user training delivered,1,0,2026-04-02
+ACC-1200,4,11,UAT scripts shared,1,0,2026-04-07
+ACC-1200,4,12,Defects resolved,1,0,2026-04-12
+ACC-1200,4,13,Customer sign-off received,1,0,2026-04-17
+ACC-1200,5,14,Cutover plan approved,1,0,2026-04-21
+ACC-1200,5,15,Production go-live,1,0,2026-04-24
+ACC-1201,0,0,Kickoff meeting held,1,0,2026-07-11
+ACC-1201,0,1,Success plan agreed,1,0,2026-07-15
+ACC-1201,0,2,Project team named,1,0,2026-07-18
+ACC-1201,1,3,Data extract received,0,1,2026-08-25
+ACC-1201,1,4,SSO configured,0,0,2026-08-25
+ACC-1201,1,5,API integration tested,0,0,2026-08-25
+ACC-1201,2,6,Workspace configured,0,0,2026-09-24
+ACC-1201,2,7,Workflows mapped,0,0,2026-09-24
+ACC-1201,2,8,Roles and permissions set,0,0,2026-09-24
+ACC-1201,3,9,Admin training delivered,0,0,2026-10-12
+ACC-1201,3,10,End-user training delivered,0,0,2026-10-12
+ACC-1201,4,11,UAT scripts shared,0,0,2026-11-09
+ACC-1201,4,12,Defects resolved,0,0,2026-11-09
+ACC-1201,4,13,Customer sign-off received,0,0,2026-11-09
+ACC-1201,5,14,Cutover plan approved,0,0,2026-11-23
+ACC-1201,5,15,Production go-live,0,0,2026-11-23
+ACC-1202,0,0,Kickoff meeting held,1,0,2026-08-10
+ACC-1202,0,1,Success plan agreed,1,0,2026-08-12
+ACC-1202,0,2,Project team named,1,0,2026-08-14
+ACC-1202,1,3,Data extract received,1,0,2026-09-06
+ACC-1202,1,4,SSO configured,0,1,2026-09-07
+ACC-1202,1,5,API integration tested,0,0,2026-09-07
+ACC-1202,2,6,Workspace configured,0,0,2026-09-26
+ACC-1202,2,7,Workflows mapped,0,0,2026-09-26
+ACC-1202,2,8,Roles and permissions set,0,0,2026-09-26
+ACC-1202,3,9,Admin training delivered,0,0,2026-10-07
+ACC-1202,3,10,End-user training delivered,0,0,2026-10-07
+ACC-1202,4,11,UAT scripts shared,0,0,2026-10-24
+ACC-1202,4,12,Defects resolved,0,0,2026-10-24
+ACC-1202,4,13,Customer sign-off received,0,0,2026-10-24
+ACC-1202,5,14,Cutover plan approved,0,0,2026-11-02
+ACC-1202,5,15,Production go-live,0,0,2026-11-02
+ACC-1203,0,0,Kickoff meeting held,1,0,2026-06-14
+ACC-1203,0,1,Success plan agreed,1,0,2026-06-17
+ACC-1203,0,2,Project team named,1,0,2026-06-20
+ACC-1203,1,3,Data extract received,1,0,2026-07-01
+ACC-1203,1,4,SSO configured,1,0,2026-07-13
+ACC-1203,1,5,API integration tested,1,0,2026-07-24
+ACC-1203,2,6,Workspace configured,1,0,2026-08-03
+ACC-1203,2,7,Workflows mapped,1,0,2026-08-12
+ACC-1203,2,8,Roles and permissions set,1,0,2026-08-22
+ACC-1203,3,9,Admin training delivered,1,0,2026-08-30
+ACC-1203,3,10,End-user training delivered,1,0,2026-09-06
+ACC-1203,4,11,UAT scripts shared,1,0,2026-09-13
+ACC-1203,4,12,Defects resolved,1,0,2026-09-21
+ACC-1203,4,13,Customer sign-off received,1,0,2026-09-28
+ACC-1203,5,14,Cutover plan approved,1,0,2026-10-04
+ACC-1203,5,15,Production go-live,1,0,2026-10-10
+ACC-1204,0,0,Kickoff meeting held,1,0,2026-08-16
+ACC-1204,0,1,Success plan agreed,1,0,2026-08-18
+ACC-1204,0,2,Project team named,1,0,2026-08-21
+ACC-1204,1,3,Data extract received,1,0,2026-08-29
+ACC-1204,1,4,SSO configured,1,0,2026-09-07
+ACC-1204,1,5,API integration tested,1,0,2026-09-15
+ACC-1204,2,6,Workspace configured,1,0,2026-09-22
+ACC-1204,2,7,Workflows mapped,1,0,2026-09-28
+ACC-1204,2,8,Roles and permissions set,1,0,2026-10-05
+ACC-1204,3,9,Admin training delivered,1,0,2026-10-11
+ACC-1204,3,10,End-user training delivered,1,0,2026-10-17
+ACC-1204,4,11,UAT scripts shared,1,0,2026-10-23
+ACC-1204,4,12,Defects resolved,1,0,2026-10-30
+ACC-1204,4,13,Customer sign-off received,1,0,2026-11-05
+ACC-1204,5,14,Cutover plan approved,1,0,2026-11-10
+ACC-1204,5,15,Production go-live,1,0,2026-11-15
+ACC-1205,0,0,Kickoff meeting held,1,0,2026-01-26
+ACC-1205,0,1,Success plan agreed,1,0,2026-01-29
+ACC-1205,0,2,Project team named,1,0,2026-01-31
+ACC-1205,1,3,Data extract received,1,0,2026-02-08
+ACC-1205,1,4,SSO configured,1,0,2026-02-15
+ACC-1205,1,5,API integration tested,1,0,2026-02-23
+ACC-1205,2,6,Workspace configured,1,0,2026-03-01
+ACC-1205,2,7,Workflows mapped,1,0,2026-03-08
+ACC-1205,2,8,Roles and permissions set,1,0,2026-03-14
+ACC-1205,3,9,Admin training delivered,1,0,2026-03-20
+ACC-1205,3,10,End-user training delivered,1,0,2026-03-26
+ACC-1205,4,11,UAT scripts shared,1,0,2026-04-01
+ACC-1205,4,12,Defects resolved,1,0,2026-04-08
+ACC-1205,4,13,Customer sign-off received,1,0,2026-04-14
+ACC-1205,5,14,Cutover plan approved,1,0,2026-04-19
+ACC-1205,5,15,Production go-live,1,0,2026-04-23
+ACC-1206,0,0,Kickoff meeting held,1,0,2026-01-25
+ACC-1206,0,1,Success plan agreed,1,0,2026-01-29
+ACC-1206,0,2,Project team named,1,0,2026-02-02
+ACC-1206,1,3,Data extract received,1,0,2026-02-17
+ACC-1206,1,4,SSO configured,1,0,2026-03-05
+ACC-1206,1,5,API integration tested,1,0,2026-03-20
+ACC-1206,2,6,Workspace configured,1,0,2026-04-02
+ACC-1206,2,7,Workflows mapped,1,0,2026-04-15
+ACC-1206,2,8,Roles and permissions set,1,0,2026-04-28
+ACC-1206,3,9,Admin training delivered,1,0,2026-07-05
+ACC-1206,3,10,End-user training delivered,1,0,2026-09-11
+ACC-1206,4,11,UAT scripts shared,1,0,2026-09-22
+ACC-1206,4,12,Defects resolved,1,0,2026-10-03
+ACC-1206,4,13,Customer sign-off received,1,0,2026-10-14
+ACC-1206,5,14,Cutover plan approved,1,0,2026-10-23
+ACC-1206,5,15,Production go-live,1,0,2026-10-31
+ACC-1207,0,0,Kickoff meeting held,1,0,2026-03-12
+ACC-1207,0,1,Success plan agreed,1,0,2026-03-14
+ACC-1207,0,2,Project team named,1,0,2026-03-16
+ACC-1207,1,3,Data extract received,1,0,2026-03-22
+ACC-1207,1,4,SSO configured,1,0,2026-03-28
+ACC-1207,1,5,API integration tested,1,0,2026-04-03
+ACC-1207,2,6,Workspace configured,1,0,2026-04-09
+ACC-1207,2,7,Workflows mapped,1,0,2026-04-14
+ACC-1207,2,8,Roles and permissions set,1,0,2026-04-20
+ACC-1207,3,9,Admin training delivered,1,0,2026-04-25
+ACC-1207,3,10,End-user training delivered,1,0,2026-04-29
+ACC-1207,4,11,UAT scripts shared,1,0,2026-05-04
+ACC-1207,4,12,Defects resolved,1,0,2026-05-10
+ACC-1207,4,13,Customer sign-off received,1,0,2026-05-15
+ACC-1207,5,14,Cutover plan approved,1,0,2026-05-19
+ACC-1207,5,15,Production go-live,1,0,2026-05-22
+ACC-1208,0,0,Kickoff meeting held,1,0,2026-11-03
+ACC-1208,0,1,Success plan agreed,1,0,2026-11-06
+ACC-1208,0,2,Project team named,1,0,2026-11-09
+ACC-1208,1,3,Data extract received,1,0,2026-11-13
+ACC-1208,1,4,SSO configured,1,0,2026-11-18
+ACC-1208,1,5,API integration tested,0,0,2026-12-17
+ACC-1208,2,6,Workspace configured,0,0,2027-01-15
+ACC-1208,2,7,Workflows mapped,0,0,2027-01-15
+ACC-1208,2,8,Roles and permissions set,0,0,2027-01-15
+ACC-1208,3,9,Admin training delivered,0,0,2027-02-01
+ACC-1208,3,10,End-user training delivered,0,0,2027-02-01
+ACC-1208,4,11,UAT scripts shared,0,0,2027-02-28
+ACC-1208,4,12,Defects resolved,0,0,2027-02-28
+ACC-1208,4,13,Customer sign-off received,0,0,2027-02-28
+ACC-1208,5,14,Cutover plan approved,0,0,2027-03-13
+ACC-1208,5,15,Production go-live,0,0,2027-03-13
+ACC-1209,0,0,Kickoff meeting held,1,0,2026-03-05
+ACC-1209,0,1,Success plan agreed,1,0,2026-03-08
+ACC-1209,0,2,Project team named,1,0,2026-03-11
+ACC-1209,1,3,Data extract received,1,0,2026-03-21
+ACC-1209,1,4,SSO configured,1,0,2026-03-31
+ACC-1209,1,5,API integration tested,1,0,2026-04-10
+ACC-1209,2,6,Workspace configured,1,0,2026-04-18
+ACC-1209,2,7,Workflows mapped,1,0,2026-04-27
+ACC-1209,2,8,Roles and permissions set,1,0,2026-05-05
+ACC-1209,3,9,Admin training delivered,1,0,2026-05-12
+ACC-1209,3,10,End-user training delivered,1,0,2026-05-18
+ACC-1209,4,11,UAT scripts shared,1,0,2026-05-26
+ACC-1209,4,12,Defects resolved,1,0,2026-06-02
+ACC-1209,4,13,Customer sign-off received,1,0,2026-06-10
+ACC-1209,5,14,Cutover plan approved,1,0,2026-06-16
+ACC-1209,5,15,Production go-live,1,0,2026-06-22
+ACC-1210,0,0,Kickoff meeting held,1,0,2026-05-24
+ACC-1210,0,1,Success plan agreed,1,0,2026-05-25
+ACC-1210,0,2,Project team named,1,0,2026-05-26
+ACC-1210,1,3,Data extract received,1,0,2026-05-31
+ACC-1210,1,4,SSO configured,1,0,2026-06-04
+ACC-1210,1,5,API integration tested,1,0,2026-06-09
+ACC-1210,2,6,Workspace configured,1,0,2026-06-12
+ACC-1210,2,7,Workflows mapped,1,0,2026-06-16
+ACC-1210,2,8,Roles and permissions set,1,0,2026-06-19
+ACC-1210,3,9,Admin training delivered,1,0,2026-06-22
+ACC-1210,3,10,End-user training delivered,1,0,2026-06-25
+ACC-1210,4,11,UAT scripts shared,1,0,2026-06-28
+ACC-1210,4,12,Defects resolved,1,0,2026-07-02
+ACC-1210,4,13,Customer sign-off received,1,0,2026-07-05
+ACC-1210,5,14,Cutover plan approved,1,0,2026-07-08
+ACC-1210,5,15,Production go-live,1,0,2026-07-10
+ACC-1211,0,0,Kickoff meeting held,1,0,2026-08-17
+ACC-1211,0,1,Success plan agreed,1,0,2026-08-19
+ACC-1211,0,2,Project team named,1,0,2026-08-20
+ACC-1211,1,3,Data extract received,1,0,2026-08-24
+ACC-1211,1,4,SSO configured,1,0,2026-08-29
+ACC-1211,1,5,API integration tested,1,0,2026-09-02
+ACC-1211,2,6,Workspace configured,1,0,2026-09-06
+ACC-1211,2,7,Workflows mapped,1,0,2026-09-09
+ACC-1211,2,8,Roles and permissions set,1,0,2026-09-13
+ACC-1211,3,9,Admin training delivered,1,0,2026-09-16
+ACC-1211,3,10,End-user training delivered,1,0,2026-09-19
+ACC-1211,4,11,UAT scripts shared,1,0,2026-09-22
+ACC-1211,4,12,Defects resolved,1,0,2026-09-25
+ACC-1211,4,13,Customer sign-off received,1,0,2026-09-28
+ACC-1211,5,14,Cutover plan approved,1,0,2026-10-01
+ACC-1211,5,15,Production go-live,1,0,2026-10-03
+ACC-1212,0,0,Kickoff meeting held,1,0,2026-03-30
+ACC-1212,0,1,Success plan agreed,1,0,2026-04-01
+ACC-1212,0,2,Project team named,1,0,2026-04-02
+ACC-1212,1,3,Data extract received,1,0,2026-04-07
+ACC-1212,1,4,SSO configured,1,0,2026-04-11
+ACC-1212,1,5,API integration tested,1,0,2026-04-16
+ACC-1212,2,6,Workspace configured,1,0,2026-04-20
+ACC-1212,2,7,Workflows mapped,1,0,2026-04-25
+ACC-1212,2,8,Roles and permissions set,1,0,2026-04-29
+ACC-1212,3,9,Admin training delivered,1,0,2026-05-03
+ACC-1212,3,10,End-user training delivered,1,0,2026-05-06
+ACC-1212,4,11,UAT scripts shared,1,0,2026-05-10
+ACC-1212,4,12,Defects resolved,1,0,2026-05-13
+ACC-1212,4,13,Customer sign-off received,1,0,2026-05-17
+ACC-1212,5,14,Cutover plan approved,1,0,2026-05-20
+ACC-1212,5,15,Production go-live,1,0,2026-05-22
+ACC-1213,0,0,Kickoff meeting held,1,0,2026-07-14
+ACC-1213,0,1,Success plan agreed,1,0,2026-07-15
+ACC-1213,0,2,Project team named,1,0,2026-07-17
+ACC-1213,1,3,Data extract received,1,0,2026-07-23
+ACC-1213,1,4,SSO configured,1,0,2026-07-28
+ACC-1213,1,5,API integration tested,1,0,2026-08-03
+ACC-1213,2,6,Workspace configured,1,0,2026-08-08
+ACC-1213,2,7,Workflows mapped,1,0,2026-08-12
+ACC-1213,2,8,Roles and permissions set,1,0,2026-08-17
+ACC-1213,3,9,Admin training delivered,1,0,2026-08-21
+ACC-1213,3,10,End-user training delivered,1,0,2026-08-25
+ACC-1213,4,11,UAT scripts shared,1,0,2026-08-29
+ACC-1213,4,12,Defects resolved,1,0,2026-09-03
+ACC-1213,4,13,Customer sign-off received,1,0,2026-09-07
+ACC-1213,5,14,Cutover plan approved,1,0,2026-09-11
+ACC-1213,5,15,Production go-live,1,0,2026-09-14
+ACC-1214,0,0,Kickoff meeting held,1,0,2026-06-27
+ACC-1214,0,1,Success plan agreed,1,0,2026-06-30
+ACC-1214,0,2,Project team named,1,0,2026-07-04
+ACC-1214,1,3,Data extract received,1,0,2026-07-15
+ACC-1214,1,4,SSO configured,1,0,2026-07-27
+ACC-1214,1,5,API integration tested,1,0,2026-08-07
+ACC-1214,2,6,Workspace configured,1,0,2026-08-15
+ACC-1214,2,7,Workflows mapped,1,0,2026-08-24
+ACC-1214,2,8,Roles and permissions set,1,0,2026-09-01
+ACC-1214,3,9,Admin training delivered,1,0,2026-09-09
+ACC-1214,3,10,End-user training delivered,1,0,2026-09-16
+ACC-1214,4,11,UAT scripts shared,1,0,2026-09-24
+ACC-1214,4,12,Defects resolved,1,0,2026-10-03
+ACC-1214,4,13,Customer sign-off received,1,0,2026-10-11
+ACC-1214,5,14,Cutover plan approved,1,0,2026-10-17
+ACC-1214,5,15,Production go-live,1,0,2026-10-23
+ACC-1215,0,0,Kickoff meeting held,1,0,2026-02-20
+ACC-1215,0,1,Success plan agreed,1,0,2026-02-22
+ACC-1215,0,2,Project team named,1,0,2026-02-23
+ACC-1215,1,3,Data extract received,1,0,2026-02-27
+ACC-1215,1,4,SSO configured,1,0,2026-03-03
+ACC-1215,1,5,API integration tested,1,0,2026-03-07
+ACC-1215,2,6,Workspace configured,1,0,2026-03-11
+ACC-1215,2,7,Workflows mapped,1,0,2026-03-14
+ACC-1215,2,8,Roles and permissions set,1,0,2026-03-18
+ACC-1215,3,9,Admin training delivered,1,0,2026-03-21
+ACC-1215,3,10,End-user training delivered,1,0,2026-03-23
+ACC-1215,4,11,UAT scripts shared,1,0,2026-03-26
+ACC-1215,4,12,Defects resolved,1,0,2026-03-28
+ACC-1215,4,13,Customer sign-off received,1,0,2026-03-31
+ACC-1215,5,14,Cutover plan approved,1,0,2026-04-03
+ACC-1215,5,15,Production go-live,1,0,2026-04-05
+ACC-1216,0,0,Kickoff meeting held,1,0,2026-06-18
+ACC-1216,0,1,Success plan agreed,1,0,2026-06-20
+ACC-1216,0,2,Project team named,1,0,2026-06-22
+ACC-1216,1,3,Data extract received,1,0,2026-06-29
+ACC-1216,1,4,SSO configured,1,0,2026-07-07
+ACC-1216,1,5,API integration tested,1,0,2026-07-14
+ACC-1216,2,6,Workspace configured,1,0,2026-07-19
+ACC-1216,2,7,Workflows mapped,1,0,2026-07-25
+ACC-1216,2,8,Roles and permissions set,1,0,2026-07-30
+ACC-1216,3,9,Admin training delivered,1,0,2026-08-04
+ACC-1216,3,10,End-user training delivered,1,0,2026-08-09
+ACC-1216,4,11,UAT scripts shared,1,0,2026-08-14
+ACC-1216,4,12,Defects resolved,1,0,2026-08-19
+ACC-1216,4,13,Customer sign-off received,1,0,2026-08-24
+ACC-1216,5,14,Cutover plan approved,1,0,2026-08-28
+ACC-1216,5,15,Production go-live,1,0,2026-08-31
+ACC-1217,0,0,Kickoff meeting held,1,0,2026-03-01
+ACC-1217,0,1,Success plan agreed,1,0,2026-03-02
+ACC-1217,0,2,Project team named,1,0,2026-03-03
+ACC-1217,1,3,Data extract received,1,0,2026-03-07
+ACC-1217,1,4,SSO configured,1,0,2026-03-12
+ACC-1217,1,5,API integration tested,1,0,2026-03-16
+ACC-1217,2,6,Workspace configured,1,0,2026-03-19
+ACC-1217,2,7,Workflows mapped,1,0,2026-03-23
+ACC-1217,2,8,Roles and permissions set,1,0,2026-03-26
+ACC-1217,3,9,Admin training delivered,1,0,2026-03-29
+ACC-1217,3,10,End-user training delivered,1,0,2026-03-31
+ACC-1217,4,11,UAT scripts shared,1,0,2026-04-03
+ACC-1217,4,12,Defects resolved,1,0,2026-04-07
+ACC-1217,4,13,Customer sign-off received,1,0,2026-04-10
+ACC-1217,5,14,Cutover plan approved,1,0,2026-04-13
+ACC-1217,5,15,Production go-live,1,0,2026-04-15
+ACC-1218,0,0,Kickoff meeting held,1,0,2026-02-25
+ACC-1218,0,1,Success plan agreed,1,0,2026-02-27
+ACC-1218,0,2,Project team named,1,0,2026-03-01
+ACC-1218,1,3,Data extract received,1,0,2026-03-09
+ACC-1218,1,4,SSO configured,1,0,2026-03-16
+ACC-1218,1,5,API integration tested,1,0,2026-03-24
+ACC-1218,2,6,Workspace configured,1,0,2026-03-29
+ACC-1218,2,7,Workflows mapped,1,0,2026-04-04
+ACC-1218,2,8,Roles and permissions set,1,0,2026-04-09
+ACC-1218,3,9,Admin training delivered,1,0,2026-04-14
+ACC-1218,3,10,End-user training delivered,1,0,2026-04-18
+ACC-1218,4,11,UAT scripts shared,1,0,2026-04-23
+ACC-1218,4,12,Defects resolved,1,0,2026-04-28
+ACC-1218,4,13,Customer sign-off received,1,0,2026-05-03
+ACC-1218,5,14,Cutover plan approved,1,0,2026-05-07
+ACC-1218,5,15,Production go-live,1,0,2026-05-10
+ACC-1219,0,0,Kickoff meeting held,1,0,2026-10-19
+ACC-1219,0,1,Success plan agreed,1,0,2026-10-21
+ACC-1219,0,2,Project team named,1,0,2026-10-23
+ACC-1219,1,3,Data extract received,1,0,2026-10-29
+ACC-1219,1,4,SSO configured,1,0,2026-11-05
+ACC-1219,1,5,API integration tested,1,0,2026-11-11
+ACC-1219,2,6,Workspace configured,1,0,2026-11-16
+ACC-1219,2,7,Workflows mapped,1,0,2026-11-21
+ACC-1219,2,8,Roles and permissions set,1,0,2026-11-26
+ACC-1219,3,9,Admin training delivered,0,0,2026-12-26
+ACC-1219,3,10,End-user training delivered,0,0,2026-12-26
+ACC-1219,4,11,UAT scripts shared,0,0,2027-01-15
+ACC-1219,4,12,Defects resolved,0,0,2027-01-15
+ACC-1219,4,13,Customer sign-off received,0,0,2027-01-15
+ACC-1219,5,14,Cutover plan approved,0,0,2027-01-25
+ACC-1219,5,15,Production go-live,0,0,2027-01-25
+ACC-1220,0,0,Kickoff meeting held,1,0,2026-05-05
+ACC-1220,0,1,Success plan agreed,1,0,2026-05-08
+ACC-1220,0,2,Project team named,1,0,2026-05-11
+ACC-1220,1,3,Data extract received,1,0,2026-05-21
+ACC-1220,1,4,SSO configured,1,0,2026-05-30
+ACC-1220,1,5,API integration tested,1,0,2026-06-09
+ACC-1220,2,6,Workspace configured,1,0,2026-06-17
+ACC-1220,2,7,Workflows mapped,1,0,2026-06-26
+ACC-1220,2,8,Roles and permissions set,1,0,2026-07-04
+ACC-1220,3,9,Admin training delivered,1,0,2026-07-12
+ACC-1220,3,10,End-user training delivered,1,0,2026-07-19
+ACC-1220,4,11,UAT scripts shared,1,0,2026-07-27
+ACC-1220,4,12,Defects resolved,1,0,2026-08-05
+ACC-1220,4,13,Customer sign-off received,1,0,2026-08-13
+ACC-1220,5,14,Cutover plan approved,1,0,2026-08-19
+ACC-1220,5,15,Production go-live,1,0,2026-08-25
+ACC-1221,0,0,Kickoff meeting held,1,0,2026-09-22
+ACC-1221,0,1,Success plan agreed,1,0,2026-09-23
+ACC-1221,0,2,Project team named,1,0,2026-09-25
+ACC-1221,1,3,Data extract received,1,0,2026-09-30
+ACC-1221,1,4,SSO configured,1,0,2026-10-06
+ACC-1221,1,5,API integration tested,1,0,2026-10-11
+ACC-1221,2,6,Workspace configured,1,0,2026-10-15
+ACC-1221,2,7,Workflows mapped,1,0,2026-10-20
+ACC-1221,2,8,Roles and permissions set,1,0,2026-10-24
+ACC-1221,3,9,Admin training delivered,1,0,2026-10-28
+ACC-1221,3,10,End-user training delivered,1,0,2026-10-31
+ACC-1221,4,11,UAT scripts shared,1,0,2026-11-03
+ACC-1221,4,12,Defects resolved,1,0,2026-11-06
+ACC-1221,4,13,Customer sign-off received,1,0,2026-11-09
+ACC-1221,5,14,Cutover plan approved,1,0,2026-11-12
+ACC-1221,5,15,Production go-live,1,0,2026-11-14
+ACC-1222,0,0,Kickoff meeting held,1,0,2026-07-11
+ACC-1222,0,1,Success plan agreed,1,0,2026-07-14
+ACC-1222,0,2,Project team named,1,0,2026-07-18
+ACC-1222,1,3,Data extract received,1,0,2026-08-01
+ACC-1222,1,4,SSO configured,1,0,2026-08-14
+ACC-1222,1,5,API integration tested,1,0,2026-08-28
+ACC-1222,2,6,Workspace configured,1,0,2026-09-08
+ACC-1222,2,7,Workflows mapped,1,0,2026-09-19
+ACC-1222,2,8,Roles and permissions set,1,0,2026-09-30
+ACC-1222,3,9,Admin training delivered,1,0,2026-10-10
+ACC-1222,3,10,End-user training delivered,1,0,2026-10-20
+ACC-1222,4,11,UAT scripts shared,1,0,2026-10-30
+ACC-1222,4,12,Defects resolved,1,0,2026-11-08
+ACC-1222,4,13,Customer sign-off received,1,0,2026-11-18
+ACC-1222,5,14,Cutover plan approved,0,1,2026-11-14
+ACC-1222,5,15,Production go-live,0,0,2026-11-14
+ACC-1223,0,0,Kickoff meeting held,1,0,2026-04-09
+ACC-1223,0,1,Success plan agreed,1,0,2026-04-12
+ACC-1223,0,2,Project team named,1,0,2026-04-16
+ACC-1223,1,3,Data extract received,1,0,2026-04-29
+ACC-1223,1,4,SSO configured,1,0,2026-05-11
+ACC-1223,1,5,API integration tested,1,0,2026-05-24
+ACC-1223,2,6,Workspace configured,1,0,2026-06-05
+ACC-1223,2,7,Workflows mapped,1,0,2026-06-18
+ACC-1223,2,8,Roles and permissions set,1,0,2026-06-30
+ACC-1223,3,9,Admin training delivered,1,0,2026-07-11
+ACC-1223,3,10,End-user training delivered,1,0,2026-07-21
+ACC-1223,4,11,UAT scripts shared,1,0,2026-07-31
+ACC-1223,4,12,Defects resolved,1,0,2026-08-09
+ACC-1223,4,13,Customer sign-off received,1,0,2026-08-19
+ACC-1223,5,14,Cutover plan approved,1,0,2026-08-27
+ACC-1223,5,15,Production go-live,1,0,2026-09-04
+ACC-1224,0,0,Kickoff meeting held,1,0,2026-06-11
+ACC-1224,0,1,Success plan agreed,1,0,2026-06-12
+ACC-1224,0,2,Project team named,1,0,2026-06-13
+ACC-1224,1,3,Data extract received,1,0,2026-06-16
+ACC-1224,1,4,SSO configured,1,0,2026-06-20
+ACC-1224,1,5,API integration tested,1,0,2026-06-23
+ACC-1224,2,6,Workspace configured,1,0,2026-06-26
+ACC-1224,2,7,Workflows mapped,1,0,2026-06-29
+ACC-1224,2,8,Roles and permissions set,1,0,2026-07-02
+ACC-1224,3,9,Admin training delivered,1,0,2026-07-05
+ACC-1224,3,10,End-user training delivered,1,0,2026-07-08
+ACC-1224,4,11,UAT scripts shared,1,0,2026-07-11
+ACC-1224,4,12,Defects resolved,1,0,2026-07-13
+ACC-1224,4,13,Customer sign-off received,1,0,2026-07-16
+ACC-1224,5,14,Cutover plan approved,1,0,2026-07-19
+ACC-1224,5,15,Production go-live,1,0,2026-07-21
+ACC-1225,0,0,Kickoff meeting held,1,0,2026-11-11
+ACC-1225,0,1,Success plan agreed,1,0,2026-11-13
+ACC-1225,0,2,Project team named,1,0,2026-11-14
+ACC-1225,1,3,Data extract received,1,0,2026-11-18
+ACC-1225,1,4,SSO configured,1,0,2026-11-21
+ACC-1225,1,5,API integration tested,1,0,2026-11-25
+ACC-1225,2,6,Workspace configured,0,0,2026-12-16
+ACC-1225,2,7,Workflows mapped,0,1,2026-12-16
+ACC-1225,2,8,Roles and permissions set,0,0,2026-12-16
+ACC-1225,3,9,Admin training delivered,0,0,2026-12-24
+ACC-1225,3,10,End-user training delivered,0,0,2026-12-24
+ACC-1225,4,11,UAT scripts shared,0,0,2027-01-06
+ACC-1225,4,12,Defects resolved,0,0,2027-01-06
+ACC-1225,4,13,Customer sign-off received,0,0,2027-01-06
+ACC-1225,5,14,Cutover plan approved,0,0,2027-01-12
+ACC-1225,5,15,Production go-live,0,0,2027-01-12
+ACC-1226,0,0,Kickoff meeting held,1,0,2026-02-20
+ACC-1226,0,1,Success plan agreed,1,0,2026-02-23
+ACC-1226,0,2,Project team named,1,0,2026-02-25
+ACC-1226,1,3,Data extract received,1,0,2026-03-05
+ACC-1226,1,4,SSO configured,1,0,2026-03-14
+ACC-1226,1,5,API integration tested,1,0,2026-03-22
+ACC-1226,2,6,Workspace configured,1,0,2026-03-30
+ACC-1226,2,7,Workflows mapped,1,0,2026-04-08
+ACC-1226,2,8,Roles and permissions set,1,0,2026-04-16
+ACC-1226,3,9,Admin training delivered,1,0,2026-04-24
+ACC-1226,3,10,End-user training delivered,1,0,2026-05-01
+ACC-1226,4,11,UAT scripts shared,1,0,2026-05-08
+ACC-1226,4,12,Defects resolved,1,0,2026-05-16
+ACC-1226,4,13,Customer sign-off received,1,0,2026-05-23
+ACC-1226,5,14,Cutover plan approved,1,0,2026-05-28
+ACC-1226,5,15,Production go-live,1,0,2026-06-01
+ACC-1227,0,0,Kickoff meeting held,1,0,2026-08-21
+ACC-1227,0,1,Success plan agreed,1,0,2026-08-23
+ACC-1227,0,2,Project team named,1,0,2026-08-25
+ACC-1227,1,3,Data extract received,1,0,2026-08-31
+ACC-1227,1,4,SSO configured,1,0,2026-09-07
+ACC-1227,1,5,API integration tested,1,0,2026-09-13
+ACC-1227,2,6,Workspace configured,1,0,2026-09-19
+ACC-1227,2,7,Workflows mapped,1,0,2026-09-25
+ACC-1227,2,8,Roles and permissions set,1,0,2026-10-01
+ACC-1227,3,9,Admin training delivered,1,0,2026-10-06
+ACC-1227,3,10,End-user training delivered,1,0,2026-10-10
+ACC-1227,4,11,UAT scripts shared,1,0,2026-10-15
+ACC-1227,4,12,Defects resolved,1,0,2026-10-20
+ACC-1227,4,13,Customer sign-off received,1,0,2026-10-25
+ACC-1227,5,14,Cutover plan approved,1,0,2026-10-29
+ACC-1227,5,15,Production go-live,1,0,2026-11-02
+ACC-1228,0,0,Kickoff meeting held,1,0,2026-03-10
+ACC-1228,0,1,Success plan agreed,1,0,2026-03-11
+ACC-1228,0,2,Project team named,1,0,2026-03-12
+ACC-1228,1,3,Data extract received,1,0,2026-03-16
+ACC-1228,1,4,SSO configured,1,0,2026-03-20
+ACC-1228,1,5,API integration tested,1,0,2026-03-24
+ACC-1228,2,6,Workspace configured,1,0,2026-03-27
+ACC-1228,2,7,Workflows mapped,1,0,2026-03-30
+ACC-1228,2,8,Roles and permissions set,1,0,2026-04-02
+ACC-1228,3,9,Admin training delivered,1,0,2026-04-05
+ACC-1228,3,10,End-user training delivered,1,0,2026-04-08
+ACC-1228,4,11,UAT scripts shared,1,0,2026-04-11
+ACC-1228,4,12,Defects resolved,1,0,2026-04-15
+ACC-1228,4,13,Customer sign-off received,1,0,2026-04-18
+ACC-1228,5,14,Cutover plan approved,1,0,2026-04-21
+ACC-1228,5,15,Production go-live,1,0,2026-04-23
+ACC-1229,0,0,Kickoff meeting held,1,0,2026-09-28
+ACC-1229,0,1,Success plan agreed,1,0,2026-09-30
+ACC-1229,0,2,Project team named,1,0,2026-10-01
+ACC-1229,1,3,Data extract received,1,0,2026-10-06
+ACC-1229,1,4,SSO configured,1,0,2026-10-11
+ACC-1229,1,5,API integration tested,1,0,2026-10-16
+ACC-1229,2,6,Workspace configured,1,0,2026-10-20
+ACC-1229,2,7,Workflows mapped,1,0,2026-10-24
+ACC-1229,2,8,Roles and permissions set,1,0,2026-10-28
+ACC-1229,3,9,Admin training delivered,1,0,2026-11-01
+ACC-1229,3,10,End-user training delivered,1,0,2026-11-04
+ACC-1229,4,11,UAT scripts shared,1,0,2026-11-08
+ACC-1229,4,12,Defects resolved,1,0,2026-11-11
+ACC-1229,4,13,Customer sign-off received,1,0,2026-11-15
+ACC-1229,5,14,Cutover plan approved,0,1,2026-11-20
+ACC-1229,5,15,Production go-live,0,0,2026-11-20
+ACC-1230,0,0,Kickoff meeting held,1,0,2026-02-10
+ACC-1230,0,1,Success plan agreed,1,0,2026-02-12
+ACC-1230,0,2,Project team named,1,0,2026-02-15
+ACC-1230,1,3,Data extract received,1,0,2026-02-25
+ACC-1230,1,4,SSO configured,1,0,2026-03-06
+ACC-1230,1,5,API integration tested,1,0,2026-03-16
+ACC-1230,2,6,Workspace configured,1,0,2026-03-23
+ACC-1230,2,7,Workflows mapped,1,0,2026-03-30
+ACC-1230,2,8,Roles and permissions set,1,0,2026-04-06
+ACC-1230,3,9,Admin training delivered,1,0,2026-04-13
+ACC-1230,3,10,End-user training delivered,1,0,2026-04-19
+ACC-1230,4,11,UAT scripts shared,1,0,2026-04-25
+ACC-1230,4,12,Defects resolved,1,0,2026-05-01
+ACC-1230,4,13,Customer sign-off received,1,0,2026-05-07
+ACC-1230,5,14,Cutover plan approved,1,0,2026-05-12
+ACC-1230,5,15,Production go-live,1,0,2026-05-16
+ACC-1231,0,0,Kickoff meeting held,1,0,2026-07-05
+ACC-1231,0,1,Success plan agreed,1,0,2026-07-06
+ACC-1231,0,2,Project team named,1,0,2026-07-07
+ACC-1231,1,3,Data extract received,1,0,2026-07-11
+ACC-1231,1,4,SSO configured,1,0,2026-07-14
+ACC-1231,1,5,API integration tested,1,0,2026-07-18
+ACC-1231,2,6,Workspace configured,1,0,2026-07-21
+ACC-1231,2,7,Workflows mapped,1,0,2026-07-25
+ACC-1231,2,8,Roles and permissions set,1,0,2026-07-28
+ACC-1231,3,9,Admin training delivered,1,0,2026-07-31
+ACC-1231,3,10,End-user training delivered,1,0,2026-08-03
+ACC-1231,4,11,UAT scripts shared,1,0,2026-08-05
+ACC-1231,4,12,Defects resolved,1,0,2026-08-08
+ACC-1231,4,13,Customer sign-off received,1,0,2026-08-10
+ACC-1231,5,14,Cutover plan approved,1,0,2026-08-13
+ACC-1231,5,15,Production go-live,1,0,2026-08-15
+ACC-1232,0,0,Kickoff meeting held,1,0,2026-02-20
+ACC-1232,0,1,Success plan agreed,1,0,2026-02-21
+ACC-1232,0,2,Project team named,1,0,2026-02-23
+ACC-1232,1,3,Data extract received,1,0,2026-03-01
+ACC-1232,1,4,SSO configured,1,0,2026-03-08
+ACC-1232,1,5,API integration tested,1,0,2026-03-14
+ACC-1232,2,6,Workspace configured,1,0,2026-03-19
+ACC-1232,2,7,Workflows mapped,1,0,2026-03-25
+ACC-1232,2,8,Roles and permissions set,1,0,2026-03-30
+ACC-1232,3,9,Admin training delivered,1,0,2026-04-03
+ACC-1232,3,10,End-user training delivered,1,0,2026-04-07
+ACC-1232,4,11,UAT scripts shared,1,0,2026-04-11
+ACC-1232,4,12,Defects resolved,1,0,2026-04-16
+ACC-1232,4,13,Customer sign-off received,1,0,2026-04-20
+ACC-1232,5,14,Cutover plan approved,1,0,2026-04-24
+ACC-1232,5,15,Production go-live,1,0,2026-04-27
+ACC-1233,0,0,Kickoff meeting held,1,0,2026-08-06
+ACC-1233,0,1,Success plan agreed,1,0,2026-08-07
+ACC-1233,0,2,Project team named,1,0,2026-08-08
+ACC-1233,1,3,Data extract received,1,0,2026-08-12
+ACC-1233,1,4,SSO configured,1,0,2026-08-15
+ACC-1233,1,5,API integration tested,1,0,2026-08-19
+ACC-1233,2,6,Workspace configured,1,0,2026-08-22
+ACC-1233,2,7,Workflows mapped,1,0,2026-08-26
+ACC-1233,2,8,Roles and permissions set,1,0,2026-08-29
+ACC-1233,3,9,Admin training delivered,1,0,2026-09-01
+ACC-1233,3,10,End-user training delivered,1,0,2026-09-04
+ACC-1233,4,11,UAT scripts shared,1,0,2026-09-07
+ACC-1233,4,12,Defects resolved,1,0,2026-09-11
+ACC-1233,4,13,Customer sign-off received,1,0,2026-09-14
+ACC-1233,5,14,Cutover plan approved,1,0,2026-09-16
+ACC-1233,5,15,Production go-live,1,0,2026-09-18
+ACC-1234,0,0,Kickoff meeting held,1,0,2026-08-12
+ACC-1234,0,1,Success plan agreed,1,0,2026-08-14
+ACC-1234,0,2,Project team named,1,0,2026-08-15
+ACC-1234,1,3,Data extract received,1,0,2026-08-20
+ACC-1234,1,4,SSO configured,1,0,2026-08-25
+ACC-1234,1,5,API integration tested,1,0,2026-08-30
+ACC-1234,2,6,Workspace configured,1,0,2026-09-03
+ACC-1234,2,7,Workflows mapped,1,0,2026-09-07
+ACC-1234,2,8,Roles and permissions set,1,0,2026-09-11
+ACC-1234,3,9,Admin training delivered,1,0,2026-09-15
+ACC-1234,3,10,End-user training delivered,1,0,2026-09-19
+ACC-1234,4,11,UAT scripts shared,1,0,2026-09-23
+ACC-1234,4,12,Defects resolved,1,0,2026-09-26
+ACC-1234,4,13,Customer sign-off received,1,0,2026-09-30
+ACC-1234,5,14,Cutover plan approved,1,0,2026-10-03
+ACC-1234,5,15,Production go-live,1,0,2026-10-05
+ACC-1235,0,0,Kickoff meeting held,1,0,2026-08-20
+ACC-1235,0,1,Success plan agreed,1,0,2026-08-23
+ACC-1235,0,2,Project team named,1,0,2026-08-26
+ACC-1235,1,3,Data extract received,1,0,2026-09-05
+ACC-1235,1,4,SSO configured,1,0,2026-09-16
+ACC-1235,1,5,API integration tested,1,0,2026-09-26
+ACC-1235,2,6,Workspace configured,1,0,2026-10-04
+ACC-1235,2,7,Workflows mapped,1,0,2026-10-11
+ACC-1235,2,8,Roles and permissions set,1,0,2026-10-19
+ACC-1235,3,9,Admin training delivered,1,0,2026-10-27
+ACC-1235,3,10,End-user training delivered,1,0,2026-11-04
+ACC-1235,4,11,UAT scripts shared,1,0,2026-11-11
+ACC-1235,4,12,Defects resolved,1,0,2026-11-19
+ACC-1235,4,13,Customer sign-off received,1,0,2026-11-26
+ACC-1235,5,14,Cutover plan approved,0,0,2026-11-25
+ACC-1235,5,15,Production go-live,0,0,2026-11-25
+ACC-1236,0,0,Kickoff meeting held,1,0,2026-10-13
+ACC-1236,0,1,Success plan agreed,1,0,2026-10-14
+ACC-1236,0,2,Project team named,1,0,2026-10-16
+ACC-1236,1,3,Data extract received,1,0,2026-10-22
+ACC-1236,1,4,SSO configured,1,0,2026-10-27
+ACC-1236,1,5,API integration tested,1,0,2026-11-02
+ACC-1236,2,6,Workspace configured,1,0,2026-11-07
+ACC-1236,2,7,Workflows mapped,1,0,2026-11-11
+ACC-1236,2,8,Roles and permissions set,1,0,2026-11-16
+ACC-1236,3,9,Admin training delivered,1,0,2026-11-21
+ACC-1236,3,10,End-user training delivered,1,0,2026-11-26
+ACC-1236,4,11,UAT scripts shared,0,0,2026-12-27
+ACC-1236,4,12,Defects resolved,0,0,2026-12-27
+ACC-1236,4,13,Customer sign-off received,0,0,2026-12-27
+ACC-1236,5,14,Cutover plan approved,0,0,2027-01-05
+ACC-1236,5,15,Production go-live,0,0,2027-01-05
+ACC-1237,0,0,Kickoff meeting held,1,0,2026-03-09
+ACC-1237,0,1,Success plan agreed,1,0,2026-03-11
+ACC-1237,0,2,Project team named,1,0,2026-03-12
+ACC-1237,1,3,Data extract received,1,0,2026-03-17
+ACC-1237,1,4,SSO configured,1,0,2026-03-21
+ACC-1237,1,5,API integration tested,1,0,2026-03-26
+ACC-1237,2,6,Workspace configured,1,0,2026-03-30
+ACC-1237,2,7,Workflows mapped,1,0,2026-04-03
+ACC-1237,2,8,Roles and permissions set,1,0,2026-04-07
+ACC-1237,3,9,Admin training delivered,1,0,2026-04-10
+ACC-1237,3,10,End-user training delivered,1,0,2026-04-13
+ACC-1237,4,11,UAT scripts shared,1,0,2026-04-17
+ACC-1237,4,12,Defects resolved,1,0,2026-04-20
+ACC-1237,4,13,Customer sign-off received,1,0,2026-04-24
+ACC-1237,5,14,Cutover plan approved,1,0,2026-04-27
+ACC-1237,5,15,Production go-live,1,0,2026-04-29
+ACC-1238,0,0,Kickoff meeting held,1,0,2026-11-09
+ACC-1238,0,1,Success plan agreed,1,0,2026-11-10
+ACC-1238,0,2,Project team named,1,0,2026-11-11
+ACC-1238,1,3,Data extract received,1,0,2026-11-15
+ACC-1238,1,4,SSO configured,1,0,2026-11-18
+ACC-1238,1,5,API integration tested,1,0,2026-11-22
+ACC-1238,2,6,Workspace configured,0,0,2026-12-08
+ACC-1238,2,7,Workflows mapped,0,0,2026-12-08
+ACC-1238,2,8,Roles and permissions set,0,0,2026-12-08
+ACC-1238,3,9,Admin training delivered,0,0,2026-12-15
+ACC-1238,3,10,End-user training delivered,0,0,2026-12-15
+ACC-1238,4,11,UAT scripts shared,0,0,2026-12-26
+ACC-1238,4,12,Defects resolved,0,0,2026-12-26
+ACC-1238,4,13,Customer sign-off received,0,0,2026-12-26
+ACC-1238,5,14,Cutover plan approved,0,0,2026-12-31
+ACC-1238,5,15,Production go-live,0,0,2026-12-31
+ACC-1239,0,0,Kickoff meeting held,1,0,2026-01-14
+ACC-1239,0,1,Success plan agreed,1,0,2026-01-16
+ACC-1239,0,2,Project team named,1,0,2026-01-17
+ACC-1239,1,3,Data extract received,1,0,2026-01-21
+ACC-1239,1,4,SSO configured,1,0,2026-01-26
+ACC-1239,1,5,API integration tested,1,0,2026-01-30
+ACC-1239,2,6,Workspace configured,1,0,2026-02-03
+ACC-1239,2,7,Workflows mapped,1,0,2026-02-06
+ACC-1239,2,8,Roles and permissions set,1,0,2026-02-10
+ACC-1239,3,9,Admin training delivered,1,0,2026-02-13
+ACC-1239,3,10,End-user training delivered,1,0,2026-02-16
+ACC-1239,4,11,UAT scripts shared,1,0,2026-04-03
+ACC-1239,4,12,Defects resolved,1,0,2026-05-20
+ACC-1239,4,13,Customer sign-off received,1,0,2026-07-05
+ACC-1239,5,14,Cutover plan approved,1,0,2026-07-08
+ACC-1239,5,15,Production go-live,1,0,2026-07-10
+ACC-1240,0,0,Kickoff meeting held,1,0,2026-10-08
+ACC-1240,0,1,Success plan agreed,1,0,2026-10-11
+ACC-1240,0,2,Project team named,1,0,2026-10-15
+ACC-1240,1,3,Data extract received,1,0,2026-10-27
+ACC-1240,1,4,SSO configured,1,0,2026-11-08
+ACC-1240,1,5,API integration tested,1,0,2026-11-20
+ACC-1240,2,6,Workspace configured,0,0,2026-12-26
+ACC-1240,2,7,Workflows mapped,0,0,2026-12-26
+ACC-1240,2,8,Roles and permissions set,0,0,2026-12-26
+ACC-1240,3,9,Admin training delivered,0,0,2027-01-14
+ACC-1240,3,10,End-user training delivered,0,0,2027-01-14
+ACC-1240,4,11,UAT scripts shared,0,0,2027-02-12
+ACC-1240,4,12,Defects resolved,0,0,2027-02-12
+ACC-1240,4,13,Customer sign-off received,0,0,2027-02-12
+ACC-1240,5,14,Cutover plan approved,0,0,2027-02-27
+ACC-1240,5,15,Production go-live,0,0,2027-02-27
