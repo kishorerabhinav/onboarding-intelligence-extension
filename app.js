@@ -123,6 +123,11 @@ function buildModel(T){
     ttm.push({grr: 1 - loss / st, nrr: 1 + (ex - loss) / st, logoChurn: w.reduce((s, x) => s + x.churnLogos, 0) / bridge[q - 11].startLogos, arr: r.end}); });
   if (ttm.length !== MONTHS.length) throw new Error(`The ARR bridge needs monthly rows from Jan 2025 to Nov 2026; found ${bridge.length} rows.`);
 
+  return {accts, bridge, ttm, ...metrics(accts, bridge, ttm)};
+}
+
+/* account-based metrics; recomputed whenever the dashboard filter changes */
+function metrics(accts, bridge, ttm){
   const ME = MONTHS.map((m, i) => Date.UTC(2026, i + 1, 0) / DAY);
   const activeAt = (a, d) => a.start <= d && !(a.goLive && a.goLive <= d) && !(a.cancelDate && a.cancelDate <= d) && !(a.pauseDate && a.pauseDate <= d);
   const monthOf = d => new Date(d * DAY).getUTCMonth();
@@ -136,7 +141,7 @@ function buildModel(T){
   const k = {total: accts.length, active: accts.filter(a => a.status === 'Active').length, completed: completed.length,
     paused: accts.filter(a => a.status === 'Paused').length, cancelled: accts.filter(a => a.status === 'Cancelled').length,
     onTime: completed.filter(a => a.goLive <= a.expected).length, delayed: accts.filter(a => a.delayed).length,
-    avgDur: completed.reduce((s, a) => s + (a.goLive - a.start), 0) / Math.max(1, completed.length)};
+    avgDur: completed.length ? completed.reduce((s, a) => s + (a.goLive - a.start), 0) / completed.length : null};
   k.rate = k.onTime / Math.max(1, k.completed);
   const sumR = (a, b) => { let c = 0, o = 0; for (let i = a; i <= b; i++) { c += series[i].completed; o += series[i].onTime; } return c ? o / c : 0; };
   k.rateLast3 = sumR(8, 10); k.ratePrev3 = sumR(5, 7);
@@ -145,7 +150,7 @@ function buildModel(T){
   Object.assign(k, {arr: last.arr, grr: last.grr, nrr: last.nrr, logoChurn: last.logoChurn,
     arrOnb: accts.filter(a => a.status === 'Active').reduce((s, a) => s + a.arr, 0),
     arrRisk: accts.filter(a => a.delayed).reduce((s, a) => s + a.arr, 0), logos: bridge[bridge.length - 1].endLogos});
-  return {accts, series, k, bridge, ttm};
+  return {series, k};
 }
 
 /* ---------- sources ---------- */
@@ -177,7 +182,18 @@ async function loadTableau(){
   }
   return t;
 }
-let DATA = null, SOURCE = 'Preview';
+let DATA = null, BASE = null, SOURCE = 'Preview';
+/* dashboard-wide filter: clicking a segment, region, owner, status or stage filters every view */
+const GF_LABEL = {seg: 'Segment', region: 'Region', owner: 'Owner', status: 'Status', stage: 'Stage'};
+const gfValue = (k, v) => k === 'stage' ? STAGES[+v] : v;
+function applyFilter(){
+  const f = appState.gf;
+  const keep = a => (!f.seg || a.seg === f.seg) && (!f.region || a.region === f.region) && (!f.owner || a.owner === f.owner)
+    && (!f.status || a.status === f.status) && (f.stage == null || (a.status === 'Active' && a.curStage === +f.stage));
+  const accts = Object.keys(f).length ? BASE.accts.filter(keep) : BASE.accts;
+  DATA = {...BASE, accts, ...metrics(accts, BASE.bridge, BASE.ttm)};
+}
+const isOn = (k, v) => appState.gf[k] != null && String(appState.gf[k]) === String(v);
 const TW = 460;   // width of the trend chart beside each KPI (card 600 − KPI column 140)
 
 const fmt = d => { const t = new Date(d * DAY); return t.getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][t.getUTCMonth()] + ' ' + t.getUTCFullYear(); };
@@ -204,7 +220,7 @@ const DEFS = [
   ['Month-end trend values', 'Active and delayed are counted on the last day of each month using the same rules. November’s month-end equals the as-of date, so the last bar matches the KPI.']
 ];
 
-const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false };
+const appState = { view: 'overview', viewBy: 'Segment', filt: {range: 'All', stage: 'All', seg: 'All', owner: 'All', region: 'All'}, sort: {k: 'daysDelayed', dir: -1}, acc: null, defs: false, hide: ['seg', 'region', 'expected'], q: '', colMenu: false, gf: {} };
 
 const ICON = {
   ov: '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="9" width="3" height="6"/><rect x="6" y="5" width="3" height="10"/><rect x="11" y="2" width="3" height="13"/></svg>',
@@ -215,21 +231,21 @@ const ICON = {
 function header(st){
   const k = DATA.k;
   const kp = [['ARR', money(k.arr)], ['NRR · TTM', pct1(k.nrr)], ['GRR · TTM', pct1(k.grr), 1], ['Logo churn · TTM', pct1(k.logoChurn)],
-    ['ARR in onboarding', money(k.arrOnb)], ['ARR at risk', money(k.arrRisk), 1, 'delayed'], ['Avg time to live', Math.round(k.avgDur) + ' days']];
+    ['ARR in onboarding', money(k.arrOnb)], ['ARR at risk', money(k.arrRisk), 1, 'delayed'], ['Avg time to live', k.avgDur == null ? '–' : Math.round(k.avgDur) + ' days']];
   return `<div class="hd"><div class="eyebrow">ABC LLC · Customer onboarding</div><h1>Onboarding intelligence</h1></div>
   <div class="anav" role="group" aria-label="Views">
     <button data-nav="overview" aria-pressed="${st.view==='overview'}">${ICON.ov} Overview</button>
     <button data-nav="delayed" aria-pressed="${st.view==='delayed'}">${ICON.tb} Delayed accounts</button>
     <button data-nav="account" aria-pressed="${st.view==='account'}">${ICON.inv} Account investigation</button>
   </div>
-  <div class="meta">As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-defs aria-label="Show metric definitions">i</button></div>
+  <div class="meta">${Object.keys(st.gf).length ? `<span class="chips">${Object.entries(st.gf).map(([k, v]) => `<button class="fchip" data-filter="${k}:${v}" data-tip="Remove this filter">${GF_LABEL[k]}: <b>${esc(gfValue(k, v))}</b> <span aria-hidden="true">✕</span></button>`).join('')}<button class="lnk" data-clearf>Clear</button></span>` : '<span class="cue">Click a segment, stage, owner or status to filter</span>'}As of 30 Nov 2026 · Fake data · ${SOURCE}<button class="ibtn" data-defs aria-label="Show metric definitions">i</button></div>
   <div class="strip">${kp.map(([l, v, red, nav]) => `<div${nav ? ` class="go" data-nav="${nav}" tabindex="0" role="button" data-tip="Open the delayed accounts table"` : ''}><span>${l}</span><b${red ? ' class="red"' : ''}>${v}</b></div>`).join('')}</div>
   ${st.defs ? `<div class="defs"><button class="x" data-defs>Close</button><h5>Metric definitions</h5><dl style="margin:0">${DEFS.map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('')}</dl></div>` : ''}`;
 }
 
 /* bar trend in the reference style: outline comparison bar behind, solid current bar in front */
 function trendSVG(opts){
-  const W = TW, H = 250, L = 34, Rr = 14, T = 52, B = 30;
+  const W = TW, H = 250, L = 47, Rr = 21, T = 52, B = 30;
   const n = MONTHS.length, bw = (W - L - Rr) / n;
   const max = opts.max;
   const y = v => T + (H - T - B) * (1 - v / max);
@@ -277,10 +293,10 @@ function streamSVG(){
   for (let st = 0; st < 6; st++) {
     const lo = counts.map((c, i) => [x(i), mid - tot[i] * sc / 2 + c.slice(0, st).reduce((p, q) => p + q, 0) * sc]);
     const hi = counts.map((c, i) => [x(i), lo[i][1] + c[st] * sc]);
-    s += `<path d="${smooth(lo)} ${smoothCont(hi.slice().reverse())} Z" fill="${STAGE_COL[st]}" stroke="#fff" stroke-width=".6" data-k="st${st}" data-go="stage:${STAGES[st]}" style="cursor:pointer"><title>${STAGES[st]} · Nov month-end ${counts[n - 1][st]} active · click for its delayed accounts</title></path>`;
+    s += `<path d="${smooth(lo)} ${smoothCont(hi.slice().reverse())} Z" fill="${STAGE_COL[st]}" stroke="#fff" stroke-width=".6" data-k="st${st}" data-filter="stage:${st}" class="${isOn('stage', st) ? 'sel' : ''}" style="cursor:pointer"><title>${STAGES[st]} · Nov month-end ${counts[n - 1][st]} active · click to filter the dashboard</title></path>`;
   }
   MONTHS.forEach((m, i) => { if (i % 2 === 0 || i === n - 1) s += `<text x="${x(i)}" y="${H - 11}" text-anchor="middle" font-size="11.5" fill="#87919B">${m}</text>`; });
-  s += `<text x="${x(n - 1) + 6}" y="${mid + 4}" font-size="13" font-weight="700" fill="#1F2B36">${tot[n - 1]}</text>`;
+  s += `<text x="${x(n - 1) + 6}" y="${mid + 4}" font-size="11.5" font-weight="700" fill="#1F2B36">${tot[n - 1]}</text>`;
   s += `<g transform="translate(21,52)">${STAGE_AB.map((t, i) => `<g data-k="st${i}">${keySVG(i * 66 + 6, -4, STAGE_COL[i], i < 2 ? '#7C95AE' : STAGE_COL[i])}<text x="${i * 66 + 16}" y="0" font-size="11.5" fill="#87919B">${t}</text></g>`).join('')}</g>`;
   return s + '</svg>';
 }
@@ -296,7 +312,7 @@ function swarmSVG(){
   let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;left:0;top:0">`;
   s += `<rect x="${x(0)}" y="${T - 6}" width="${x(hi) - x(0)}" height="${H - T - B + 12}" fill="#FBF3F1"/>`;
   s += `<line x1="${x(0)}" x2="${x(0)}" y1="${T - 6}" y2="${H - B + 6}" stroke="#56728F" stroke-dasharray="3 3"/>`;
-  for (let t = lo; t <= hi; t += 60) s += `<text x="${x(t)}" y="${H - 12}" text-anchor="middle" font-size="11.5" fill="#87919B">${t > 0 ? '+' + t : t}</text>`;
+  for (let t = lo; t <= hi; t += 60) s += `<text x="${x(t)}" y="${H - 12}" text-anchor="${t === lo ? 'start' : t + 60 > hi ? 'end' : 'middle'}" font-size="11.5" fill="#87919B">${t > 0 ? '+' + t : t}</text>`;
   s += `<text x="${L}" y="${T - 16}" font-size="11.5" font-style="italic" fill="#87919B">1 dot = 1 active account · days vs expected go-live</text>`;
   s += `<text x="${x(0) - 5}" y="${T + 4}" text-anchor="end" font-size="11.5" fill="#87919B">← days of buffer left</text><text x="${x(0) + 5}" y="${T + 4}" font-size="11.5" fill="#C4553F">days late →</text>`;
   placed.forEach(p => { const late = p.d.v > 0; s += `<circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${late ? '#C4553F' : '#3E5C76'}" fill-opacity="${late ? .9 : .75}" stroke="#fff" stroke-width=".8" class="dotm" data-acc="${p.d.a.id}"><title>${esc(p.d.a.name)} · ${p.d.a.owner} · ${late ? p.d.v + ' days late' : -p.d.v + ' days to expected go-live'} · click to investigate</title></circle>`; });
@@ -307,7 +323,7 @@ function swarmSVG(){
 function sankeySVG(W, H){
   const act = DATA.accts.filter(a => a.status === 'Active');
   const stIdx = STAGES.map((s, i) => i).filter(i => act.some(a => a.curStage === i));
-  const cols = [SEGMENTS.map(s => ({k:'seg', id:s, l:s})), stIdx.map(i => ({k:'stage', id:i, l:STAGES[i]})), [{k:'out', id:false, l:'On track'}, {k:'out', id:true, l:'Delayed'}]];
+  const cols = [SEGMENTS.filter(sg => act.some(a => a.seg === sg)).map(sg => ({k:'seg', id:sg, l:sg})), stIdx.map(i => ({k:'stage', id:i, l:STAGES[i]})), [{k:'out', id:false, l:'On track'}, {k:'out', id:true, l:'Delayed'}].filter(o => act.some(a => a.delayed === o.id))];
   const val = (nd, a) => nd.k === 'seg' ? a.seg === nd.id : nd.k === 'stage' ? a.curStage === nd.id : a.delayed === nd.id;
   const pad = 7, nw = 10, X = [112, 268, 432];
   const sc = Math.min(...cols.map(c => (H - pad * (c.length - 1)) / act.length));
@@ -321,11 +337,11 @@ function sankeySVG(W, H){
     s += `<path d="M${xs} ${ys} C${mx} ${ys},${mx} ${yt},${xt} ${yt} L${xt} ${yt + w} C${mx} ${yt + w},${mx} ${ys + w},${xs} ${ys + w} Z" fill="${col}" fill-opacity=".75" data-k="n${l.src.l} n${l.tgt.l}"><title>${l.src.l} → ${l.tgt.l}: ${l.v} accounts</title></path>`; });
   cols.forEach((c, ci) => c.forEach(nd => {
     const fill = nd.k === 'out' ? (nd.id ? '#C4553F' : '#3E5C76') : nd.k === 'stage' ? STAGE_COL[nd.id] : '#56728F';
-    const go = nd.k === 'stage' && act.some(a => a.curStage === nd.id && a.delayed) ? ` data-go="stage:${STAGES[nd.id]}" style="cursor:pointer"` : nd.k === 'out' && nd.id ? ` data-go="range:All" style="cursor:pointer"` : nd.k === 'seg' && act.some(a => a.seg === nd.id && a.delayed) ? ` data-go="seg:${nd.id}" style="cursor:pointer"` : '';
+    const go = nd.k === 'stage' ? ` data-filter="stage:${nd.id}" data-tip="${STAGES[nd.id]} · ${nd.v} active · click to filter"` : nd.k === 'seg' ? ` data-filter="seg:${nd.id}" data-tip="${nd.id} · ${nd.v} active · click to filter"` : nd.k === 'out' && nd.id ? ` data-go="range:All" data-tip="Open the delayed accounts table"` : '';
     s += `<g${go} data-k="n${nd.l}"><rect x="${nd.x}" y="${nd.y}" width="${nw}" height="${Math.max(1, nd.h)}" fill="${fill}" stroke="#FFFFFF" stroke-width=".5"/>`;
-    const ly = nd.y + nd.h / 2 + 4, txt = `<tspan font-weight="700">${nd.l}</tspan> ${nd.v}`;
-    if (ci === 0) s += `<text x="${nd.x - 6}" y="${ly}" text-anchor="end" font-size="13" fill="#1F2B36">${txt}</text>`;
-    else s += `<text x="${nd.x + nw + 5}" y="${ly}" font-size="13" fill="#1F2B36" paint-order="stroke" stroke="#fff" stroke-width="3">${txt}</text>`;
+    const ly = nd.y + nd.h / 2 + 4, txt = `<tspan font-weight="600">${nd.l}</tspan> ${nd.v}`;
+    if (ci === 0) s += `<text x="${nd.x - 6}" y="${ly}" text-anchor="end" font-size="11.5" fill="#1F2B36">${txt}</text>`;
+    else s += `<text x="${nd.x + nw + 5}" y="${ly}" font-size="11.5" fill="#1F2B36" paint-order="stroke" stroke="#fff" stroke-width="3">${txt}</text>`;
     s += '</g>';
   }));
   return s + '</svg>';
@@ -345,9 +361,9 @@ function bumpSVG(W, H){
   order.forEach(k => {
     const hot = last[k] <= 2, col = last[k] === 1 ? '#C4553F' : last[k] === 2 ? '#34506D' : '#D3D9DF';
     const pts = mi.map((m, j) => [x(j), y(ranks[j][k])]);
-    s += `<path d="${smooth(pts)}" fill="none" stroke="${col}" stroke-width="${hot ? 3 : 1.6}" data-k="o${k}" data-go="owner:${OWNERS[k]}" style="cursor:pointer"><title>${OWNERS[k]} · click for their delayed accounts</title></path>`;
+    s += `<path d="${smooth(pts)}" fill="none" stroke="${col}" stroke-width="${hot ? 3 : 1.6}" data-k="o${k}" data-filter="owner:${OWNERS[k]}" style="cursor:pointer"><title>${OWNERS[k]} · click to filter the dashboard</title></path>`;
     pts.forEach((p, j) => s += `<circle cx="${p[0]}" cy="${p[1]}" r="${hot ? 4 : 3}" fill="${col}" data-k="o${k}"><title>${OWNERS[k]} · ${MONTHS[mi[j]]}: ${Math.round(share[k][j] * 100)}% delayed</title></circle>`);
-    s += `<text x="${x(mi.length - 1) + 9}" y="${y(last[k]) + 4}" font-size="13" font-weight="${hot ? 700 : 400}" fill="${hot ? col : '#777'}" data-k="o${k}" data-go="owner:${OWNERS[k]}" style="cursor:pointer">${OWNERS[k]} · ${Math.round(share[k][mi.length - 1] * 100)}%</text>`;
+    s += `<text x="${x(mi.length - 1) + 9}" y="${y(last[k]) + 4}" font-size="11.5" font-weight="${hot ? 700 : 400}" fill="${hot ? col : '#777'}" data-k="o${k}" data-filter="owner:${OWNERS[k]}" style="cursor:pointer">${OWNERS[k]} · ${Math.round(share[k][mi.length - 1] * 100)}%</text>`;
   });
   return s + '</svg>';
 }
@@ -380,8 +396,8 @@ function retentionSVG(W, H){
   const line = (key, col, w) => `<path d="${smooth(t.map((r, i) => [x(i), y(r[key])]))}" fill="none" stroke="${col}" stroke-width="${w}" data-k="${key}"/>` + t.map((r, i) => `<circle cx="${x(i)}" cy="${y(r[key])}" r="${i === t.length - 1 ? 4.5 : 2.5}" fill="${col}" data-k="${key}"><title>${MONTHS[i]} 2026 · ${key.toUpperCase()} ${pct1(r[key])}</title></circle>`).join('');
   s += line('nrr', '#3E5C76', 2.5) + line('grr', '#1F2B36', 2.5);
   const e = t[t.length - 1];
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.nrr) + 4}" font-size="13" font-weight="700" fill="#56728F" data-k="nrr">NRR ${pct1(e.nrr)}</text>`;
-  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 4}" font-size="13" font-weight="700" fill="#1F2B36" data-k="grr">GRR ${pct1(e.grr)}</text>`;
+  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.nrr) + 4}" font-size="11.5" font-weight="700" fill="#56728F" data-k="nrr">NRR ${pct1(e.nrr)}</text>`;
+  s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 4}" font-size="11.5" font-weight="700" fill="#1F2B36" data-k="grr">GRR ${pct1(e.grr)}</text>`;
   const g0 = t[6].grr;
   s += `<text x="${x(t.length - 1) + 10}" y="${y(e.grr) + 20}" font-size="11.5" fill="#C4553F">${((e.grr - g0) * 100).toFixed(1)} pts since Jul</text>`;
   return s + '</svg>';
@@ -399,7 +415,7 @@ function kpiCard(x, y, w, h, kpi, trend, title, legend){
 function rowsPanel(x, y, w, h, title, desc, rows, extra){
   return `<div class="crd" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">
     <div class="ptitle">${title} <em>| ${desc}</em>${extra || ''}</div>
-    <div class="rows" style="top:52px">${rows.map(r => `<div class="row ${r.click ? 'cl' : ''}" ${r.click ? `data-go="${r.click}" tabindex="0" role="button"` : ''} style="height:${r.h || 30}px"><i style="width:${Math.max(0, Math.min(1, r.f)) * 100}%"></i><b>${esc(r.l)}</b><span>${r.v}</span></div>`).join('')}</div>
+    <div class="rows" style="top:52px">${rows.map(r => `<div class="row ${r.click ? 'cl' : ''} ${r.click && isOn(...r.click.split(':')) ? 'on' : ''}" ${r.click ? `data-filter="${r.click}" tabindex="0" role="button" data-tip="Click to filter the dashboard"` : ''} style="height:${r.h || 30}px"><i style="width:${Math.max(0, Math.min(1, r.f)) * 100}%"></i><b>${esc(r.l)}</b><span>${r.v}</span></div>`).join('')}</div>
   </div>`;
 }
 
@@ -412,13 +428,13 @@ function overview(st){
   const sgn = v => (v > 0 ? '▲ ' : v < 0 ? '▼ ' : '') + Math.abs(v);
   let h = header(st);
   // left KPI + trend cards
-  h += kpiCard(34, 172, 600, 250, {t:'On-time<br>completion', bar:k.rate, gauge:gaugeSVG(k.rate, .8, 100), big:pct(k.rate), cur:`${k.onTime} / ${k.completed} on time`, chip:sgn(Math.round(dRate * 100)) + ' pts', bad:dRate < 0, vs:'Sep–Nov vs<br>Jun–Aug'},
+  h += kpiCard(34, 172, 600, 250, {t:'On-time<br>completion', bar:k.rate, gauge:gaugeSVG(k.rate, .8, 100), big:k.completed ? pct(k.rate) : '–', cur:`${k.onTime} / ${k.completed} on time`, chip:sgn(Math.round(dRate * 100)) + ' pts', bad:dRate < 0, vs:'Sep–Nov vs<br>Jun–Aug'},
     trendSVG({solid: series.map(s => s.rate), max:1, ticks:[0,.5,1], tf:v => Math.round(v * 100) + '%', target:.8, tip:i => series[i].rate == null ? 'no completions' : `${pct(series[i].rate)} on time (${series[i].onTime} of ${series[i].completed})`}),
     'On-time rate by go-live month', `<span>${KEY('#3E5C76')}on-time %</span>`);
   h += kpiCard(34, 435, 600, 250, {t:'Active<br>onboardings', bar:k.active / k.total, big:k.active, cur:`of ${k.total} accounts<br>${k.completed} completed`, chip:sgn(dAct), bad:false, vs:'vs 31 Oct<br>month-end'},
     streamSVG(),
     'Active onboardings by stage', '<em>month-end</em>');
-  h += kpiCard(34, 698, 600, 248, {t:'Delayed<br>accounts', red:true, bar:k.delayed / k.active, big:k.delayed, cur:`${pct(k.delayed / k.active)} of active<br>avg ${Math.round(del.reduce((s, a) => s + a.daysDelayed, 0) / del.length)} days late`, chip:sgn(dDel), bad:dDel > 0, vs:'vs 31 Oct<br>month-end'},
+  h += kpiCard(34, 698, 600, 248, {t:'Delayed<br>accounts', red:true, bar:k.delayed / k.active, big:k.delayed, cur:`${pct(k.delayed / k.active)} of active<br>${del.length ? `avg ${Math.round(del.reduce((s, a) => s + a.daysDelayed, 0) / del.length)} days late` : 'none delayed'}`, chip:sgn(dDel), bad:dDel > 0, vs:'vs 31 Oct<br>month-end'},
     swarmSVG(),
     'Schedule position', `<span>${KEY('#C4553F')}delayed</span><span>${KEY('#3E5C76')}on track</span>`);
   // status panel
@@ -427,7 +443,7 @@ function overview(st){
     <div style="position:absolute;left:16px;top:42px">${retentionSVG(547, 196)}</div></div>`;
   // stage panel
   h += `<div class="crd" style="left:647px;top:435px;width:579px;height:250px">
-    <div class="ptitle">Stage flow <em>| active onboardings: segment → current stage → schedule</em></div>
+    <div class="ptitle">Stage flow <em>| segment → current stage → schedule · click to filter</em></div>
     <div style="position:absolute;left:16px;top:44px">${sankeySVG(547, 196)}</div></div>`;
   // view-by panel: bars per dimension, or a curved rank bump for owners
   const vb = st.viewBy;
@@ -436,13 +452,13 @@ function overview(st){
     h += `<div class="crd" style="left:647px;top:698px;width:579px;height:248px"><div class="ptitle">${vbSel}</div><div style="position:absolute;left:16px;top:42px">${bumpSVG(547, 192)}</div></div>`;
   } else if (vb === 'Status') {
     const stat = ['Active','Completed','Paused','Cancelled'].map(s => ({l:s, n:accts.filter(a => a.status === s).length}));
-    h += rowsPanel(647, 698, 579, 248, '', '', stat.map(s => ({l:s.l, f:s.n / k.total, v:`${pct(s.n / k.total)} | ${s.n}`, h:34})), vbSel);
+    h += rowsPanel(647, 698, 579, 248, '', '', stat.map(s => ({l:s.l, f:s.n / Math.max(1, k.total), v:`${pct(s.n / Math.max(1, k.total))} | ${s.n}`, h:34, click:'status:' + s.l})), vbSel);
   } else {
     const key = {Segment:'seg', Region:'region', Owner:'owner'}[vb], list = {Segment:SEGMENTS, Region:REGIONS, Owner:OWNERS}[vb];
     let vrows = list.map(v => { const a = act.filter(x => x[key] === v); const d = a.filter(x => x.delayed); return {l:v, n:a.length, d:d.length}; });
     if (vb === 'Owner') vrows.sort((a, b) => b.d / (b.n || 1) - a.d / (a.n || 1));
     const rh = vb === 'Owner' ? 19 : vb === 'Region' ? 34 : 40;
-    h += rowsPanel(647, 698, 579, 248, '', '', vrows.map(r => ({l:r.l, f:r.n ? r.d / r.n : 0, v:`${r.n ? pct(r.d / r.n) : '–'} | ${r.n}`, h:rh, click:r.d ? key + ':' + r.l : null})), vbSel);
+    h += rowsPanel(647, 698, 579, 248, '', '', vrows.map(r => ({l:r.l, f:r.n ? r.d / r.n : 0, v:`${r.n ? pct(r.d / r.n) : '–'} | ${r.n}`, h:rh, click:key + ':' + r.l})), vbSel);
   }
   return h.replace('<div class="ptitle"> <em>| </em>', '<div class="ptitle">');
 }
@@ -549,7 +565,7 @@ function gantt(a){
   STAGES.forEach((nm, i) => {
     const y = T + i * rowH;
     const cur = a.curStage === i && a.status !== 'Completed';
-    s += `<text x="0" y="${y + rowH / 2 + 4}" font-size="13" fill="${cur ? '#222' : '#666'}" font-weight="${cur ? 700 : 400}">${nm}</text>`;
+    s += `<text x="0" y="${y + rowH / 2 + 4}" font-size="11.5" fill="${cur ? '#1F2B36' : '#4A5763'}" font-weight="${cur ? 700 : 400}">${nm}</text>`;
     s += `<rect x="${x(a.pStart[i])}" y="${y + 7}" width="${Math.max(2, x(a.pStart[i] + a.planned[i]) - x(a.pStart[i]))}" height="20" fill="#EDF1F4"/>`;
     const st = a.stages[i];
     if (st) { const e = st.end || (a.cancelDate || a.pauseDate || ASOF); s += `<rect x="${x(st.start)}" y="${y + 13}" width="${Math.max(2, x(e) - x(st.start))}" height="8" fill="${st.done ? '#3E5C76' : '#C4553F'}"/>`; if (!st.done) s += `<circle cx="${x(e)}" cy="${y + 17}" r="4" fill="#C4553F"/>`; }
@@ -562,7 +578,7 @@ function gantt(a){
 
 function accountView(st){
   let h = header(st);
-  const a = DATA.accts.find(x => x.id === st.acc);
+  const a = DATA.accts.find(x => x.id === st.acc) || BASE.accts.find(x => x.id === st.acc);
   const delayedList = DATA.accts.filter(x => x.delayed).sort((p, q) => q.daysDelayed - p.daysDelayed);
   const others = DATA.accts.filter(x => x.status === 'Active' && !x.delayed).sort((p, q) => p.name.localeCompare(q.name));
   const quiet = ASOF - a.lastAct;
@@ -643,9 +659,11 @@ function renderApp(el, st, interactive){
 function bindApp(el, st){
   const rerender = () => { hideTip(); renderApp(el, st, true); };
   el.addEventListener('click', e => {
-    const t = e.target.closest('[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall]');
+    const t = e.target.closest('[data-filter],[data-clearf],[data-nav],[data-vb],[data-defs],[data-go],[data-sort],[data-acc],[data-reset],[data-colmenu],[data-colall]');
     if (!t) { if (st.colMenu && !e.target.closest('.colmenu')) { st.colMenu = false; rerender(); } return; }
-    if (t.dataset.nav) { st.view = t.dataset.nav; st.defs = false; st.colMenu = false; }
+    if (t.dataset.filter) { const i = t.dataset.filter.indexOf(':'), k = t.dataset.filter.slice(0, i), v = t.dataset.filter.slice(i + 1); if (isOn(k, v)) delete st.gf[k]; else st.gf[k] = v; applyFilter(); if (!DATA.accts.some(a => a.id === st.acc)) { const d = DATA.accts.filter(a => a.delayed); st.acc = (d[0] || DATA.accts[0] || BASE.accts[0]).id; } }
+    else if (t.hasAttribute('data-clearf')) { st.gf = {}; applyFilter(); }
+    else if (t.dataset.nav) { st.view = t.dataset.nav; st.defs = false; st.colMenu = false; }
     else if (t.dataset.vb) st.viewBy = t.dataset.vb;
     else if (t.hasAttribute('data-defs')) st.defs = !st.defs;
     else if (t.dataset.go) { const [k, v] = t.dataset.go.split(':'); st.filt = {range:'All', stage:'All', seg:'All', owner:'All', region:'All'}; st.q = ''; st.filt[k] = v; st.view = 'delayed'; }
@@ -657,7 +675,7 @@ function bindApp(el, st){
     rerender();
   });
   el.addEventListener('keydown', e => {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr[data-acc],[data-go],[data-nav]')) { e.preventDefault(); e.target.click(); }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr[data-acc],[data-go],[data-nav],[data-filter]')) { e.preventDefault(); e.target.click(); }
     if (e.key === 'Escape' && (st.colMenu || st.defs)) { st.colMenu = false; st.defs = false; rerender(); }
   });
   el.addEventListener('change', e => {
@@ -700,7 +718,7 @@ function showError(msg){
 async function refresh(){
   try {
     const tables = window.__inTableau ? await loadTableau() : await loadPreview();
-    DATA = buildModel(pickTables(tables));
+    BASE = buildModel(pickTables(tables)); applyFilter();
     SOURCE = window.__inTableau ? 'Live from Tableau' : 'Preview (CSV)';
     if (!appState.acc || !DATA.accts.some(a => a.id === appState.acc)) {
       const d = DATA.accts.filter(a => a.delayed).sort((a, b) => b.daysDelayed - a.daysDelayed);
