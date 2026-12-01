@@ -187,7 +187,8 @@ async function loadTableau(){
 let DATA = null, BASE = null, SOURCE = 'Preview';
 /* dashboard-wide filter: clicking a segment, region, owner, status or stage filters every view */
 const GF_LABEL = {seg: 'Segment', region: 'Region', owner: 'Owner', status: 'Status', stage: 'Stage'};
-const gfValue = (k, v) => k === 'stage' ? STAGES[+v] : v;
+const gfValue = (k, v) => k === 'stage' ? STAGES[+v] : k === 'region' && v === 'North America' ? 'NORAM' : v;
+const regL = v => v === 'North America' ? 'NORAM' : v;
 function applyFilter(){
   const f = appState.gf;
   const keep = a => (!f.seg || a.seg === f.seg) && (!f.region || a.region === f.region) && (!f.owner || a.owner === f.owner)
@@ -238,7 +239,7 @@ function filterPanel(st){
   const n = DATA.accts.length;
   return `<div class="fpanel" role="region" aria-label="Dashboard filters">
     ${sel('seg', 'Segment', SEGMENTS.map(v => [v, v]))}
-    ${sel('region', 'Region', REGIONS.map(v => [v, v]))}
+    ${sel('region', 'Region', REGIONS.map(v => [v, regL(v)]))}
     ${sel('owner', 'Owner', OWNERS.map(v => [v, v]))}
     ${sel('status', 'Status', STATUSES.map(v => [v, v]))}
     ${sel('stage', 'Current stage', STAGES.map((v, i) => [i, (i + 1) + '. ' + v]))}
@@ -480,7 +481,7 @@ Object.assign(ICON, {
   team: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="5.5" r="2.5"/><path d="M1.5 14c.6-2.6 2.3-4 4.5-4s3.9 1.4 4.5 4"/><circle cx="11.5" cy="6" r="2"/><path d="M11 10c1.8.1 3 1.3 3.5 3.5"/></svg>',
   info: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6.5"/><path d="M8 7v4.5M8 4.6v.1"/></svg>'
 });
-const REG_SHORT = {'North America': 'N. America'};
+const REG_SHORT = {'North America': 'NORAM'};
 
 function rail(st){
   const groups = [...new Set(PAGES.map(p => p.g))];
@@ -586,7 +587,7 @@ function tilesFor(st){
     const a = DATA.accts.find(x => x.id === st.acc) || BASE.accts.find(x => x.id === st.acc);
     const done = a.acts.filter(x => x.done).length;
     return [
-      {l: 'ARR', v: money(a.arr), sub: `${a.seg} · ${a.region}`},
+      {l: 'ARR', v: money(a.arr), sub: `${a.seg} · ${regL(a.region)}`},
       {l: 'Days late', v: a.daysDelayed || 0, red: a.daysDelayed > 0, sub: `expected ${fmtS(a.expected)}`},
       {l: 'Progress', v: pct(a.progress), sub: a.status === 'Completed' ? 'live' : 'in ' + STAGES[a.curStage]},
       {l: 'Days elapsed', v: (a.goLive || ASOF) - a.start, sub: `since ${fmtS(a.start)}`},
@@ -743,7 +744,7 @@ function teamView(st){
     h += rowsPanel(647, 565, 579, 381, '', '', stat.map(s => ({l: s.l, f: s.n / Math.max(1, k.total), v: `${pct(s.n / Math.max(1, k.total))} | ${s.n}`, h: 47, click: 'status:' + s.l})), vbSel);
   } else {
     const key = vb === 'Segment' ? 'seg' : 'region', list = vb === 'Segment' ? SEGMENTS : REGIONS;
-    h += rowsPanel(647, 565, 579, 381, '', '', list.map(v => { const a = act.filter(x => x[key] === v), d = a.filter(x => x.delayed); return {l: v, f: a.length ? d.length / a.length : 0, v: `${a.length ? pct(d.length / a.length) : '–'} | ${a.length}`, h: 47, click: key + ':' + v}; }), vbSel);
+    h += rowsPanel(647, 565, 579, 381, '', '', list.map(v => { const a = act.filter(x => x[key] === v), d = a.filter(x => x.delayed); return {l: regL(v), f: a.length ? d.length / a.length : 0, v: `${a.length ? pct(d.length / a.length) : '–'} | ${a.length}`, h: 47, click: key + ':' + v}; }), vbSel);
   }
   return h.replace('<div class="ptitle"> <em>| </em>', '<div class="ptitle">');
 }
@@ -808,7 +809,7 @@ const TCOLS = [
   ['idx', '#', 34, (a, max, i) => `<td class="ix">${i + 1}</td>`],
   ['name', 'Account', 152, a => `<td><div class="two"><small>${a.id}</small><b>${esc(a.name)}</b></div></td>`],
   ['seg', 'Segment', 96, a => `<td>${a.seg}</td>`],
-  ['region', 'Region', 112, a => `<td>${a.region}</td>`],
+  ['region', 'Region', 112, a => `<td>${regL(a.region)}</td>`],
   ['owner', 'Owner', 104, a => `<td>${a.owner}</td>`],
   ['stage', 'Stage', 160, a => `<td><span class="spill" style="background:${STAGE_TINT[a.curStage]}">${a.curStage + 1}. ${STAGES[a.curStage]}</span></td>`],
   ['expected', 'Expected go-live', 112, a => `<td>${fmt(a.expected)}</td>`],
@@ -928,7 +929,7 @@ function accountView(st){
   const stageLbl = a.status === 'Completed' ? 'Live' : STAGES[a.curStage];
   h += `<div class="crd prof" style="left:34px;top:172px;width:600px;height:330px;padding:21px">
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:13px"><div><div style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)">Account profile · ${a.id}</div><h6 style="margin-top:5px">${esc(a.name)}</h6>
-      <div style="font-size:13px;color:#666;margin-top:5px">${a.seg} · ${a.region} · <b style="color:#333">${money(a.arr)} ARR</b></div></div>
+      <div style="font-size:13px;color:#666;margin-top:5px">${a.seg} · ${regL(a.region)} · <b style="color:#333">${money(a.arr)} ARR</b></div></div>
       <div style="display:flex;gap:5px;flex-shrink:0"><span class="pill st">${a.status}</span>${a.risk ? `<span class="pill ${a.risk}">${a.risk} risk</span>` : ''}</div></div>
     <div class="fields">
       <div><span>Contract date</span><b>${fmt(a.contract)}</b></div>
